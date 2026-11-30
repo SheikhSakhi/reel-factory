@@ -19,6 +19,7 @@ import { ThePeak, PEAK_COVER, PEAK_DURATION } from "./2026-11-15-the-peak/Reel";
 import { OnePercent, ONE_COVER, ONE_DURATION } from "./2026-11-16-one-percent/Reel";
 import { FullPillBox, PILLBOX_COVER, PILLBOX_DURATION } from "./2026-11-18-the-full-pill-box/Reel";
 import { TheChair, CHAIR_COVER, CHAIR_DURATION } from "./2026-11-27-the-chair/Reel";
+import { TheBarometer, BARO_COVER, BARO_DURATION } from "./2026-11-30-the-barometer/Reel";
 import { LookUp, LOOKUP_COVER, LOOKUP_DURATION } from "./2026-11-19-look-up/Reel";
 import { TheClockmaker, CLOCK_COVER, CLOCK_DURATION } from "./2026-11-20-the-clockmaker/Reel";
 import { ResultsAreReady, RESULTS_COVER, RESULTS_DURATION } from "./2026-11-23-results-are-ready/Reel";
@@ -55,6 +56,7 @@ export const REELS: readonly ReelEntry[] = [
   { id: "2026-11-16-one-percent", component: OnePercent, durationInFrames: ONE_DURATION, coverFrame: ONE_COVER },
   { id: "2026-11-18-the-full-pill-box", component: FullPillBox, durationInFrames: PILLBOX_DURATION, coverFrame: PILLBOX_COVER },
   { id: "2026-11-27-the-chair", component: TheChair, durationInFrames: CHAIR_DURATION, coverFrame: CHAIR_COVER },
+  { id: "2026-11-30-the-barometer", component: TheBarometer, durationInFrames: BARO_DURATION, coverFrame: BARO_COVER },
   { id: "2026-11-19-look-up", component: LookUp, durationInFrames: LOOKUP_DURATION, coverFrame: LOOKUP_COVER },
   { id: "2026-11-20-the-clockmaker", component: TheClockmaker, durationInFrames: CLOCK_DURATION, coverFrame: CLOCK_COVER },
   { id: "2026-11-23-results-are-ready", component: ResultsAreReady, durationInFrames: RESULTS_DURATION, coverFrame: RESULTS_COVER },

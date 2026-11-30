@@ -1,0 +1,1317 @@
+{
+  "file": "vo/2026-11-30-the-barometer/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 2048,
+  "cast": {
+    "OLD": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-12%",
+      "elevenlabs_voice": "JBFqnCBsd6RMkjVDRZzb",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.9
+      },
+      "gap": 0.6
+    },
+    "YOUNG": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "-6%",
+      "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.96
+      },
+      "gap": 0.45
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Barometer says fair. Why tie down the boats?",
+      "from": 0,
+      "words": [
+        {
+          "token": "Barometer",
+          "start": 0.0,
+          "end": 0.58,
+          "frame": 0,
+          "endFrame": 17
+        },
+        {
+          "token": "says",
+          "start": 0.65,
+          "end": 0.859,
+          "frame": 20,
+          "endFrame": 26
+        },
+        {
+          "token": "fair.",
+          "start": 0.929,
+          "end": 1.3,
+          "frame": 28,
+          "endFrame": 39
+        },
+        {
+          "token": "Why",
+          "start": 1.382,
+          "end": 1.579,
+          "frame": 41,
+          "endFrame": 47
+        },
+        {
+          "token": "tie",
+          "start": 1.649,
+          "end": 1.834,
+          "frame": 49,
+          "endFrame": 55
+        },
+        {
+          "token": "down",
+          "start": 1.869,
+          "end": 2.009,
+          "frame": 56,
+          "endFrame": 60
+        },
+        {
+          "token": "the",
+          "start": 2.043,
+          "end": 2.113,
+          "frame": 61,
+          "endFrame": 63
+        },
+        {
+          "token": "boats?",
+          "start": 2.148,
+          "end": 2.786,
+          "frame": 64,
+          "endFrame": 84
+        }
+      ],
+      "to": 99,
+      "speechEnd": 84,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S2",
+      "text": "An hour ago it read higher. And the hour before that, higher still.",
+      "from": 99,
+      "words": [
+        {
+          "token": "An",
+          "start": 3.386,
+          "end": 3.537,
+          "frame": 102,
+          "endFrame": 106
+        },
+        {
+          "token": "hour",
+          "start": 3.583,
+          "end": 3.769,
+          "frame": 108,
+          "endFrame": 113
+        },
+        {
+          "token": "ago",
+          "start": 3.816,
+          "end": 4.013,
+          "frame": 114,
+          "endFrame": 120
+        },
+        {
+          "token": "it",
+          "start": 4.106,
+          "end": 4.175,
+          "frame": 123,
+          "endFrame": 125
+        },
+        {
+          "token": "read",
+          "start": 4.222,
+          "end": 4.384,
+          "frame": 127,
+          "endFrame": 132
+        },
+        {
+          "token": "higher.",
+          "start": 4.454,
+          "end": 4.953,
+          "frame": 134,
+          "endFrame": 149
+        },
+        {
+          "token": "And",
+          "start": 5.313,
+          "end": 5.464,
+          "frame": 159,
+          "endFrame": 164
+        },
+        {
+          "token": "the",
+          "start": 5.511,
+          "end": 5.58,
+          "frame": 165,
+          "endFrame": 167
+        },
+        {
+          "token": "hour",
+          "start": 5.65,
+          "end": 5.871,
+          "frame": 170,
+          "endFrame": 176
+        },
+        {
+          "token": "before",
+          "start": 5.917,
+          "end": 6.265,
+          "frame": 178,
+          "endFrame": 188
+        },
+        {
+          "token": "that,",
+          "start": 6.3,
+          "end": 6.706,
+          "frame": 189,
+          "endFrame": 201
+        },
+        {
+          "token": "higher",
+          "start": 6.799,
+          "end": 7.101,
+          "frame": 204,
+          "endFrame": 213
+        },
+        {
+          "token": "still.",
+          "start": 7.171,
+          "end": 8.03,
+          "frame": 215,
+          "endFrame": 241
+        }
+      ],
+      "to": 251,
+      "speechEnd": 241,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S3",
+      "text": "But it still says fair.",
+      "from": 251,
+      "words": [
+        {
+          "token": "But",
+          "start": 8.48,
+          "end": 8.631,
+          "frame": 254,
+          "endFrame": 259
+        },
+        {
+          "token": "it",
+          "start": 8.666,
+          "end": 8.735,
+          "frame": 260,
+          "endFrame": 262
+        },
+        {
+          "token": "still",
+          "start": 8.782,
+          "end": 9.014,
+          "frame": 263,
+          "endFrame": 270
+        },
+        {
+          "token": "says",
+          "start": 9.072,
+          "end": 9.293,
+          "frame": 272,
+          "endFrame": 279
+        },
+        {
+          "token": "fair.",
+          "start": 9.362,
+          "end": 10.013,
+          "frame": 281,
+          "endFrame": 300
+        }
+      ],
+      "to": 315,
+      "speechEnd": 300,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S4",
+      "text": "Don't read the number. Read the direction.",
+      "from": 315,
+      "words": [
+        {
+          "token": "Don't",
+          "start": 10.613,
+          "end": 10.915,
+          "frame": 318,
+          "endFrame": 327
+        },
+        {
+          "token": "read",
+          "start": 10.985,
+          "end": 11.159,
+          "frame": 330,
+          "endFrame": 335
+        },
+        {
+          "token": "the",
+          "start": 11.193,
+          "end": 11.263,
+          "frame": 336,
+          "endFrame": 338
+        },
+        {
+          "token": "number.",
+          "start": 11.31,
+          "end": 11.82,
+          "frame": 339,
+          "endFrame": 355
+        },
+        {
+          "token": "Read",
+          "start": 11.983,
+          "end": 12.204,
+          "frame": 359,
+          "endFrame": 366
+        },
+        {
+          "token": "the",
+          "start": 12.25,
+          "end": 12.32,
+          "frame": 367,
+          "endFrame": 370
+        },
+        {
+          "token": "direction.",
+          "start": 12.354,
+          "end": 13.307,
+          "frame": 371,
+          "endFrame": 399
+        }
+      ],
+      "to": 410,
+      "speechEnd": 399,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S5",
+      "text": "A patient of mine. Her kidney test came back normal today.",
+      "from": 410,
+      "words": [
+        {
+          "token": "A",
+          "start": 13.756,
+          "end": 13.826,
+          "frame": 413,
+          "endFrame": 415
+        },
+        {
+          "token": "patient",
+          "start": 13.884,
+          "end": 14.244,
+          "frame": 417,
+          "endFrame": 427
+        },
+        {
+          "token": "of",
+          "start": 14.278,
+          "end": 14.325,
+          "frame": 428,
+          "endFrame": 430
+        },
+        {
+          "token": "mine.",
+          "start": 14.383,
+          "end": 14.754,
+          "frame": 432,
+          "endFrame": 443
+        },
+        {
+          "token": "Her",
+          "start": 14.975,
+          "end": 15.114,
+          "frame": 449,
+          "endFrame": 453
+        },
+        {
+          "token": "kidney",
+          "start": 15.172,
+          "end": 15.463,
+          "frame": 455,
+          "endFrame": 464
+        },
+        {
+          "token": "test",
+          "start": 15.509,
+          "end": 15.788,
+          "frame": 465,
+          "endFrame": 474
+        },
+        {
+          "token": "came",
+          "start": 15.846,
+          "end": 16.032,
+          "frame": 475,
+          "endFrame": 481
+        },
+        {
+          "token": "back",
+          "start": 16.066,
+          "end": 16.264,
+          "frame": 482,
+          "endFrame": 488
+        },
+        {
+          "token": "normal",
+          "start": 16.345,
+          "end": 16.693,
+          "frame": 490,
+          "endFrame": 501
+        },
+        {
+          "token": "today.",
+          "start": 16.763,
+          "end": 17.425,
+          "frame": 503,
+          "endFrame": 523
+        }
+      ],
+      "to": 538,
+      "speechEnd": 523,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S6",
+      "text": "And the one before?",
+      "from": 538,
+      "words": [
+        {
+          "token": "And",
+          "start": 18.025,
+          "end": 18.188,
+          "frame": 541,
+          "endFrame": 546
+        },
+        {
+          "token": "the",
+          "start": 18.234,
+          "end": 18.304,
+          "frame": 547,
+          "endFrame": 549
+        },
+        {
+          "token": "one",
+          "start": 18.373,
+          "end": 18.513,
+          "frame": 551,
+          "endFrame": 555
+        },
+        {
+          "token": "before?",
+          "start": 18.547,
+          "end": 19.418,
+          "frame": 556,
+          "endFrame": 583
+        }
+      ],
+      "to": 593,
+      "speechEnd": 583,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S7",
+      "text": "Last week, zero point six. Today, one point zero. Both marked normal.",
+      "from": 593,
+      "words": [
+        {
+          "token": "Last",
+          "start": 19.868,
+          "end": 20.205,
+          "frame": 596,
+          "endFrame": 606
+        },
+        {
+          "token": "week,",
+          "start": 20.263,
+          "end": 20.576,
+          "frame": 608,
+          "endFrame": 617
+        },
+        {
+          "token": "zero",
+          "start": 20.669,
+          "end": 20.983,
+          "frame": 620,
+          "endFrame": 630
+        },
+        {
+          "token": "point",
+          "start": 21.052,
+          "end": 21.296,
+          "frame": 632,
+          "endFrame": 639
+        },
+        {
+          "token": "six.",
+          "start": 21.366,
+          "end": 21.911,
+          "frame": 641,
+          "endFrame": 657
+        },
+        {
+          "token": "Today,",
+          "start": 22.248,
+          "end": 22.77,
+          "frame": 667,
+          "endFrame": 683
+        },
+        {
+          "token": "one",
+          "start": 22.863,
+          "end": 23.096,
+          "frame": 686,
+          "endFrame": 693
+        },
+        {
+          "token": "point",
+          "start": 23.142,
+          "end": 23.374,
+          "frame": 694,
+          "endFrame": 701
+        },
+        {
+          "token": "zero.",
+          "start": 23.432,
+          "end": 23.99,
+          "frame": 703,
+          "endFrame": 720
+        },
+        {
+          "token": "Both",
+          "start": 24.245,
+          "end": 24.57,
+          "frame": 727,
+          "endFrame": 737
+        },
+        {
+          "token": "marked",
+          "start": 24.651,
+          "end": 24.976,
+          "frame": 740,
+          "endFrame": 749
+        },
+        {
+          "token": "normal.",
+          "start": 25.092,
+          "end": 25.812,
+          "frame": 753,
+          "endFrame": 774
+        }
+      ],
+      "to": 789,
+      "speechEnd": 774,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S8",
+      "text": "So the needle still says fair. But it moved fast.",
+      "from": 789,
+      "words": [
+        {
+          "token": "So",
+          "start": 26.413,
+          "end": 26.599,
+          "frame": 792,
+          "endFrame": 798
+        },
+        {
+          "token": "the",
+          "start": 26.668,
+          "end": 26.738,
+          "frame": 800,
+          "endFrame": 802
+        },
+        {
+          "token": "needle",
+          "start": 26.785,
+          "end": 27.075,
+          "frame": 804,
+          "endFrame": 812
+        },
+        {
+          "token": "still",
+          "start": 27.11,
+          "end": 27.319,
+          "frame": 813,
+          "endFrame": 820
+        },
+        {
+          "token": "says",
+          "start": 27.388,
+          "end": 27.586,
+          "frame": 822,
+          "endFrame": 828
+        },
+        {
+          "token": "fair.",
+          "start": 27.667,
+          "end": 28.178,
+          "frame": 830,
+          "endFrame": 845
+        },
+        {
+          "token": "But",
+          "start": 28.305,
+          "end": 28.468,
+          "frame": 849,
+          "endFrame": 854
+        },
+        {
+          "token": "it",
+          "start": 28.503,
+          "end": 28.561,
+          "frame": 855,
+          "endFrame": 857
+        },
+        {
+          "token": "moved",
+          "start": 28.607,
+          "end": 28.874,
+          "frame": 858,
+          "endFrame": 866
+        },
+        {
+          "token": "fast.",
+          "start": 28.921,
+          "end": 29.757,
+          "frame": 868,
+          "endFrame": 893
+        }
+      ],
+      "to": 903,
+      "speechEnd": 893,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S9",
+      "text": "That's how kidney guidelines define it. A rise of half again within a week is acute kidney injury. Even inside the normal range.",
+      "from": 903,
+      "words": [
+        {
+          "token": "That's",
+          "start": 30.206,
+          "end": 30.566,
+          "frame": 906,
+          "endFrame": 917
+        },
+        {
+          "token": "how",
+          "start": 30.612,
+          "end": 30.752,
+          "frame": 918,
+          "endFrame": 923
+        },
+        {
+          "token": "kidney",
+          "start": 30.833,
+          "end": 31.135,
+          "frame": 925,
+          "endFrame": 934
+        },
+        {
+          "token": "guidelines",
+          "start": 31.181,
+          "end": 31.727,
+          "frame": 935,
+          "endFrame": 952
+        },
+        {
+          "token": "define",
+          "start": 31.773,
+          "end": 32.168,
+          "frame": 953,
+          "endFrame": 965
+        },
+        {
+          "token": "it.",
+          "start": 32.203,
+          "end": 32.447,
+          "frame": 966,
+          "endFrame": 973
+        },
+        {
+          "token": "A",
+          "start": 32.702,
+          "end": 32.783,
+          "frame": 981,
+          "endFrame": 984
+        },
+        {
+          "token": "rise",
+          "start": 32.876,
+          "end": 33.155,
+          "frame": 986,
+          "endFrame": 995
+        },
+        {
+          "token": "of",
+          "start": 33.201,
+          "end": 33.259,
+          "frame": 996,
+          "endFrame": 998
+        },
+        {
+          "token": "half",
+          "start": 33.341,
+          "end": 33.561,
+          "frame": 1000,
+          "endFrame": 1007
+        },
+        {
+          "token": "again",
+          "start": 33.608,
+          "end": 33.84,
+          "frame": 1008,
+          "endFrame": 1015
+        },
+        {
+          "token": "within",
+          "start": 33.886,
+          "end": 34.119,
+          "frame": 1017,
+          "endFrame": 1024
+        },
+        {
+          "token": "a",
+          "start": 34.165,
+          "end": 34.188,
+          "frame": 1025,
+          "endFrame": 1026
+        },
+        {
+          "token": "week",
+          "start": 34.246,
+          "end": 34.502,
+          "frame": 1027,
+          "endFrame": 1035
+        },
+        {
+          "token": "is",
+          "start": 34.571,
+          "end": 34.78,
+          "frame": 1037,
+          "endFrame": 1043
+        },
+        {
+          "token": "acute",
+          "start": 34.862,
+          "end": 35.314,
+          "frame": 1046,
+          "endFrame": 1059
+        },
+        {
+          "token": "kidney",
+          "start": 35.372,
+          "end": 35.721,
+          "frame": 1061,
+          "endFrame": 1072
+        },
+        {
+          "token": "injury.",
+          "start": 35.79,
+          "end": 36.417,
+          "frame": 1074,
+          "endFrame": 1093
+        },
+        {
+          "token": "Even",
+          "start": 36.754,
+          "end": 37.021,
+          "frame": 1103,
+          "endFrame": 1111
+        },
+        {
+          "token": "inside",
+          "start": 37.079,
+          "end": 37.52,
+          "frame": 1112,
+          "endFrame": 1126
+        },
+        {
+          "token": "the",
+          "start": 37.555,
+          "end": 37.625,
+          "frame": 1127,
+          "endFrame": 1129
+        },
+        {
+          "token": "normal",
+          "start": 37.694,
+          "end": 38.054,
+          "frame": 1131,
+          "endFrame": 1142
+        },
+        {
+          "token": "range.",
+          "start": 38.136,
+          "end": 38.983,
+          "frame": 1144,
+          "endFrame": 1170
+        }
+      ],
+      "to": 1185,
+      "speechEnd": 1170,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S10",
+      "text": "Then the number told you nothing. The direction told you everything.",
+      "from": 1185,
+      "words": [
+        {
+          "token": "Then",
+          "start": 39.584,
+          "end": 39.851,
+          "frame": 1188,
+          "endFrame": 1196
+        },
+        {
+          "token": "the",
+          "start": 39.921,
+          "end": 39.99,
+          "frame": 1198,
+          "endFrame": 1200
+        },
+        {
+          "token": "number",
+          "start": 40.037,
+          "end": 40.257,
+          "frame": 1201,
+          "endFrame": 1208
+        },
+        {
+          "token": "told",
+          "start": 40.304,
+          "end": 40.513,
+          "frame": 1209,
+          "endFrame": 1215
+        },
+        {
+          "token": "you",
+          "start": 40.559,
+          "end": 40.641,
+          "frame": 1217,
+          "endFrame": 1219
+        },
+        {
+          "token": "nothing.",
+          "start": 40.71,
+          "end": 41.244,
+          "frame": 1221,
+          "endFrame": 1237
+        },
+        {
+          "token": "The",
+          "start": 41.674,
+          "end": 41.79,
+          "frame": 1250,
+          "endFrame": 1254
+        },
+        {
+          "token": "direction",
+          "start": 41.836,
+          "end": 42.324,
+          "frame": 1255,
+          "endFrame": 1270
+        },
+        {
+          "token": "told",
+          "start": 42.394,
+          "end": 42.614,
+          "frame": 1272,
+          "endFrame": 1278
+        },
+        {
+          "token": "you",
+          "start": 42.661,
+          "end": 42.742,
+          "frame": 1280,
+          "endFrame": 1282
+        },
+        {
+          "token": "everything.",
+          "start": 42.823,
+          "end": 43.671,
+          "frame": 1285,
+          "endFrame": 1310
+        }
+      ],
+      "to": 1321,
+      "speechEnd": 1310,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S11",
+      "text": "And nobody put the two side by side.",
+      "from": 1321,
+      "words": [
+        {
+          "token": "And",
+          "start": 44.12,
+          "end": 44.294,
+          "frame": 1324,
+          "endFrame": 1329
+        },
+        {
+          "token": "nobody",
+          "start": 44.375,
+          "end": 44.735,
+          "frame": 1331,
+          "endFrame": 1342
+        },
+        {
+          "token": "put",
+          "start": 44.782,
+          "end": 44.944,
+          "frame": 1343,
+          "endFrame": 1348
+        },
+        {
+          "token": "the",
+          "start": 44.979,
+          "end": 45.049,
+          "frame": 1349,
+          "endFrame": 1351
+        },
+        {
+          "token": "two",
+          "start": 45.095,
+          "end": 45.258,
+          "frame": 1353,
+          "endFrame": 1358
+        },
+        {
+          "token": "side",
+          "start": 45.339,
+          "end": 45.583,
+          "frame": 1360,
+          "endFrame": 1367
+        },
+        {
+          "token": "by",
+          "start": 45.618,
+          "end": 45.722,
+          "frame": 1369,
+          "endFrame": 1372
+        },
+        {
+          "token": "side.",
+          "start": 45.792,
+          "end": 46.488,
+          "frame": 1374,
+          "endFrame": 1395
+        }
+      ],
+      "to": 1410,
+      "speechEnd": 1395,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S12",
+      "text": "A sailor writes the reading down every hour. One log. Side by side.",
+      "from": 1410,
+      "words": [
+        {
+          "token": "A",
+          "start": 47.089,
+          "end": 47.17,
+          "frame": 1413,
+          "endFrame": 1415
+        },
+        {
+          "token": "sailor",
+          "start": 47.263,
+          "end": 47.635,
+          "frame": 1418,
+          "endFrame": 1429
+        },
+        {
+          "token": "writes",
+          "start": 47.669,
+          "end": 47.913,
+          "frame": 1430,
+          "endFrame": 1437
+        },
+        {
+          "token": "the",
+          "start": 47.96,
+          "end": 48.029,
+          "frame": 1439,
+          "endFrame": 1441
+        },
+        {
+          "token": "reading",
+          "start": 48.099,
+          "end": 48.354,
+          "frame": 1443,
+          "endFrame": 1451
+        },
+        {
+          "token": "down",
+          "start": 48.424,
+          "end": 48.703,
+          "frame": 1453,
+          "endFrame": 1461
+        },
+        {
+          "token": "every",
+          "start": 48.796,
+          "end": 49.039,
+          "frame": 1464,
+          "endFrame": 1471
+        },
+        {
+          "token": "hour.",
+          "start": 49.109,
+          "end": 49.632,
+          "frame": 1473,
+          "endFrame": 1489
+        },
+        {
+          "token": "One",
+          "start": 50.119,
+          "end": 50.363,
+          "frame": 1504,
+          "endFrame": 1511
+        },
+        {
+          "token": "log.",
+          "start": 50.409,
+          "end": 50.839,
+          "frame": 1512,
+          "endFrame": 1525
+        },
+        {
+          "token": "Side",
+          "start": 50.967,
+          "end": 51.292,
+          "frame": 1529,
+          "endFrame": 1539
+        },
+        {
+          "token": "by",
+          "start": 51.327,
+          "end": 51.478,
+          "frame": 1540,
+          "endFrame": 1544
+        },
+        {
+          "token": "side.",
+          "start": 51.57,
+          "end": 52.337,
+          "frame": 1547,
+          "endFrame": 1570
+        }
+      ],
+      "to": 1581,
+      "speechEnd": 1570,
+      "speaker": "OLD"
+    },
+    {
+      "id": "S13",
+      "text": "So her results go on one line. Each new one checked against her own last one, not only the range. If it jumps, someone calls her that day.",
+      "from": 1581,
+      "words": [
+        {
+          "token": "So",
+          "start": 52.786,
+          "end": 52.972,
+          "frame": 1584,
+          "endFrame": 1589
+        },
+        {
+          "token": "her",
+          "start": 53.053,
+          "end": 53.146,
+          "frame": 1592,
+          "endFrame": 1594
+        },
+        {
+          "token": "results",
+          "start": 53.204,
+          "end": 53.564,
+          "frame": 1596,
+          "endFrame": 1607
+        },
+        {
+          "token": "go",
+          "start": 53.61,
+          "end": 53.726,
+          "frame": 1608,
+          "endFrame": 1612
+        },
+        {
+          "token": "on",
+          "start": 53.819,
+          "end": 53.959,
+          "frame": 1615,
+          "endFrame": 1619
+        },
+        {
+          "token": "one",
+          "start": 54.051,
+          "end": 54.307,
+          "frame": 1622,
+          "endFrame": 1629
+        },
+        {
+          "token": "line.",
+          "start": 54.365,
+          "end": 54.876,
+          "frame": 1631,
+          "endFrame": 1646
+        },
+        {
+          "token": "Each",
+          "start": 55.131,
+          "end": 55.398,
+          "frame": 1654,
+          "endFrame": 1662
+        },
+        {
+          "token": "new",
+          "start": 55.514,
+          "end": 55.7,
+          "frame": 1665,
+          "endFrame": 1671
+        },
+        {
+          "token": "one",
+          "start": 55.781,
+          "end": 55.979,
+          "frame": 1673,
+          "endFrame": 1679
+        },
+        {
+          "token": "checked",
+          "start": 56.025,
+          "end": 56.339,
+          "frame": 1681,
+          "endFrame": 1690
+        },
+        {
+          "token": "against",
+          "start": 56.373,
+          "end": 56.664,
+          "frame": 1691,
+          "endFrame": 1700
+        },
+        {
+          "token": "her",
+          "start": 56.722,
+          "end": 56.826,
+          "frame": 1702,
+          "endFrame": 1705
+        },
+        {
+          "token": "own",
+          "start": 56.884,
+          "end": 57.07,
+          "frame": 1707,
+          "endFrame": 1712
+        },
+        {
+          "token": "last",
+          "start": 57.14,
+          "end": 57.442,
+          "frame": 1714,
+          "endFrame": 1723
+        },
+        {
+          "token": "one,",
+          "start": 57.534,
+          "end": 57.918,
+          "frame": 1726,
+          "endFrame": 1738
+        },
+        {
+          "token": "not",
+          "start": 58.103,
+          "end": 58.301,
+          "frame": 1743,
+          "endFrame": 1749
+        },
+        {
+          "token": "only",
+          "start": 58.347,
+          "end": 58.545,
+          "frame": 1750,
+          "endFrame": 1756
+        },
+        {
+          "token": "the",
+          "start": 58.591,
+          "end": 58.661,
+          "frame": 1758,
+          "endFrame": 1760
+        },
+        {
+          "token": "range.",
+          "start": 58.73,
+          "end": 59.241,
+          "frame": 1762,
+          "endFrame": 1777
+        },
+        {
+          "token": "If",
+          "start": 59.531,
+          "end": 59.682,
+          "frame": 1786,
+          "endFrame": 1790
+        },
+        {
+          "token": "it",
+          "start": 59.74,
+          "end": 59.81,
+          "frame": 1792,
+          "endFrame": 1794
+        },
+        {
+          "token": "jumps,",
+          "start": 59.856,
+          "end": 60.356,
+          "frame": 1796,
+          "endFrame": 1811
+        },
+        {
+          "token": "someone",
+          "start": 60.541,
+          "end": 60.948,
+          "frame": 1816,
+          "endFrame": 1828
+        },
+        {
+          "token": "calls",
+          "start": 60.994,
+          "end": 61.25,
+          "frame": 1830,
+          "endFrame": 1838
+        },
+        {
+          "token": "her",
+          "start": 61.296,
+          "end": 61.377,
+          "frame": 1839,
+          "endFrame": 1841
+        },
+        {
+          "token": "that",
+          "start": 61.435,
+          "end": 61.586,
+          "frame": 1843,
+          "endFrame": 1848
+        },
+        {
+          "token": "day.",
+          "start": 61.633,
+          "end": 62.213,
+          "frame": 1849,
+          "endFrame": 1866
+        }
+      ],
+      "to": 1881,
+      "speechEnd": 1866,
+      "speaker": "YOUNG"
+    },
+    {
+      "id": "S14",
+      "text": "Fair weather is a number. A storm is a direction.",
+      "from": 1881,
+      "words": [
+        {
+          "token": "Fair",
+          "start": 62.814,
+          "end": 63.116,
+          "frame": 1884,
+          "endFrame": 1893
+        },
+        {
+          "token": "weather",
+          "start": 63.162,
+          "end": 63.418,
+          "frame": 1895,
+          "endFrame": 1903
+        },
+        {
+          "token": "is",
+          "start": 63.487,
+          "end": 63.569,
+          "frame": 1905,
+          "endFrame": 1907
+        },
+        {
+          "token": "a",
+          "start": 63.615,
+          "end": 63.638,
+          "frame": 1908,
+          "endFrame": 1909
+        },
+        {
+          "token": "number.",
+          "start": 63.72,
+          "end": 64.242,
+          "frame": 1912,
+          "endFrame": 1927
+        },
+        {
+          "token": "A",
+          "start": 64.381,
+          "end": 64.463,
+          "frame": 1931,
+          "endFrame": 1934
+        },
+        {
+          "token": "storm",
+          "start": 64.555,
+          "end": 64.927,
+          "frame": 1937,
+          "endFrame": 1948
+        },
+        {
+          "token": "is",
+          "start": 64.997,
+          "end": 65.066,
+          "frame": 1950,
+          "endFrame": 1952
+        },
+        {
+          "token": "a",
+          "start": 65.113,
+          "end": 65.136,
+          "frame": 1953,
+          "endFrame": 1954
+        },
+        {
+          "token": "direction.",
+          "start": 65.182,
+          "end": 66.251,
+          "frame": 1955,
+          "endFrame": 1988
+        }
+      ],
+      "to": 2048,
+      "speechEnd": 1988,
+      "speaker": "OLD"
+    }
+  ]
+}

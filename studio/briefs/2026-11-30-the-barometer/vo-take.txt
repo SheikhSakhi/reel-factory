@@ -1,0 +1,14 @@
+[S1] YOUNG: Barometer says fair. Why tie down the boats?
+[S2] OLD: An hour ago it read higher. And the hour before that, higher still.
+[S3] YOUNG: But it still says fair.
+[S4] OLD: Don't read the number. Read the direction.
+[S5] YOUNG: A patient of mine. Her kidney test came back normal today.
+[S6] OLD: And the one before?
+[S7] YOUNG: Last week, zero point six. Today, one point zero. Both marked normal.
+[S8] OLD: So the needle still says fair. But it moved fast.
+[S9] YOUNG: That's how kidney guidelines define it. A rise of half again within a week is acute kidney injury. Even inside the normal range.
+[S10] OLD: Then the number told you nothing. The direction told you everything.
+[S11] YOUNG: And nobody put the two side by side.
+[S12] OLD: A sailor writes the reading down every hour. One log. Side by side.
+[S13] YOUNG: So her results go on one line. Each new one checked against her own last one, not only the range. If it jumps, someone calls her that day.
+[S14] OLD: Fair weather is a number. A storm is a direction.
