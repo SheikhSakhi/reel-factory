@@ -1,0 +1,1041 @@
+{
+  "file": "vo/2026-12-02-the-27-hour-day/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1477,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "cjVigY5qzO86Huf0OWal",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.97
+      },
+      "gap": 0.35
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Your doctor would need a twenty-seven hour day.",
+      "from": 0,
+      "words": [
+        {
+          "token": "Your",
+          "start": 0.0,
+          "end": 0.209,
+          "frame": 0,
+          "endFrame": 6
+        },
+        {
+          "token": "doctor",
+          "start": 0.255,
+          "end": 0.522,
+          "frame": 8,
+          "endFrame": 16
+        },
+        {
+          "token": "would",
+          "start": 0.557,
+          "end": 0.708,
+          "frame": 17,
+          "endFrame": 21
+        },
+        {
+          "token": "need",
+          "start": 0.743,
+          "end": 0.906,
+          "frame": 22,
+          "endFrame": 27
+        },
+        {
+          "token": "a",
+          "start": 0.94,
+          "end": 0.975,
+          "frame": 28,
+          "endFrame": 29
+        },
+        {
+          "token": "twenty-seven",
+          "start": 1.022,
+          "end": 1.544,
+          "frame": 31,
+          "endFrame": 46
+        },
+        {
+          "token": "hour",
+          "start": 1.579,
+          "end": 1.753,
+          "frame": 47,
+          "endFrame": 53
+        },
+        {
+          "token": "day.",
+          "start": 1.823,
+          "end": 2.368,
+          "frame": 55,
+          "endFrame": 71
+        }
+      ],
+      "to": 79,
+      "speechEnd": 71,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "That's not a complaint. It's arithmetic.",
+      "from": 79,
+      "words": [
+        {
+          "token": "That's",
+          "start": 2.718,
+          "end": 2.973,
+          "frame": 82,
+          "endFrame": 89
+        },
+        {
+          "token": "not",
+          "start": 3.02,
+          "end": 3.136,
+          "frame": 91,
+          "endFrame": 94
+        },
+        {
+          "token": "a",
+          "start": 3.171,
+          "end": 3.194,
+          "frame": 95,
+          "endFrame": 96
+        },
+        {
+          "token": "complaint.",
+          "start": 3.229,
+          "end": 3.705,
+          "frame": 97,
+          "endFrame": 111
+        },
+        {
+          "token": "It's",
+          "start": 3.74,
+          "end": 3.937,
+          "frame": 112,
+          "endFrame": 118
+        },
+        {
+          "token": "arithmetic.",
+          "start": 3.972,
+          "end": 4.854,
+          "frame": 119,
+          "endFrame": 146
+        }
+      ],
+      "to": 153,
+      "speechEnd": 146,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "Researchers took a typical family doctor's list, two and a half thousand adults, and added up everything the guidelines ask for.",
+      "from": 153,
+      "words": [
+        {
+          "token": "Researchers",
+          "start": 5.205,
+          "end": 5.867,
+          "frame": 156,
+          "endFrame": 176
+        },
+        {
+          "token": "took",
+          "start": 5.925,
+          "end": 6.099,
+          "frame": 178,
+          "endFrame": 183
+        },
+        {
+          "token": "a",
+          "start": 6.145,
+          "end": 6.169,
+          "frame": 184,
+          "endFrame": 185
+        },
+        {
+          "token": "typical",
+          "start": 6.238,
+          "end": 6.587,
+          "frame": 187,
+          "endFrame": 198
+        },
+        {
+          "token": "family",
+          "start": 6.656,
+          "end": 6.97,
+          "frame": 200,
+          "endFrame": 209
+        },
+        {
+          "token": "doctor's",
+          "start": 7.028,
+          "end": 7.457,
+          "frame": 211,
+          "endFrame": 224
+        },
+        {
+          "token": "list,",
+          "start": 7.515,
+          "end": 7.922,
+          "frame": 225,
+          "endFrame": 238
+        },
+        {
+          "token": "two",
+          "start": 8.177,
+          "end": 8.316,
+          "frame": 245,
+          "endFrame": 249
+        },
+        {
+          "token": "and",
+          "start": 8.363,
+          "end": 8.433,
+          "frame": 251,
+          "endFrame": 253
+        },
+        {
+          "token": "a",
+          "start": 8.456,
+          "end": 8.479,
+          "frame": 254,
+          "endFrame": 254
+        },
+        {
+          "token": "half",
+          "start": 8.525,
+          "end": 8.665,
+          "frame": 256,
+          "endFrame": 260
+        },
+        {
+          "token": "thousand",
+          "start": 8.723,
+          "end": 9.094,
+          "frame": 262,
+          "endFrame": 273
+        },
+        {
+          "token": "adults,",
+          "start": 9.141,
+          "end": 9.698,
+          "frame": 274,
+          "endFrame": 291
+        },
+        {
+          "token": "and",
+          "start": 9.953,
+          "end": 10.197,
+          "frame": 299,
+          "endFrame": 306
+        },
+        {
+          "token": "added",
+          "start": 10.279,
+          "end": 10.522,
+          "frame": 308,
+          "endFrame": 316
+        },
+        {
+          "token": "up",
+          "start": 10.569,
+          "end": 10.673,
+          "frame": 317,
+          "endFrame": 320
+        },
+        {
+          "token": "everything",
+          "start": 10.766,
+          "end": 11.138,
+          "frame": 323,
+          "endFrame": 334
+        },
+        {
+          "token": "the",
+          "start": 11.173,
+          "end": 11.242,
+          "frame": 335,
+          "endFrame": 337
+        },
+        {
+          "token": "guidelines",
+          "start": 11.289,
+          "end": 11.753,
+          "frame": 339,
+          "endFrame": 353
+        },
+        {
+          "token": "ask",
+          "start": 11.811,
+          "end": 12.008,
+          "frame": 354,
+          "endFrame": 360
+        },
+        {
+          "token": "for.",
+          "start": 12.066,
+          "end": 12.635,
+          "frame": 362,
+          "endFrame": 379
+        }
+      ],
+      "to": 387,
+      "speechEnd": 379,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "Prevention: fourteen hours a day. Chronic disease: seven. New problems: two. Notes and inbox: three more.",
+      "from": 387,
+      "words": [
+        {
+          "token": "Prevention:",
+          "start": 12.985,
+          "end": 13.624,
+          "frame": 390,
+          "endFrame": 409
+        },
+        {
+          "token": "fourteen",
+          "start": 13.682,
+          "end": 14.065,
+          "frame": 410,
+          "endFrame": 422
+        },
+        {
+          "token": "hours",
+          "start": 14.088,
+          "end": 14.309,
+          "frame": 423,
+          "endFrame": 429
+        },
+        {
+          "token": "a",
+          "start": 14.355,
+          "end": 14.378,
+          "frame": 431,
+          "endFrame": 431
+        },
+        {
+          "token": "day.",
+          "start": 14.436,
+          "end": 14.785,
+          "frame": 433,
+          "endFrame": 444
+        },
+        {
+          "token": "Chronic",
+          "start": 15.04,
+          "end": 15.342,
+          "frame": 451,
+          "endFrame": 460
+        },
+        {
+          "token": "disease:",
+          "start": 15.388,
+          "end": 15.76,
+          "frame": 462,
+          "endFrame": 473
+        },
+        {
+          "token": "seven.",
+          "start": 15.783,
+          "end": 16.189,
+          "frame": 473,
+          "endFrame": 486
+        },
+        {
+          "token": "New",
+          "start": 16.271,
+          "end": 16.422,
+          "frame": 488,
+          "endFrame": 493
+        },
+        {
+          "token": "problems:",
+          "start": 16.456,
+          "end": 16.851,
+          "frame": 494,
+          "endFrame": 506
+        },
+        {
+          "token": "two.",
+          "start": 16.886,
+          "end": 17.397,
+          "frame": 507,
+          "endFrame": 522
+        },
+        {
+          "token": "Notes",
+          "start": 17.617,
+          "end": 17.873,
+          "frame": 529,
+          "endFrame": 536
+        },
+        {
+          "token": "and",
+          "start": 17.896,
+          "end": 17.977,
+          "frame": 537,
+          "endFrame": 539
+        },
+        {
+          "token": "inbox:",
+          "start": 18.012,
+          "end": 18.453,
+          "frame": 540,
+          "endFrame": 554
+        },
+        {
+          "token": "three",
+          "start": 18.488,
+          "end": 18.709,
+          "frame": 555,
+          "endFrame": 561
+        },
+        {
+          "token": "more.",
+          "start": 18.744,
+          "end": 19.347,
+          "frame": 562,
+          "endFrame": 580
+        }
+      ],
+      "to": 588,
+      "speechEnd": 580,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "Twenty-six point seven hours. Every working day.",
+      "from": 588,
+      "words": [
+        {
+          "token": "Twenty-six",
+          "start": 19.697,
+          "end": 20.173,
+          "frame": 591,
+          "endFrame": 605
+        },
+        {
+          "token": "point",
+          "start": 20.231,
+          "end": 20.417,
+          "frame": 607,
+          "endFrame": 613
+        },
+        {
+          "token": "seven",
+          "start": 20.463,
+          "end": 20.684,
+          "frame": 614,
+          "endFrame": 621
+        },
+        {
+          "token": "hours.",
+          "start": 20.719,
+          "end": 21.055,
+          "frame": 622,
+          "endFrame": 632
+        },
+        {
+          "token": "Every",
+          "start": 21.171,
+          "end": 21.415,
+          "frame": 635,
+          "endFrame": 642
+        },
+        {
+          "token": "working",
+          "start": 21.462,
+          "end": 21.74,
+          "frame": 644,
+          "endFrame": 652
+        },
+        {
+          "token": "day.",
+          "start": 21.787,
+          "end": 22.158,
+          "frame": 654,
+          "endFrame": 665
+        }
+      ],
+      "to": 672,
+      "speechEnd": 665,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "So every day, something waits. The patient in the room gets seen. The patient at home waits.",
+      "from": 672,
+      "words": [
+        {
+          "token": "So",
+          "start": 22.509,
+          "end": 22.695,
+          "frame": 675,
+          "endFrame": 681
+        },
+        {
+          "token": "every",
+          "start": 22.776,
+          "end": 22.997,
+          "frame": 683,
+          "endFrame": 690
+        },
+        {
+          "token": "day,",
+          "start": 23.055,
+          "end": 23.449,
+          "frame": 692,
+          "endFrame": 703
+        },
+        {
+          "token": "something",
+          "start": 23.542,
+          "end": 23.867,
+          "frame": 706,
+          "endFrame": 716
+        },
+        {
+          "token": "waits.",
+          "start": 23.925,
+          "end": 24.413,
+          "frame": 718,
+          "endFrame": 732
+        },
+        {
+          "token": "The",
+          "start": 24.866,
+          "end": 24.982,
+          "frame": 746,
+          "endFrame": 749
+        },
+        {
+          "token": "patient",
+          "start": 25.028,
+          "end": 25.33,
+          "frame": 751,
+          "endFrame": 760
+        },
+        {
+          "token": "in",
+          "start": 25.365,
+          "end": 25.423,
+          "frame": 761,
+          "endFrame": 763
+        },
+        {
+          "token": "the",
+          "start": 25.458,
+          "end": 25.528,
+          "frame": 764,
+          "endFrame": 766
+        },
+        {
+          "token": "room",
+          "start": 25.574,
+          "end": 25.748,
+          "frame": 767,
+          "endFrame": 772
+        },
+        {
+          "token": "gets",
+          "start": 25.806,
+          "end": 25.98,
+          "frame": 774,
+          "endFrame": 779
+        },
+        {
+          "token": "seen.",
+          "start": 26.027,
+          "end": 26.526,
+          "frame": 781,
+          "endFrame": 796
+        },
+        {
+          "token": "The",
+          "start": 26.979,
+          "end": 27.083,
+          "frame": 809,
+          "endFrame": 812
+        },
+        {
+          "token": "patient",
+          "start": 27.13,
+          "end": 27.432,
+          "frame": 814,
+          "endFrame": 823
+        },
+        {
+          "token": "at",
+          "start": 27.466,
+          "end": 27.536,
+          "frame": 824,
+          "endFrame": 826
+        },
+        {
+          "token": "home",
+          "start": 27.583,
+          "end": 27.768,
+          "frame": 827,
+          "endFrame": 833
+        },
+        {
+          "token": "waits.",
+          "start": 27.803,
+          "end": 28.453,
+          "frame": 834,
+          "endFrame": 854
+        }
+      ],
+      "to": 861,
+      "speechEnd": 854,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "The same study ran a second version. A team around the doctor: dietitians, counsellors, someone screening the inbox.",
+      "from": 861,
+      "words": [
+        {
+          "token": "The",
+          "start": 28.803,
+          "end": 28.942,
+          "frame": 864,
+          "endFrame": 868
+        },
+        {
+          "token": "same",
+          "start": 28.989,
+          "end": 29.209,
+          "frame": 870,
+          "endFrame": 876
+        },
+        {
+          "token": "study",
+          "start": 29.233,
+          "end": 29.488,
+          "frame": 877,
+          "endFrame": 885
+        },
+        {
+          "token": "ran",
+          "start": 29.546,
+          "end": 29.685,
+          "frame": 886,
+          "endFrame": 891
+        },
+        {
+          "token": "a",
+          "start": 29.732,
+          "end": 29.755,
+          "frame": 892,
+          "endFrame": 893
+        },
+        {
+          "token": "second",
+          "start": 29.813,
+          "end": 30.08,
+          "frame": 894,
+          "endFrame": 902
+        },
+        {
+          "token": "version.",
+          "start": 30.127,
+          "end": 30.533,
+          "frame": 904,
+          "endFrame": 916
+        },
+        {
+          "token": "A",
+          "start": 30.707,
+          "end": 30.788,
+          "frame": 921,
+          "endFrame": 924
+        },
+        {
+          "token": "team",
+          "start": 30.858,
+          "end": 31.032,
+          "frame": 926,
+          "endFrame": 931
+        },
+        {
+          "token": "around",
+          "start": 31.067,
+          "end": 31.264,
+          "frame": 932,
+          "endFrame": 938
+        },
+        {
+          "token": "the",
+          "start": 31.299,
+          "end": 31.369,
+          "frame": 939,
+          "endFrame": 941
+        },
+        {
+          "token": "doctor:",
+          "start": 31.415,
+          "end": 31.926,
+          "frame": 942,
+          "endFrame": 958
+        },
+        {
+          "token": "dietitians,",
+          "start": 32.182,
+          "end": 32.901,
+          "frame": 965,
+          "endFrame": 987
+        },
+        {
+          "token": "counsellors,",
+          "start": 32.948,
+          "end": 33.563,
+          "frame": 988,
+          "endFrame": 1007
+        },
+        {
+          "token": "someone",
+          "start": 33.586,
+          "end": 33.888,
+          "frame": 1008,
+          "endFrame": 1017
+        },
+        {
+          "token": "screening",
+          "start": 33.923,
+          "end": 34.306,
+          "frame": 1018,
+          "endFrame": 1029
+        },
+        {
+          "token": "the",
+          "start": 34.353,
+          "end": 34.422,
+          "frame": 1031,
+          "endFrame": 1033
+        },
+        {
+          "token": "inbox.",
+          "start": 34.48,
+          "end": 35.258,
+          "frame": 1034,
+          "endFrame": 1058
+        }
+      ],
+      "to": 1065,
+      "speechEnd": 1058,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "In their best case, the doctor's day fell to nine point three hours.",
+      "from": 1065,
+      "words": [
+        {
+          "token": "In",
+          "start": 35.608,
+          "end": 35.747,
+          "frame": 1068,
+          "endFrame": 1072
+        },
+        {
+          "token": "their",
+          "start": 35.782,
+          "end": 35.921,
+          "frame": 1073,
+          "endFrame": 1078
+        },
+        {
+          "token": "best",
+          "start": 35.98,
+          "end": 36.188,
+          "frame": 1079,
+          "endFrame": 1086
+        },
+        {
+          "token": "case,",
+          "start": 36.247,
+          "end": 36.548,
+          "frame": 1087,
+          "endFrame": 1096
+        },
+        {
+          "token": "the",
+          "start": 36.572,
+          "end": 36.653,
+          "frame": 1097,
+          "endFrame": 1100
+        },
+        {
+          "token": "doctor's",
+          "start": 36.711,
+          "end": 37.059,
+          "frame": 1101,
+          "endFrame": 1112
+        },
+        {
+          "token": "day",
+          "start": 37.094,
+          "end": 37.245,
+          "frame": 1113,
+          "endFrame": 1117
+        },
+        {
+          "token": "fell",
+          "start": 37.303,
+          "end": 37.477,
+          "frame": 1119,
+          "endFrame": 1124
+        },
+        {
+          "token": "to",
+          "start": 37.535,
+          "end": 37.617,
+          "frame": 1126,
+          "endFrame": 1129
+        },
+        {
+          "token": "nine",
+          "start": 37.733,
+          "end": 37.965,
+          "frame": 1132,
+          "endFrame": 1139
+        },
+        {
+          "token": "point",
+          "start": 38.011,
+          "end": 38.209,
+          "frame": 1140,
+          "endFrame": 1146
+        },
+        {
+          "token": "three",
+          "start": 38.255,
+          "end": 38.487,
+          "frame": 1148,
+          "endFrame": 1155
+        },
+        {
+          "token": "hours.",
+          "start": 38.522,
+          "end": 39.23,
+          "frame": 1156,
+          "endFrame": 1177
+        }
+      ],
+      "to": 1184,
+      "speechEnd": 1177,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S9",
+      "text": "Not a faster doctor. A doctor who only does what only a doctor can do.",
+      "from": 1184,
+      "words": [
+        {
+          "token": "Not",
+          "start": 39.581,
+          "end": 39.812,
+          "frame": 1187,
+          "endFrame": 1194
+        },
+        {
+          "token": "a",
+          "start": 39.848,
+          "end": 39.87,
+          "frame": 1195,
+          "endFrame": 1196
+        },
+        {
+          "token": "faster",
+          "start": 39.928,
+          "end": 40.312,
+          "frame": 1198,
+          "endFrame": 1209
+        },
+        {
+          "token": "doctor.",
+          "start": 40.37,
+          "end": 40.846,
+          "frame": 1211,
+          "endFrame": 1225
+        },
+        {
+          "token": "A",
+          "start": 41.136,
+          "end": 41.206,
+          "frame": 1234,
+          "endFrame": 1236
+        },
+        {
+          "token": "doctor",
+          "start": 41.288,
+          "end": 41.601,
+          "frame": 1239,
+          "endFrame": 1248
+        },
+        {
+          "token": "who",
+          "start": 41.648,
+          "end": 41.752,
+          "frame": 1249,
+          "endFrame": 1253
+        },
+        {
+          "token": "only",
+          "start": 41.845,
+          "end": 42.099,
+          "frame": 1255,
+          "endFrame": 1263
+        },
+        {
+          "token": "does",
+          "start": 42.157,
+          "end": 42.391,
+          "frame": 1265,
+          "endFrame": 1272
+        },
+        {
+          "token": "what",
+          "start": 42.425,
+          "end": 42.575,
+          "frame": 1273,
+          "endFrame": 1277
+        },
+        {
+          "token": "only",
+          "start": 42.645,
+          "end": 42.877,
+          "frame": 1279,
+          "endFrame": 1286
+        },
+        {
+          "token": "a",
+          "start": 42.925,
+          "end": 42.947,
+          "frame": 1288,
+          "endFrame": 1288
+        },
+        {
+          "token": "doctor",
+          "start": 43.005,
+          "end": 43.285,
+          "frame": 1290,
+          "endFrame": 1299
+        },
+        {
+          "token": "can",
+          "start": 43.343,
+          "end": 43.47,
+          "frame": 1300,
+          "endFrame": 1304
+        },
+        {
+          "token": "do.",
+          "start": 43.528,
+          "end": 44.132,
+          "frame": 1306,
+          "endFrame": 1324
+        }
+      ],
+      "to": 1331,
+      "speechEnd": 1324,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S10",
+      "text": "The day never needed more hours. It needed more hands.",
+      "from": 1331,
+      "words": [
+        {
+          "token": "The",
+          "start": 44.482,
+          "end": 44.633,
+          "frame": 1334,
+          "endFrame": 1339
+        },
+        {
+          "token": "day",
+          "start": 44.679,
+          "end": 44.795,
+          "frame": 1340,
+          "endFrame": 1344
+        },
+        {
+          "token": "never",
+          "start": 44.854,
+          "end": 45.028,
+          "frame": 1346,
+          "endFrame": 1351
+        },
+        {
+          "token": "needed",
+          "start": 45.074,
+          "end": 45.306,
+          "frame": 1352,
+          "endFrame": 1359
+        },
+        {
+          "token": "more",
+          "start": 45.341,
+          "end": 45.492,
+          "frame": 1360,
+          "endFrame": 1365
+        },
+        {
+          "token": "hours.",
+          "start": 45.527,
+          "end": 45.898,
+          "frame": 1366,
+          "endFrame": 1377
+        },
+        {
+          "token": "It",
+          "start": 45.945,
+          "end": 46.061,
+          "frame": 1378,
+          "endFrame": 1382
+        },
+        {
+          "token": "needed",
+          "start": 46.107,
+          "end": 46.328,
+          "frame": 1383,
+          "endFrame": 1390
+        },
+        {
+          "token": "more",
+          "start": 46.363,
+          "end": 46.514,
+          "frame": 1391,
+          "endFrame": 1395
+        },
+        {
+          "token": "hands.",
+          "start": 46.56,
+          "end": 47.222,
+          "frame": 1397,
+          "endFrame": 1417
+        }
+      ],
+      "to": 1477,
+      "speechEnd": 1417,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
