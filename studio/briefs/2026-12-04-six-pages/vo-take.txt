@@ -1,0 +1,13 @@
+[S1] DAUGHTER: Mum, what did the doctor say?
+[S2] MUM: A lot. He was very kind. I nodded at everything.
+[S3] DAUGHTER: And what do you remember?
+[S4] MUM: That the coffee was terrible.
+[S5] DAUGHTER: That's normal, Mum. People forget most of what a doctor tells them. Almost straight away.
+[S6] MUM: They gave me papers. Six pages. Very small print.
+[S7] DAUGHTER: Read me the part about when to call them.
+[S8] MUM: I'm looking. I can't find that part.
+[S9] DAUGHTER: In one study, seventy-eight percent of patients leaving the emergency room missed part of what they were told. Most of them never knew.
+[S10] DAUGHTER: So who's checking on you tomorrow?
+[S11] MUM: I thought you were.
+[S12] MUM: Wait. The clinic just wrote. One page. What to watch, when to call. And they'll check in on day two.
+[S13] DAUGHTER: Good. Then nobody has to remember.

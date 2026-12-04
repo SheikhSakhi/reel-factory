@@ -1,0 +1,4 @@
+{
+  "MUM": {"voice": "en-GB-SoniaNeural", "rate": "-6%", "elevenlabs_voice": "pFZP5JQG7iQjIQuC4Bku", "elevenlabs_settings": {"stability": 0.55, "similarity_boost": 0.75, "style": 0.15, "speed": 0.93}, "gap": 0.5},
+  "DAUGHTER": {"voice": "en-US-EmmaMultilingualNeural", "rate": "-4%", "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL", "elevenlabs_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "speed": 0.97}, "gap": 0.4}
+}

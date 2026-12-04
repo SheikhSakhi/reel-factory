@@ -1,0 +1,1041 @@
+{
+  "file": "vo/2026-12-04-six-pages/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1462,
+  "cast": {
+    "MUM": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%",
+      "elevenlabs_voice": "pFZP5JQG7iQjIQuC4Bku",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.93
+      },
+      "gap": 0.5
+    },
+    "DAUGHTER": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.97
+      },
+      "gap": 0.4
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Mum, what did the doctor say?",
+      "from": 0,
+      "words": [
+        {
+          "token": "Mum,",
+          "start": 0.0,
+          "end": 0.406,
+          "frame": 0,
+          "endFrame": 12
+        },
+        {
+          "token": "what",
+          "start": 0.453,
+          "end": 0.604,
+          "frame": 14,
+          "endFrame": 18
+        },
+        {
+          "token": "did",
+          "start": 0.639,
+          "end": 0.731,
+          "frame": 19,
+          "endFrame": 22
+        },
+        {
+          "token": "the",
+          "start": 0.755,
+          "end": 0.824,
+          "frame": 23,
+          "endFrame": 25
+        },
+        {
+          "token": "doctor",
+          "start": 0.859,
+          "end": 1.161,
+          "frame": 26,
+          "endFrame": 35
+        },
+        {
+          "token": "say?",
+          "start": 1.219,
+          "end": 1.765,
+          "frame": 37,
+          "endFrame": 53
+        }
+      ],
+      "to": 65,
+      "speechEnd": 53,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S2",
+      "text": "A lot. He was very kind. I nodded at everything.",
+      "from": 65,
+      "words": [
+        {
+          "token": "A",
+          "start": 2.265,
+          "end": 2.346,
+          "frame": 68,
+          "endFrame": 70
+        },
+        {
+          "token": "lot.",
+          "start": 2.474,
+          "end": 2.962,
+          "frame": 74,
+          "endFrame": 89
+        },
+        {
+          "token": "He",
+          "start": 3.31,
+          "end": 3.426,
+          "frame": 99,
+          "endFrame": 103
+        },
+        {
+          "token": "was",
+          "start": 3.472,
+          "end": 3.565,
+          "frame": 104,
+          "endFrame": 107
+        },
+        {
+          "token": "very",
+          "start": 3.612,
+          "end": 3.798,
+          "frame": 108,
+          "endFrame": 114
+        },
+        {
+          "token": "kind.",
+          "start": 3.856,
+          "end": 4.366,
+          "frame": 116,
+          "endFrame": 131
+        },
+        {
+          "token": "I",
+          "start": 4.552,
+          "end": 4.61,
+          "frame": 137,
+          "endFrame": 138
+        },
+        {
+          "token": "nodded",
+          "start": 4.738,
+          "end": 4.993,
+          "frame": 142,
+          "endFrame": 150
+        },
+        {
+          "token": "at",
+          "start": 5.028,
+          "end": 5.086,
+          "frame": 151,
+          "endFrame": 153
+        },
+        {
+          "token": "everything.",
+          "start": 5.144,
+          "end": 5.841,
+          "frame": 154,
+          "endFrame": 175
+        }
+      ],
+      "to": 184,
+      "speechEnd": 175,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S3",
+      "text": "And what do you remember?",
+      "from": 184,
+      "words": [
+        {
+          "token": "And",
+          "start": 6.241,
+          "end": 6.415,
+          "frame": 187,
+          "endFrame": 192
+        },
+        {
+          "token": "what",
+          "start": 6.473,
+          "end": 6.647,
+          "frame": 194,
+          "endFrame": 199
+        },
+        {
+          "token": "do",
+          "start": 6.682,
+          "end": 6.74,
+          "frame": 200,
+          "endFrame": 202
+        },
+        {
+          "token": "you",
+          "start": 6.81,
+          "end": 6.88,
+          "frame": 204,
+          "endFrame": 206
+        },
+        {
+          "token": "remember?",
+          "start": 6.949,
+          "end": 7.634,
+          "frame": 208,
+          "endFrame": 229
+        }
+      ],
+      "to": 241,
+      "speechEnd": 229,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S4",
+      "text": "That the coffee was terrible.",
+      "from": 241,
+      "words": [
+        {
+          "token": "That",
+          "start": 8.134,
+          "end": 8.331,
+          "frame": 244,
+          "endFrame": 250
+        },
+        {
+          "token": "the",
+          "start": 8.366,
+          "end": 8.436,
+          "frame": 251,
+          "endFrame": 253
+        },
+        {
+          "token": "coffee",
+          "start": 8.482,
+          "end": 8.749,
+          "frame": 254,
+          "endFrame": 262
+        },
+        {
+          "token": "was",
+          "start": 8.784,
+          "end": 8.889,
+          "frame": 264,
+          "endFrame": 267
+        },
+        {
+          "token": "terrible.",
+          "start": 8.947,
+          "end": 9.713,
+          "frame": 268,
+          "endFrame": 291
+        }
+      ],
+      "to": 300,
+      "speechEnd": 291,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S5",
+      "text": "That's normal, Mum. People forget most of what a doctor tells them. Almost straight away.",
+      "from": 300,
+      "words": [
+        {
+          "token": "That's",
+          "start": 10.113,
+          "end": 10.426,
+          "frame": 303,
+          "endFrame": 313
+        },
+        {
+          "token": "normal,",
+          "start": 10.485,
+          "end": 10.81,
+          "frame": 315,
+          "endFrame": 324
+        },
+        {
+          "token": "Mum.",
+          "start": 10.833,
+          "end": 11.181,
+          "frame": 325,
+          "endFrame": 335
+        },
+        {
+          "token": "People",
+          "start": 11.355,
+          "end": 11.634,
+          "frame": 341,
+          "endFrame": 349
+        },
+        {
+          "token": "forget",
+          "start": 11.669,
+          "end": 11.913,
+          "frame": 350,
+          "endFrame": 357
+        },
+        {
+          "token": "most",
+          "start": 11.959,
+          "end": 12.133,
+          "frame": 359,
+          "endFrame": 364
+        },
+        {
+          "token": "of",
+          "start": 12.168,
+          "end": 12.214,
+          "frame": 365,
+          "endFrame": 366
+        },
+        {
+          "token": "what",
+          "start": 12.249,
+          "end": 12.365,
+          "frame": 367,
+          "endFrame": 371
+        },
+        {
+          "token": "a",
+          "start": 12.4,
+          "end": 12.423,
+          "frame": 372,
+          "endFrame": 373
+        },
+        {
+          "token": "doctor",
+          "start": 12.47,
+          "end": 12.795,
+          "frame": 374,
+          "endFrame": 384
+        },
+        {
+          "token": "tells",
+          "start": 12.841,
+          "end": 13.097,
+          "frame": 385,
+          "endFrame": 393
+        },
+        {
+          "token": "them.",
+          "start": 13.143,
+          "end": 13.422,
+          "frame": 394,
+          "endFrame": 403
+        },
+        {
+          "token": "Almost",
+          "start": 13.642,
+          "end": 14.002,
+          "frame": 409,
+          "endFrame": 420
+        },
+        {
+          "token": "straight",
+          "start": 14.037,
+          "end": 14.304,
+          "frame": 421,
+          "endFrame": 429
+        },
+        {
+          "token": "away.",
+          "start": 14.327,
+          "end": 14.943,
+          "frame": 430,
+          "endFrame": 448
+        }
+      ],
+      "to": 460,
+      "speechEnd": 448,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S6",
+      "text": "They gave me papers. Six pages. Very small print.",
+      "from": 460,
+      "words": [
+        {
+          "token": "They",
+          "start": 15.443,
+          "end": 15.629,
+          "frame": 463,
+          "endFrame": 469
+        },
+        {
+          "token": "gave",
+          "start": 15.675,
+          "end": 15.849,
+          "frame": 470,
+          "endFrame": 475
+        },
+        {
+          "token": "me",
+          "start": 15.884,
+          "end": 15.965,
+          "frame": 477,
+          "endFrame": 479
+        },
+        {
+          "token": "papers.",
+          "start": 16.023,
+          "end": 16.639,
+          "frame": 481,
+          "endFrame": 499
+        },
+        {
+          "token": "Six",
+          "start": 16.801,
+          "end": 17.08,
+          "frame": 504,
+          "endFrame": 512
+        },
+        {
+          "token": "pages.",
+          "start": 17.15,
+          "end": 17.707,
+          "frame": 514,
+          "endFrame": 531
+        },
+        {
+          "token": "Very",
+          "start": 17.811,
+          "end": 18.078,
+          "frame": 534,
+          "endFrame": 542
+        },
+        {
+          "token": "small",
+          "start": 18.125,
+          "end": 18.357,
+          "frame": 544,
+          "endFrame": 551
+        },
+        {
+          "token": "print.",
+          "start": 18.415,
+          "end": 18.972,
+          "frame": 552,
+          "endFrame": 569
+        }
+      ],
+      "to": 578,
+      "speechEnd": 569,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S7",
+      "text": "Read me the part about when to call them.",
+      "from": 578,
+      "words": [
+        {
+          "token": "Read",
+          "start": 19.372,
+          "end": 19.627,
+          "frame": 581,
+          "endFrame": 589
+        },
+        {
+          "token": "me",
+          "start": 19.685,
+          "end": 19.79,
+          "frame": 591,
+          "endFrame": 594
+        },
+        {
+          "token": "the",
+          "start": 19.836,
+          "end": 19.906,
+          "frame": 595,
+          "endFrame": 597
+        },
+        {
+          "token": "part",
+          "start": 19.952,
+          "end": 20.173,
+          "frame": 599,
+          "endFrame": 605
+        },
+        {
+          "token": "about",
+          "start": 20.208,
+          "end": 20.463,
+          "frame": 606,
+          "endFrame": 614
+        },
+        {
+          "token": "when",
+          "start": 20.521,
+          "end": 20.684,
+          "frame": 616,
+          "endFrame": 621
+        },
+        {
+          "token": "to",
+          "start": 20.73,
+          "end": 20.777,
+          "frame": 622,
+          "endFrame": 623
+        },
+        {
+          "token": "call",
+          "start": 20.823,
+          "end": 21.009,
+          "frame": 625,
+          "endFrame": 630
+        },
+        {
+          "token": "them.",
+          "start": 21.067,
+          "end": 21.508,
+          "frame": 632,
+          "endFrame": 645
+        }
+      ],
+      "to": 657,
+      "speechEnd": 645,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S8",
+      "text": "I'm looking. I can't find that part.",
+      "from": 657,
+      "words": [
+        {
+          "token": "I'm",
+          "start": 22.008,
+          "end": 22.171,
+          "frame": 660,
+          "endFrame": 665
+        },
+        {
+          "token": "looking.",
+          "start": 22.217,
+          "end": 22.693,
+          "frame": 667,
+          "endFrame": 681
+        },
+        {
+          "token": "I",
+          "start": 22.914,
+          "end": 22.96,
+          "frame": 687,
+          "endFrame": 689
+        },
+        {
+          "token": "can't",
+          "start": 23.03,
+          "end": 23.215,
+          "frame": 691,
+          "endFrame": 696
+        },
+        {
+          "token": "find",
+          "start": 23.25,
+          "end": 23.413,
+          "frame": 698,
+          "endFrame": 702
+        },
+        {
+          "token": "that",
+          "start": 23.448,
+          "end": 23.552,
+          "frame": 703,
+          "endFrame": 707
+        },
+        {
+          "token": "part.",
+          "start": 23.599,
+          "end": 24.237,
+          "frame": 708,
+          "endFrame": 727
+        }
+      ],
+      "to": 736,
+      "speechEnd": 727,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S9",
+      "text": "In one study, seventy-eight percent of patients leaving the emergency room missed part of what they were told. Most of them never knew.",
+      "from": 736,
+      "words": [
+        {
+          "token": "In",
+          "start": 24.637,
+          "end": 24.788,
+          "frame": 739,
+          "endFrame": 744
+        },
+        {
+          "token": "one",
+          "start": 24.858,
+          "end": 25.09,
+          "frame": 746,
+          "endFrame": 753
+        },
+        {
+          "token": "study,",
+          "start": 25.136,
+          "end": 25.694,
+          "frame": 754,
+          "endFrame": 771
+        },
+        {
+          "token": "seventy-eight",
+          "start": 26.03,
+          "end": 26.634,
+          "frame": 781,
+          "endFrame": 799
+        },
+        {
+          "token": "percent",
+          "start": 26.669,
+          "end": 27.005,
+          "frame": 800,
+          "endFrame": 810
+        },
+        {
+          "token": "of",
+          "start": 27.04,
+          "end": 27.098,
+          "frame": 811,
+          "endFrame": 813
+        },
+        {
+          "token": "patients",
+          "start": 27.145,
+          "end": 27.586,
+          "frame": 814,
+          "endFrame": 828
+        },
+        {
+          "token": "leaving",
+          "start": 27.667,
+          "end": 28.004,
+          "frame": 830,
+          "endFrame": 840
+        },
+        {
+          "token": "the",
+          "start": 28.062,
+          "end": 28.132,
+          "frame": 842,
+          "endFrame": 844
+        },
+        {
+          "token": "emergency",
+          "start": 28.19,
+          "end": 28.666,
+          "frame": 846,
+          "endFrame": 860
+        },
+        {
+          "token": "room",
+          "start": 28.735,
+          "end": 28.956,
+          "frame": 862,
+          "endFrame": 869
+        },
+        {
+          "token": "missed",
+          "start": 29.107,
+          "end": 29.432,
+          "frame": 873,
+          "endFrame": 883
+        },
+        {
+          "token": "part",
+          "start": 29.49,
+          "end": 29.769,
+          "frame": 885,
+          "endFrame": 893
+        },
+        {
+          "token": "of",
+          "start": 29.803,
+          "end": 29.85,
+          "frame": 894,
+          "endFrame": 896
+        },
+        {
+          "token": "what",
+          "start": 29.896,
+          "end": 30.012,
+          "frame": 897,
+          "endFrame": 900
+        },
+        {
+          "token": "they",
+          "start": 30.036,
+          "end": 30.14,
+          "frame": 901,
+          "endFrame": 904
+        },
+        {
+          "token": "were",
+          "start": 30.175,
+          "end": 30.291,
+          "frame": 905,
+          "endFrame": 909
+        },
+        {
+          "token": "told.",
+          "start": 30.326,
+          "end": 30.837,
+          "frame": 910,
+          "endFrame": 925
+        },
+        {
+          "token": "Most",
+          "start": 31.231,
+          "end": 31.487,
+          "frame": 937,
+          "endFrame": 945
+        },
+        {
+          "token": "of",
+          "start": 31.533,
+          "end": 31.591,
+          "frame": 946,
+          "endFrame": 948
+        },
+        {
+          "token": "them",
+          "start": 31.638,
+          "end": 31.766,
+          "frame": 949,
+          "endFrame": 953
+        },
+        {
+          "token": "never",
+          "start": 31.824,
+          "end": 32.033,
+          "frame": 955,
+          "endFrame": 961
+        },
+        {
+          "token": "knew.",
+          "start": 32.091,
+          "end": 32.671,
+          "frame": 963,
+          "endFrame": 980
+        }
+      ],
+      "to": 989,
+      "speechEnd": 980,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S10",
+      "text": "So who's checking on you tomorrow?",
+      "from": 989,
+      "words": [
+        {
+          "token": "So",
+          "start": 33.071,
+          "end": 33.222,
+          "frame": 992,
+          "endFrame": 997
+        },
+        {
+          "token": "who's",
+          "start": 33.268,
+          "end": 33.466,
+          "frame": 998,
+          "endFrame": 1004
+        },
+        {
+          "token": "checking",
+          "start": 33.501,
+          "end": 33.791,
+          "frame": 1005,
+          "endFrame": 1014
+        },
+        {
+          "token": "on",
+          "start": 33.849,
+          "end": 33.919,
+          "frame": 1015,
+          "endFrame": 1018
+        },
+        {
+          "token": "you",
+          "start": 33.965,
+          "end": 34.046,
+          "frame": 1019,
+          "endFrame": 1021
+        },
+        {
+          "token": "tomorrow?",
+          "start": 34.093,
+          "end": 34.836,
+          "frame": 1023,
+          "endFrame": 1045
+        }
+      ],
+      "to": 1057,
+      "speechEnd": 1045,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S11",
+      "text": "I thought you were.",
+      "from": 1057,
+      "words": [
+        {
+          "token": "I",
+          "start": 35.336,
+          "end": 35.417,
+          "frame": 1060,
+          "endFrame": 1063
+        },
+        {
+          "token": "thought",
+          "start": 35.545,
+          "end": 35.812,
+          "frame": 1066,
+          "endFrame": 1074
+        },
+        {
+          "token": "you",
+          "start": 35.87,
+          "end": 35.963,
+          "frame": 1076,
+          "endFrame": 1079
+        },
+        {
+          "token": "were.",
+          "start": 36.021,
+          "end": 36.59,
+          "frame": 1081,
+          "endFrame": 1098
+        }
+      ],
+      "to": 1110,
+      "speechEnd": 1098,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S12",
+      "text": "Wait. The clinic just wrote. One page. What to watch, when to call. And they'll check in on day two.",
+      "from": 1110,
+      "words": [
+        {
+          "token": "Wait.",
+          "start": 37.09,
+          "end": 37.601,
+          "frame": 1113,
+          "endFrame": 1128
+        },
+        {
+          "token": "The",
+          "start": 37.949,
+          "end": 38.077,
+          "frame": 1138,
+          "endFrame": 1142
+        },
+        {
+          "token": "clinic",
+          "start": 38.112,
+          "end": 38.402,
+          "frame": 1143,
+          "endFrame": 1152
+        },
+        {
+          "token": "just",
+          "start": 38.448,
+          "end": 38.599,
+          "frame": 1153,
+          "endFrame": 1158
+        },
+        {
+          "token": "wrote.",
+          "start": 38.634,
+          "end": 39.075,
+          "frame": 1159,
+          "endFrame": 1172
+        },
+        {
+          "token": "One",
+          "start": 39.424,
+          "end": 39.644,
+          "frame": 1183,
+          "endFrame": 1189
+        },
+        {
+          "token": "page.",
+          "start": 39.679,
+          "end": 40.236,
+          "frame": 1190,
+          "endFrame": 1207
+        },
+        {
+          "token": "What",
+          "start": 40.538,
+          "end": 40.736,
+          "frame": 1216,
+          "endFrame": 1222
+        },
+        {
+          "token": "to",
+          "start": 40.782,
+          "end": 40.84,
+          "frame": 1223,
+          "endFrame": 1225
+        },
+        {
+          "token": "watch,",
+          "start": 40.91,
+          "end": 41.177,
+          "frame": 1227,
+          "endFrame": 1235
+        },
+        {
+          "token": "when",
+          "start": 41.2,
+          "end": 41.339,
+          "frame": 1236,
+          "endFrame": 1240
+        },
+        {
+          "token": "to",
+          "start": 41.397,
+          "end": 41.455,
+          "frame": 1242,
+          "endFrame": 1244
+        },
+        {
+          "token": "call.",
+          "start": 41.513,
+          "end": 42.059,
+          "frame": 1245,
+          "endFrame": 1262
+        },
+        {
+          "token": "And",
+          "start": 42.407,
+          "end": 42.547,
+          "frame": 1272,
+          "endFrame": 1276
+        },
+        {
+          "token": "they'll",
+          "start": 42.593,
+          "end": 42.802,
+          "frame": 1278,
+          "endFrame": 1284
+        },
+        {
+          "token": "check",
+          "start": 42.849,
+          "end": 43.046,
+          "frame": 1285,
+          "endFrame": 1291
+        },
+        {
+          "token": "in",
+          "start": 43.104,
+          "end": 43.174,
+          "frame": 1293,
+          "endFrame": 1295
+        },
+        {
+          "token": "on",
+          "start": 43.232,
+          "end": 43.301,
+          "frame": 1297,
+          "endFrame": 1299
+        },
+        {
+          "token": "day",
+          "start": 43.359,
+          "end": 43.534,
+          "frame": 1301,
+          "endFrame": 1306
+        },
+        {
+          "token": "two.",
+          "start": 43.592,
+          "end": 44.242,
+          "frame": 1308,
+          "endFrame": 1327
+        }
+      ],
+      "to": 1336,
+      "speechEnd": 1327,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S13",
+      "text": "Good. Then nobody has to remember.",
+      "from": 1336,
+      "words": [
+        {
+          "token": "Good.",
+          "start": 44.642,
+          "end": 45.095,
+          "frame": 1339,
+          "endFrame": 1353
+        },
+        {
+          "token": "Then",
+          "start": 45.153,
+          "end": 45.362,
+          "frame": 1355,
+          "endFrame": 1361
+        },
+        {
+          "token": "nobody",
+          "start": 45.42,
+          "end": 45.699,
+          "frame": 1363,
+          "endFrame": 1371
+        },
+        {
+          "token": "has",
+          "start": 45.745,
+          "end": 45.873,
+          "frame": 1372,
+          "endFrame": 1376
+        },
+        {
+          "token": "to",
+          "start": 45.919,
+          "end": 45.977,
+          "frame": 1378,
+          "endFrame": 1379
+        },
+        {
+          "token": "remember.",
+          "start": 46.035,
+          "end": 46.732,
+          "frame": 1381,
+          "endFrame": 1402
+        }
+      ],
+      "to": 1462,
+      "speechEnd": 1402,
+      "speaker": "DAUGHTER"
+    }
+  ]
+}
