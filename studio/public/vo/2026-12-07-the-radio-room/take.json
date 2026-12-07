@@ -1,0 +1,1240 @@
+{
+  "file": "vo/2026-12-07-the-radio-room/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1933,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "JBFqnCBsd6RMkjVDRZzb",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.95
+      },
+      "gap": 0.5
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "April the fourteenth, 1912. Nine forty at night. A ship called the Mesaba sends the Titanic a warning.",
+      "from": 0,
+      "words": [
+        {
+          "token": "April",
+          "start": 0.0,
+          "end": 0.372,
+          "frame": 0,
+          "endFrame": 11
+        },
+        {
+          "token": "the",
+          "start": 0.406,
+          "end": 0.476,
+          "frame": 12,
+          "endFrame": 14
+        },
+        {
+          "token": "fourteenth,",
+          "start": 0.522,
+          "end": 1.196,
+          "frame": 16,
+          "endFrame": 36
+        },
+        {
+          "token": "1912.",
+          "start": 1.265,
+          "end": 2.299,
+          "frame": 38,
+          "endFrame": 69
+        },
+        {
+          "token": "Nine",
+          "start": 2.589,
+          "end": 2.879,
+          "frame": 78,
+          "endFrame": 86
+        },
+        {
+          "token": "forty",
+          "start": 2.937,
+          "end": 3.286,
+          "frame": 88,
+          "endFrame": 99
+        },
+        {
+          "token": "at",
+          "start": 3.332,
+          "end": 3.402,
+          "frame": 100,
+          "endFrame": 102
+        },
+        {
+          "token": "night.",
+          "start": 3.471,
+          "end": 3.889,
+          "frame": 104,
+          "endFrame": 117
+        },
+        {
+          "token": "A",
+          "start": 4.296,
+          "end": 4.377,
+          "frame": 129,
+          "endFrame": 131
+        },
+        {
+          "token": "ship",
+          "start": 4.447,
+          "end": 4.644,
+          "frame": 133,
+          "endFrame": 139
+        },
+        {
+          "token": "called",
+          "start": 4.702,
+          "end": 4.911,
+          "frame": 141,
+          "endFrame": 147
+        },
+        {
+          "token": "the",
+          "start": 4.934,
+          "end": 5.004,
+          "frame": 148,
+          "endFrame": 150
+        },
+        {
+          "token": "Mesaba",
+          "start": 5.039,
+          "end": 5.584,
+          "frame": 151,
+          "endFrame": 168
+        },
+        {
+          "token": "sends",
+          "start": 5.747,
+          "end": 6.06,
+          "frame": 172,
+          "endFrame": 182
+        },
+        {
+          "token": "the",
+          "start": 6.107,
+          "end": 6.177,
+          "frame": 183,
+          "endFrame": 185
+        },
+        {
+          "token": "Titanic",
+          "start": 6.223,
+          "end": 6.722,
+          "frame": 187,
+          "endFrame": 202
+        },
+        {
+          "token": "a",
+          "start": 6.769,
+          "end": 6.792,
+          "frame": 203,
+          "endFrame": 204
+        },
+        {
+          "token": "warning.",
+          "start": 6.861,
+          "end": 7.523,
+          "frame": 206,
+          "endFrame": 226
+        }
+      ],
+      "to": 238,
+      "speechEnd": 226,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "Heavy pack ice. A great number of large icebergs. Right where the Titanic is heading.",
+      "from": 238,
+      "words": [
+        {
+          "token": "Heavy",
+          "start": 8.023,
+          "end": 8.325,
+          "frame": 241,
+          "endFrame": 250
+        },
+        {
+          "token": "pack",
+          "start": 8.406,
+          "end": 8.638,
+          "frame": 252,
+          "endFrame": 259
+        },
+        {
+          "token": "ice.",
+          "start": 8.731,
+          "end": 9.149,
+          "frame": 262,
+          "endFrame": 274
+        },
+        {
+          "token": "A",
+          "start": 9.277,
+          "end": 9.358,
+          "frame": 278,
+          "endFrame": 281
+        },
+        {
+          "token": "great",
+          "start": 9.439,
+          "end": 9.66,
+          "frame": 283,
+          "endFrame": 290
+        },
+        {
+          "token": "number",
+          "start": 9.718,
+          "end": 9.939,
+          "frame": 292,
+          "endFrame": 298
+        },
+        {
+          "token": "of",
+          "start": 9.985,
+          "end": 10.055,
+          "frame": 300,
+          "endFrame": 302
+        },
+        {
+          "token": "large",
+          "start": 10.136,
+          "end": 10.415,
+          "frame": 304,
+          "endFrame": 312
+        },
+        {
+          "token": "icebergs.",
+          "start": 10.473,
+          "end": 11.158,
+          "frame": 314,
+          "endFrame": 335
+        },
+        {
+          "token": "Right",
+          "start": 11.494,
+          "end": 11.727,
+          "frame": 345,
+          "endFrame": 352
+        },
+        {
+          "token": "where",
+          "start": 11.75,
+          "end": 11.878,
+          "frame": 353,
+          "endFrame": 356
+        },
+        {
+          "token": "the",
+          "start": 11.912,
+          "end": 11.982,
+          "frame": 357,
+          "endFrame": 359
+        },
+        {
+          "token": "Titanic",
+          "start": 12.028,
+          "end": 12.528,
+          "frame": 361,
+          "endFrame": 376
+        },
+        {
+          "token": "is",
+          "start": 12.586,
+          "end": 12.667,
+          "frame": 378,
+          "endFrame": 380
+        },
+        {
+          "token": "heading.",
+          "start": 12.713,
+          "end": 13.364,
+          "frame": 381,
+          "endFrame": 401
+        }
+      ],
+      "to": 413,
+      "speechEnd": 401,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "The message reaches the radio room. But the operator is busy, sending a pile of messages ashore.",
+      "from": 413,
+      "words": [
+        {
+          "token": "The",
+          "start": 13.864,
+          "end": 14.015,
+          "frame": 416,
+          "endFrame": 420
+        },
+        {
+          "token": "message",
+          "start": 14.073,
+          "end": 14.433,
+          "frame": 422,
+          "endFrame": 433
+        },
+        {
+          "token": "reaches",
+          "start": 14.503,
+          "end": 14.828,
+          "frame": 435,
+          "endFrame": 445
+        },
+        {
+          "token": "the",
+          "start": 14.874,
+          "end": 14.944,
+          "frame": 446,
+          "endFrame": 448
+        },
+        {
+          "token": "radio",
+          "start": 15.002,
+          "end": 15.327,
+          "frame": 450,
+          "endFrame": 460
+        },
+        {
+          "token": "room.",
+          "start": 15.397,
+          "end": 15.826,
+          "frame": 462,
+          "endFrame": 475
+        },
+        {
+          "token": "But",
+          "start": 16.116,
+          "end": 16.267,
+          "frame": 483,
+          "endFrame": 488
+        },
+        {
+          "token": "the",
+          "start": 16.302,
+          "end": 16.372,
+          "frame": 489,
+          "endFrame": 491
+        },
+        {
+          "token": "operator",
+          "start": 16.441,
+          "end": 16.906,
+          "frame": 493,
+          "endFrame": 507
+        },
+        {
+          "token": "is",
+          "start": 16.952,
+          "end": 17.022,
+          "frame": 509,
+          "endFrame": 511
+        },
+        {
+          "token": "busy,",
+          "start": 17.08,
+          "end": 17.544,
+          "frame": 512,
+          "endFrame": 526
+        },
+        {
+          "token": "sending",
+          "start": 17.707,
+          "end": 18.044,
+          "frame": 531,
+          "endFrame": 541
+        },
+        {
+          "token": "a",
+          "start": 18.09,
+          "end": 18.113,
+          "frame": 543,
+          "endFrame": 543
+        },
+        {
+          "token": "pile",
+          "start": 18.171,
+          "end": 18.462,
+          "frame": 545,
+          "endFrame": 554
+        },
+        {
+          "token": "of",
+          "start": 18.496,
+          "end": 18.566,
+          "frame": 555,
+          "endFrame": 557
+        },
+        {
+          "token": "messages",
+          "start": 18.624,
+          "end": 19.1,
+          "frame": 559,
+          "endFrame": 573
+        },
+        {
+          "token": "ashore.",
+          "start": 19.158,
+          "end": 19.808,
+          "frame": 575,
+          "endFrame": 594
+        }
+      ],
+      "to": 606,
+      "speechEnd": 594,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "It never reaches the bridge. Two hours later, the Titanic hits the ice.",
+      "from": 606,
+      "words": [
+        {
+          "token": "It",
+          "start": 20.308,
+          "end": 20.459,
+          "frame": 609,
+          "endFrame": 614
+        },
+        {
+          "token": "never",
+          "start": 20.529,
+          "end": 20.726,
+          "frame": 616,
+          "endFrame": 622
+        },
+        {
+          "token": "reaches",
+          "start": 20.784,
+          "end": 21.063,
+          "frame": 624,
+          "endFrame": 632
+        },
+        {
+          "token": "the",
+          "start": 21.109,
+          "end": 21.179,
+          "frame": 633,
+          "endFrame": 635
+        },
+        {
+          "token": "bridge.",
+          "start": 21.214,
+          "end": 21.69,
+          "frame": 636,
+          "endFrame": 651
+        },
+        {
+          "token": "Two",
+          "start": 22.026,
+          "end": 22.2,
+          "frame": 661,
+          "endFrame": 666
+        },
+        {
+          "token": "hours",
+          "start": 22.258,
+          "end": 22.467,
+          "frame": 668,
+          "endFrame": 674
+        },
+        {
+          "token": "later,",
+          "start": 22.514,
+          "end": 22.909,
+          "frame": 675,
+          "endFrame": 687
+        },
+        {
+          "token": "the",
+          "start": 22.967,
+          "end": 23.071,
+          "frame": 689,
+          "endFrame": 692
+        },
+        {
+          "token": "Titanic",
+          "start": 23.129,
+          "end": 23.652,
+          "frame": 694,
+          "endFrame": 710
+        },
+        {
+          "token": "hits",
+          "start": 23.71,
+          "end": 23.884,
+          "frame": 711,
+          "endFrame": 717
+        },
+        {
+          "token": "the",
+          "start": 23.919,
+          "end": 24.0,
+          "frame": 718,
+          "endFrame": 720
+        },
+        {
+          "token": "ice.",
+          "start": 24.081,
+          "end": 24.627,
+          "frame": 722,
+          "endFrame": 739
+        }
+      ],
+      "to": 751,
+      "speechEnd": 739,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "A warning doesn't save anyone when it's sent. It saves them when it reaches the person who can act.",
+      "from": 751,
+      "words": [
+        {
+          "token": "A",
+          "start": 25.127,
+          "end": 25.22,
+          "frame": 754,
+          "endFrame": 757
+        },
+        {
+          "token": "warning",
+          "start": 25.29,
+          "end": 25.615,
+          "frame": 759,
+          "endFrame": 768
+        },
+        {
+          "token": "doesn't",
+          "start": 25.673,
+          "end": 25.94,
+          "frame": 770,
+          "endFrame": 778
+        },
+        {
+          "token": "save",
+          "start": 25.998,
+          "end": 26.3,
+          "frame": 780,
+          "endFrame": 789
+        },
+        {
+          "token": "anyone",
+          "start": 26.334,
+          "end": 26.648,
+          "frame": 790,
+          "endFrame": 799
+        },
+        {
+          "token": "when",
+          "start": 26.671,
+          "end": 26.799,
+          "frame": 800,
+          "endFrame": 804
+        },
+        {
+          "token": "it's",
+          "start": 26.834,
+          "end": 26.961,
+          "frame": 805,
+          "endFrame": 809
+        },
+        {
+          "token": "sent.",
+          "start": 26.985,
+          "end": 27.449,
+          "frame": 810,
+          "endFrame": 823
+        },
+        {
+          "token": "It",
+          "start": 27.739,
+          "end": 27.879,
+          "frame": 832,
+          "endFrame": 836
+        },
+        {
+          "token": "saves",
+          "start": 27.937,
+          "end": 28.25,
+          "frame": 838,
+          "endFrame": 848
+        },
+        {
+          "token": "them",
+          "start": 28.285,
+          "end": 28.424,
+          "frame": 849,
+          "endFrame": 853
+        },
+        {
+          "token": "when",
+          "start": 28.459,
+          "end": 28.587,
+          "frame": 854,
+          "endFrame": 858
+        },
+        {
+          "token": "it",
+          "start": 28.622,
+          "end": 28.68,
+          "frame": 859,
+          "endFrame": 860
+        },
+        {
+          "token": "reaches",
+          "start": 28.738,
+          "end": 29.051,
+          "frame": 862,
+          "endFrame": 872
+        },
+        {
+          "token": "the",
+          "start": 29.098,
+          "end": 29.167,
+          "frame": 873,
+          "endFrame": 875
+        },
+        {
+          "token": "person",
+          "start": 29.225,
+          "end": 29.585,
+          "frame": 877,
+          "endFrame": 888
+        },
+        {
+          "token": "who",
+          "start": 29.632,
+          "end": 29.725,
+          "frame": 889,
+          "endFrame": 892
+        },
+        {
+          "token": "can",
+          "start": 29.771,
+          "end": 29.899,
+          "frame": 893,
+          "endFrame": 897
+        },
+        {
+          "token": "act.",
+          "start": 29.968,
+          "end": 30.56,
+          "frame": 899,
+          "endFrame": 917
+        }
+      ],
+      "to": 929,
+      "speechEnd": 917,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "Medicine has radio rooms too. Especially between visits.",
+      "from": 929,
+      "words": [
+        {
+          "token": "Medicine",
+          "start": 31.061,
+          "end": 31.514,
+          "frame": 932,
+          "endFrame": 945
+        },
+        {
+          "token": "has",
+          "start": 31.549,
+          "end": 31.665,
+          "frame": 946,
+          "endFrame": 950
+        },
+        {
+          "token": "radio",
+          "start": 31.734,
+          "end": 32.071,
+          "frame": 952,
+          "endFrame": 962
+        },
+        {
+          "token": "rooms",
+          "start": 32.118,
+          "end": 32.396,
+          "frame": 964,
+          "endFrame": 972
+        },
+        {
+          "token": "too.",
+          "start": 32.454,
+          "end": 32.872,
+          "frame": 974,
+          "endFrame": 986
+        },
+        {
+          "token": "Especially",
+          "start": 33.337,
+          "end": 33.905,
+          "frame": 1000,
+          "endFrame": 1017
+        },
+        {
+          "token": "between",
+          "start": 33.963,
+          "end": 34.289,
+          "frame": 1019,
+          "endFrame": 1029
+        },
+        {
+          "token": "visits.",
+          "start": 34.358,
+          "end": 35.055,
+          "frame": 1031,
+          "endFrame": 1052
+        }
+      ],
+      "to": 1064,
+      "speechEnd": 1052,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "In one study of twenty-three primary care practices, about one abnormal test result in fourteen had no record that the patient was ever told.",
+      "from": 1064,
+      "words": [
+        {
+          "token": "In",
+          "start": 35.554,
+          "end": 35.705,
+          "frame": 1067,
+          "endFrame": 1071
+        },
+        {
+          "token": "one",
+          "start": 35.786,
+          "end": 35.984,
+          "frame": 1074,
+          "endFrame": 1080
+        },
+        {
+          "token": "study",
+          "start": 36.03,
+          "end": 36.343,
+          "frame": 1081,
+          "endFrame": 1090
+        },
+        {
+          "token": "of",
+          "start": 36.39,
+          "end": 36.448,
+          "frame": 1092,
+          "endFrame": 1093
+        },
+        {
+          "token": "twenty-three",
+          "start": 36.506,
+          "end": 37.121,
+          "frame": 1095,
+          "endFrame": 1114
+        },
+        {
+          "token": "primary",
+          "start": 37.168,
+          "end": 37.539,
+          "frame": 1115,
+          "endFrame": 1126
+        },
+        {
+          "token": "care",
+          "start": 37.597,
+          "end": 37.841,
+          "frame": 1128,
+          "endFrame": 1135
+        },
+        {
+          "token": "practices,",
+          "start": 37.888,
+          "end": 38.677,
+          "frame": 1137,
+          "endFrame": 1160
+        },
+        {
+          "token": "about",
+          "start": 38.933,
+          "end": 39.269,
+          "frame": 1168,
+          "endFrame": 1178
+        },
+        {
+          "token": "one",
+          "start": 39.339,
+          "end": 39.571,
+          "frame": 1180,
+          "endFrame": 1187
+        },
+        {
+          "token": "abnormal",
+          "start": 39.641,
+          "end": 40.186,
+          "frame": 1189,
+          "endFrame": 1206
+        },
+        {
+          "token": "test",
+          "start": 40.244,
+          "end": 40.511,
+          "frame": 1207,
+          "endFrame": 1215
+        },
+        {
+          "token": "result",
+          "start": 40.57,
+          "end": 40.895,
+          "frame": 1217,
+          "endFrame": 1227
+        },
+        {
+          "token": "in",
+          "start": 40.953,
+          "end": 41.034,
+          "frame": 1229,
+          "endFrame": 1231
+        },
+        {
+          "token": "fourteen",
+          "start": 41.115,
+          "end": 41.684,
+          "frame": 1233,
+          "endFrame": 1251
+        },
+        {
+          "token": "had",
+          "start": 41.939,
+          "end": 42.102,
+          "frame": 1258,
+          "endFrame": 1263
+        },
+        {
+          "token": "no",
+          "start": 42.183,
+          "end": 42.334,
+          "frame": 1266,
+          "endFrame": 1270
+        },
+        {
+          "token": "record",
+          "start": 42.427,
+          "end": 42.787,
+          "frame": 1273,
+          "endFrame": 1284
+        },
+        {
+          "token": "that",
+          "start": 42.822,
+          "end": 42.926,
+          "frame": 1285,
+          "endFrame": 1288
+        },
+        {
+          "token": "the",
+          "start": 42.961,
+          "end": 43.031,
+          "frame": 1289,
+          "endFrame": 1291
+        },
+        {
+          "token": "patient",
+          "start": 43.077,
+          "end": 43.449,
+          "frame": 1292,
+          "endFrame": 1303
+        },
+        {
+          "token": "was",
+          "start": 43.495,
+          "end": 43.611,
+          "frame": 1305,
+          "endFrame": 1308
+        },
+        {
+          "token": "ever",
+          "start": 43.669,
+          "end": 43.878,
+          "frame": 1310,
+          "endFrame": 1316
+        },
+        {
+          "token": "told.",
+          "start": 43.936,
+          "end": 44.61,
+          "frame": 1318,
+          "endFrame": 1338
+        }
+      ],
+      "to": 1350,
+      "speechEnd": 1338,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "The result arrived. The path to the patient didn't.",
+      "from": 1350,
+      "words": [
+        {
+          "token": "The",
+          "start": 45.11,
+          "end": 45.261,
+          "frame": 1353,
+          "endFrame": 1358
+        },
+        {
+          "token": "result",
+          "start": 45.307,
+          "end": 45.656,
+          "frame": 1359,
+          "endFrame": 1370
+        },
+        {
+          "token": "arrived.",
+          "start": 45.702,
+          "end": 46.259,
+          "frame": 1371,
+          "endFrame": 1388
+        },
+        {
+          "token": "The",
+          "start": 46.48,
+          "end": 46.596,
+          "frame": 1394,
+          "endFrame": 1398
+        },
+        {
+          "token": "path",
+          "start": 46.654,
+          "end": 46.933,
+          "frame": 1400,
+          "endFrame": 1408
+        },
+        {
+          "token": "to",
+          "start": 46.979,
+          "end": 47.037,
+          "frame": 1409,
+          "endFrame": 1411
+        },
+        {
+          "token": "the",
+          "start": 47.084,
+          "end": 47.153,
+          "frame": 1413,
+          "endFrame": 1415
+        },
+        {
+          "token": "patient",
+          "start": 47.188,
+          "end": 47.56,
+          "frame": 1416,
+          "endFrame": 1427
+        },
+        {
+          "token": "didn't.",
+          "start": 47.606,
+          "end": 48.221,
+          "frame": 1428,
+          "endFrame": 1447
+        }
+      ],
+      "to": 1459,
+      "speechEnd": 1447,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S9",
+      "text": "Now imagine every warning travelling straight to the bridge.",
+      "from": 1459,
+      "words": [
+        {
+          "token": "Now",
+          "start": 48.722,
+          "end": 48.919,
+          "frame": 1462,
+          "endFrame": 1468
+        },
+        {
+          "token": "imagine",
+          "start": 48.989,
+          "end": 49.395,
+          "frame": 1470,
+          "endFrame": 1482
+        },
+        {
+          "token": "every",
+          "start": 49.453,
+          "end": 49.709,
+          "frame": 1484,
+          "endFrame": 1491
+        },
+        {
+          "token": "warning",
+          "start": 49.767,
+          "end": 50.127,
+          "frame": 1493,
+          "endFrame": 1504
+        },
+        {
+          "token": "travelling",
+          "start": 50.208,
+          "end": 50.614,
+          "frame": 1506,
+          "endFrame": 1518
+        },
+        {
+          "token": "straight",
+          "start": 50.684,
+          "end": 51.009,
+          "frame": 1521,
+          "endFrame": 1530
+        },
+        {
+          "token": "to",
+          "start": 51.044,
+          "end": 51.09,
+          "frame": 1531,
+          "endFrame": 1533
+        },
+        {
+          "token": "the",
+          "start": 51.148,
+          "end": 51.218,
+          "frame": 1534,
+          "endFrame": 1537
+        },
+        {
+          "token": "bridge.",
+          "start": 51.253,
+          "end": 51.926,
+          "frame": 1538,
+          "endFrame": 1558
+        }
+      ],
+      "to": 1570,
+      "speechEnd": 1558,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S10",
+      "text": "Who sees it. By when. What happens next.",
+      "from": 1570,
+      "words": [
+        {
+          "token": "Who",
+          "start": 52.426,
+          "end": 52.623,
+          "frame": 1573,
+          "endFrame": 1579
+        },
+        {
+          "token": "sees",
+          "start": 52.705,
+          "end": 52.937,
+          "frame": 1581,
+          "endFrame": 1588
+        },
+        {
+          "token": "it.",
+          "start": 53.006,
+          "end": 53.308,
+          "frame": 1590,
+          "endFrame": 1599
+        },
+        {
+          "token": "By",
+          "start": 53.645,
+          "end": 53.831,
+          "frame": 1609,
+          "endFrame": 1615
+        },
+        {
+          "token": "when.",
+          "start": 53.889,
+          "end": 54.376,
+          "frame": 1617,
+          "endFrame": 1631
+        },
+        {
+          "token": "What",
+          "start": 54.539,
+          "end": 54.725,
+          "frame": 1636,
+          "endFrame": 1642
+        },
+        {
+          "token": "happens",
+          "start": 54.771,
+          "end": 55.073,
+          "frame": 1643,
+          "endFrame": 1652
+        },
+        {
+          "token": "next.",
+          "start": 55.143,
+          "end": 55.816,
+          "frame": 1654,
+          "endFrame": 1674
+        }
+      ],
+      "to": 1686,
+      "speechEnd": 1674,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S11",
+      "text": "The Titanic got its warning. What it needed was a path to the bridge. So does every patient.",
+      "from": 1686,
+      "words": [
+        {
+          "token": "The",
+          "start": 56.316,
+          "end": 56.455,
+          "frame": 1689,
+          "endFrame": 1694
+        },
+        {
+          "token": "Titanic",
+          "start": 56.502,
+          "end": 56.978,
+          "frame": 1695,
+          "endFrame": 1709
+        },
+        {
+          "token": "got",
+          "start": 57.024,
+          "end": 57.175,
+          "frame": 1711,
+          "endFrame": 1715
+        },
+        {
+          "token": "its",
+          "start": 57.21,
+          "end": 57.326,
+          "frame": 1716,
+          "endFrame": 1720
+        },
+        {
+          "token": "warning.",
+          "start": 57.373,
+          "end": 57.872,
+          "frame": 1721,
+          "endFrame": 1736
+        },
+        {
+          "token": "What",
+          "start": 58.51,
+          "end": 58.708,
+          "frame": 1755,
+          "endFrame": 1761
+        },
+        {
+          "token": "it",
+          "start": 58.754,
+          "end": 58.824,
+          "frame": 1763,
+          "endFrame": 1765
+        },
+        {
+          "token": "needed",
+          "start": 58.882,
+          "end": 59.172,
+          "frame": 1766,
+          "endFrame": 1775
+        },
+        {
+          "token": "was",
+          "start": 59.218,
+          "end": 59.335,
+          "frame": 1777,
+          "endFrame": 1780
+        },
+        {
+          "token": "a",
+          "start": 59.381,
+          "end": 59.404,
+          "frame": 1781,
+          "endFrame": 1782
+        },
+        {
+          "token": "path",
+          "start": 59.462,
+          "end": 59.787,
+          "frame": 1784,
+          "endFrame": 1794
+        },
+        {
+          "token": "to",
+          "start": 59.845,
+          "end": 59.915,
+          "frame": 1795,
+          "endFrame": 1797
+        },
+        {
+          "token": "the",
+          "start": 59.985,
+          "end": 60.054,
+          "frame": 1800,
+          "endFrame": 1802
+        },
+        {
+          "token": "bridge.",
+          "start": 60.101,
+          "end": 60.588,
+          "frame": 1803,
+          "endFrame": 1818
+        },
+        {
+          "token": "So",
+          "start": 60.844,
+          "end": 61.053,
+          "frame": 1825,
+          "endFrame": 1832
+        },
+        {
+          "token": "does",
+          "start": 61.111,
+          "end": 61.262,
+          "frame": 1833,
+          "endFrame": 1838
+        },
+        {
+          "token": "every",
+          "start": 61.332,
+          "end": 61.587,
+          "frame": 1840,
+          "endFrame": 1848
+        },
+        {
+          "token": "patient.",
+          "start": 61.645,
+          "end": 62.4,
+          "frame": 1849,
+          "endFrame": 1872
+        }
+      ],
+      "to": 1933,
+      "speechEnd": 1872,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
