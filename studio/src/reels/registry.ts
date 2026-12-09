@@ -23,6 +23,7 @@ import { TheBarometer, BARO_COVER, BARO_DURATION } from "./2026-11-30-the-barome
 import { The27HourDay, DAY27_COVER, DAY27_DURATION } from "./2026-12-02-the-27-hour-day/Reel";
 import { SixPagesReel, SIX_COVER, SIX_DURATION } from "./2026-12-04-six-pages/Reel";
 import { TheRadioRoom, RADIO_COVER, RADIO_DURATION } from "./2026-12-07-the-radio-room/Reel";
+import { ThePianoTuner, PIANO_COVER, PIANO_DURATION } from "./2026-12-09-the-piano-tuner/Reel";
 import { LookUp, LOOKUP_COVER, LOOKUP_DURATION } from "./2026-11-19-look-up/Reel";
 import { TheClockmaker, CLOCK_COVER, CLOCK_DURATION } from "./2026-11-20-the-clockmaker/Reel";
 import { ResultsAreReady, RESULTS_COVER, RESULTS_DURATION } from "./2026-11-23-results-are-ready/Reel";
@@ -63,6 +64,7 @@ export const REELS: readonly ReelEntry[] = [
   { id: "2026-12-02-the-27-hour-day", component: The27HourDay, durationInFrames: DAY27_DURATION, coverFrame: DAY27_COVER },
   { id: "2026-12-04-six-pages", component: SixPagesReel, durationInFrames: SIX_DURATION, coverFrame: SIX_COVER },
   { id: "2026-12-07-the-radio-room", component: TheRadioRoom, durationInFrames: RADIO_DURATION, coverFrame: RADIO_COVER },
+  { id: "2026-12-09-the-piano-tuner", component: ThePianoTuner, durationInFrames: PIANO_DURATION, coverFrame: PIANO_COVER },
   { id: "2026-11-19-look-up", component: LookUp, durationInFrames: LOOKUP_DURATION, coverFrame: LOOKUP_COVER },
   { id: "2026-11-20-the-clockmaker", component: TheClockmaker, durationInFrames: CLOCK_DURATION, coverFrame: CLOCK_COVER },
   { id: "2026-11-23-results-are-ready", component: ResultsAreReady, durationInFrames: RESULTS_DURATION, coverFrame: RESULTS_COVER },

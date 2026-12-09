@@ -1,0 +1,1059 @@
+{
+  "file": "vo/2026-12-09-the-piano-tuner/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1670,
+  "cast": {
+    "TUNER": {
+      "voice": "en-IE-ConnorNeural",
+      "rate": "-10%",
+      "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.9
+      },
+      "gap": 0.6
+    },
+    "DOCTOR": {
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "XrExE9yKIg1WjnnlVkGX",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.96
+      },
+      "gap": 0.5
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "No piano goes out of tune in one day.",
+      "from": 0,
+      "words": [
+        {
+          "token": "No",
+          "start": 0.0,
+          "end": 0.209,
+          "frame": 0,
+          "endFrame": 6
+        },
+        {
+          "token": "piano",
+          "start": 0.302,
+          "end": 0.743,
+          "frame": 9,
+          "endFrame": 22
+        },
+        {
+          "token": "goes",
+          "start": 0.836,
+          "end": 1.068,
+          "frame": 25,
+          "endFrame": 32
+        },
+        {
+          "token": "out",
+          "start": 1.138,
+          "end": 1.265,
+          "frame": 34,
+          "endFrame": 38
+        },
+        {
+          "token": "of",
+          "start": 1.3,
+          "end": 1.358,
+          "frame": 39,
+          "endFrame": 41
+        },
+        {
+          "token": "tune",
+          "start": 1.405,
+          "end": 1.753,
+          "frame": 42,
+          "endFrame": 53
+        },
+        {
+          "token": "in",
+          "start": 1.788,
+          "end": 1.858,
+          "frame": 54,
+          "endFrame": 56
+        },
+        {
+          "token": "one",
+          "start": 1.95,
+          "end": 2.125,
+          "frame": 58,
+          "endFrame": 64
+        },
+        {
+          "token": "day.",
+          "start": 2.171,
+          "end": 2.833,
+          "frame": 65,
+          "endFrame": 85
+        }
+      ],
+      "to": 97,
+      "speechEnd": 85,
+      "speaker": "TUNER"
+    },
+    {
+      "id": "S2",
+      "text": "Then how does it happen?",
+      "from": 97,
+      "words": [
+        {
+          "token": "Then",
+          "start": 3.333,
+          "end": 3.519,
+          "frame": 100,
+          "endFrame": 106
+        },
+        {
+          "token": "how",
+          "start": 3.588,
+          "end": 3.705,
+          "frame": 108,
+          "endFrame": 111
+        },
+        {
+          "token": "does",
+          "start": 3.763,
+          "end": 3.902,
+          "frame": 113,
+          "endFrame": 117
+        },
+        {
+          "token": "it",
+          "start": 3.948,
+          "end": 4.018,
+          "frame": 118,
+          "endFrame": 121
+        },
+        {
+          "token": "happen?",
+          "start": 4.064,
+          "end": 4.726,
+          "frame": 122,
+          "endFrame": 142
+        }
+      ],
+      "to": 157,
+      "speechEnd": 142,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S3",
+      "text": "It drifts. A little, every week. Nobody hears it until the concert.",
+      "from": 157,
+      "words": [
+        {
+          "token": "It",
+          "start": 5.326,
+          "end": 5.512,
+          "frame": 160,
+          "endFrame": 165
+        },
+        {
+          "token": "drifts.",
+          "start": 5.581,
+          "end": 6.22,
+          "frame": 167,
+          "endFrame": 187
+        },
+        {
+          "token": "A",
+          "start": 6.708,
+          "end": 6.789,
+          "frame": 201,
+          "endFrame": 204
+        },
+        {
+          "token": "little,",
+          "start": 6.87,
+          "end": 7.288,
+          "frame": 206,
+          "endFrame": 219
+        },
+        {
+          "token": "every",
+          "start": 7.52,
+          "end": 7.776,
+          "frame": 226,
+          "endFrame": 233
+        },
+        {
+          "token": "week.",
+          "start": 7.822,
+          "end": 8.298,
+          "frame": 235,
+          "endFrame": 249
+        },
+        {
+          "token": "Nobody",
+          "start": 9.076,
+          "end": 9.459,
+          "frame": 272,
+          "endFrame": 284
+        },
+        {
+          "token": "hears",
+          "start": 9.54,
+          "end": 9.854,
+          "frame": 286,
+          "endFrame": 296
+        },
+        {
+          "token": "it",
+          "start": 9.924,
+          "end": 10.04,
+          "frame": 298,
+          "endFrame": 301
+        },
+        {
+          "token": "until",
+          "start": 10.121,
+          "end": 10.446,
+          "frame": 304,
+          "endFrame": 313
+        },
+        {
+          "token": "the",
+          "start": 10.492,
+          "end": 10.562,
+          "frame": 315,
+          "endFrame": 317
+        },
+        {
+          "token": "concert.",
+          "start": 10.609,
+          "end": 11.456,
+          "frame": 318,
+          "endFrame": 344
+        }
+      ],
+      "to": 356,
+      "speechEnd": 344,
+      "speaker": "TUNER"
+    },
+    {
+      "id": "S4",
+      "text": "I have a patient like that. His pressure looks fine every time I see him.",
+      "from": 356,
+      "words": [
+        {
+          "token": "I",
+          "start": 11.956,
+          "end": 12.037,
+          "frame": 359,
+          "endFrame": 361
+        },
+        {
+          "token": "have",
+          "start": 12.119,
+          "end": 12.246,
+          "frame": 364,
+          "endFrame": 367
+        },
+        {
+          "token": "a",
+          "start": 12.269,
+          "end": 12.293,
+          "frame": 368,
+          "endFrame": 369
+        },
+        {
+          "token": "patient",
+          "start": 12.339,
+          "end": 12.664,
+          "frame": 370,
+          "endFrame": 380
+        },
+        {
+          "token": "like",
+          "start": 12.699,
+          "end": 12.85,
+          "frame": 381,
+          "endFrame": 386
+        },
+        {
+          "token": "that.",
+          "start": 12.885,
+          "end": 13.268,
+          "frame": 387,
+          "endFrame": 398
+        },
+        {
+          "token": "His",
+          "start": 13.605,
+          "end": 13.767,
+          "frame": 408,
+          "endFrame": 413
+        },
+        {
+          "token": "pressure",
+          "start": 13.825,
+          "end": 14.162,
+          "frame": 415,
+          "endFrame": 425
+        },
+        {
+          "token": "looks",
+          "start": 14.197,
+          "end": 14.394,
+          "frame": 426,
+          "endFrame": 432
+        },
+        {
+          "token": "fine",
+          "start": 14.441,
+          "end": 14.766,
+          "frame": 433,
+          "endFrame": 443
+        },
+        {
+          "token": "every",
+          "start": 14.8,
+          "end": 14.975,
+          "frame": 444,
+          "endFrame": 449
+        },
+        {
+          "token": "time",
+          "start": 15.009,
+          "end": 15.218,
+          "frame": 450,
+          "endFrame": 457
+        },
+        {
+          "token": "I",
+          "start": 15.253,
+          "end": 15.276,
+          "frame": 458,
+          "endFrame": 458
+        },
+        {
+          "token": "see",
+          "start": 15.358,
+          "end": 15.543,
+          "frame": 461,
+          "endFrame": 466
+        },
+        {
+          "token": "him.",
+          "start": 15.59,
+          "end": 16.043,
+          "frame": 468,
+          "endFrame": 481
+        }
+      ],
+      "to": 496,
+      "speechEnd": 481,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S5",
+      "text": "How often do you see him?",
+      "from": 496,
+      "words": [
+        {
+          "token": "How",
+          "start": 16.643,
+          "end": 16.864,
+          "frame": 499,
+          "endFrame": 506
+        },
+        {
+          "token": "often",
+          "start": 16.945,
+          "end": 17.2,
+          "frame": 508,
+          "endFrame": 516
+        },
+        {
+          "token": "do",
+          "start": 17.235,
+          "end": 17.305,
+          "frame": 517,
+          "endFrame": 519
+        },
+        {
+          "token": "you",
+          "start": 17.351,
+          "end": 17.444,
+          "frame": 521,
+          "endFrame": 523
+        },
+        {
+          "token": "see",
+          "start": 17.514,
+          "end": 17.723,
+          "frame": 525,
+          "endFrame": 532
+        },
+        {
+          "token": "him?",
+          "start": 17.792,
+          "end": 18.268,
+          "frame": 534,
+          "endFrame": 548
+        }
+      ],
+      "to": 560,
+      "speechEnd": 548,
+      "speaker": "TUNER"
+    },
+    {
+      "id": "S6",
+      "text": "Four times a year.",
+      "from": 560,
+      "words": [
+        {
+          "token": "Four",
+          "start": 18.768,
+          "end": 19.023,
+          "frame": 563,
+          "endFrame": 571
+        },
+        {
+          "token": "times",
+          "start": 19.07,
+          "end": 19.337,
+          "frame": 572,
+          "endFrame": 580
+        },
+        {
+          "token": "a",
+          "start": 19.372,
+          "end": 19.407,
+          "frame": 581,
+          "endFrame": 582
+        },
+        {
+          "token": "year.",
+          "start": 19.465,
+          "end": 20.022,
+          "frame": 584,
+          "endFrame": 601
+        }
+      ],
+      "to": 616,
+      "speechEnd": 601,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S7",
+      "text": "And the rest of the year?",
+      "from": 616,
+      "words": [
+        {
+          "token": "And",
+          "start": 20.622,
+          "end": 20.785,
+          "frame": 619,
+          "endFrame": 624
+        },
+        {
+          "token": "the",
+          "start": 20.819,
+          "end": 20.889,
+          "frame": 625,
+          "endFrame": 627
+        },
+        {
+          "token": "rest",
+          "start": 20.924,
+          "end": 21.121,
+          "frame": 628,
+          "endFrame": 634
+        },
+        {
+          "token": "of",
+          "start": 21.168,
+          "end": 21.226,
+          "frame": 635,
+          "endFrame": 637
+        },
+        {
+          "token": "the",
+          "start": 21.272,
+          "end": 21.342,
+          "frame": 638,
+          "endFrame": 640
+        },
+        {
+          "token": "year?",
+          "start": 21.388,
+          "end": 22.062,
+          "frame": 642,
+          "endFrame": 662
+        }
+      ],
+      "to": 674,
+      "speechEnd": 662,
+      "speaker": "TUNER"
+    },
+    {
+      "id": "S8",
+      "text": "I don't know.",
+      "from": 674,
+      "words": [
+        {
+          "token": "I",
+          "start": 22.562,
+          "end": 22.655,
+          "frame": 677,
+          "endFrame": 680
+        },
+        {
+          "token": "don't",
+          "start": 22.713,
+          "end": 22.887,
+          "frame": 681,
+          "endFrame": 687
+        },
+        {
+          "token": "know.",
+          "start": 22.922,
+          "end": 23.537,
+          "frame": 688,
+          "endFrame": 706
+        }
+      ],
+      "to": 718,
+      "speechEnd": 706,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S9",
+      "text": "There was a trial. Patients sent their home readings, and a pharmacist adjusted treatment between visits. After a year, almost twice as many had their pressure under control. Fifty-seven percent, against thirty.",
+      "from": 718,
+      "words": [
+        {
+          "token": "There",
+          "start": 24.037,
+          "end": 24.246,
+          "frame": 721,
+          "endFrame": 727
+        },
+        {
+          "token": "was",
+          "start": 24.269,
+          "end": 24.374,
+          "frame": 728,
+          "endFrame": 731
+        },
+        {
+          "token": "a",
+          "start": 24.42,
+          "end": 24.443,
+          "frame": 733,
+          "endFrame": 733
+        },
+        {
+          "token": "trial.",
+          "start": 24.501,
+          "end": 25.198,
+          "frame": 735,
+          "endFrame": 756
+        },
+        {
+          "token": "Patients",
+          "start": 25.593,
+          "end": 26.08,
+          "frame": 768,
+          "endFrame": 782
+        },
+        {
+          "token": "sent",
+          "start": 26.115,
+          "end": 26.324,
+          "frame": 783,
+          "endFrame": 790
+        },
+        {
+          "token": "their",
+          "start": 26.359,
+          "end": 26.522,
+          "frame": 791,
+          "endFrame": 796
+        },
+        {
+          "token": "home",
+          "start": 26.556,
+          "end": 26.742,
+          "frame": 797,
+          "endFrame": 802
+        },
+        {
+          "token": "readings,",
+          "start": 26.777,
+          "end": 27.369,
+          "frame": 803,
+          "endFrame": 821
+        },
+        {
+          "token": "and",
+          "start": 27.485,
+          "end": 27.636,
+          "frame": 825,
+          "endFrame": 829
+        },
+        {
+          "token": "a",
+          "start": 27.683,
+          "end": 27.706,
+          "frame": 830,
+          "endFrame": 831
+        },
+        {
+          "token": "pharmacist",
+          "start": 27.752,
+          "end": 28.309,
+          "frame": 833,
+          "endFrame": 849
+        },
+        {
+          "token": "adjusted",
+          "start": 28.356,
+          "end": 28.809,
+          "frame": 851,
+          "endFrame": 864
+        },
+        {
+          "token": "treatment",
+          "start": 28.844,
+          "end": 29.203,
+          "frame": 865,
+          "endFrame": 876
+        },
+        {
+          "token": "between",
+          "start": 29.25,
+          "end": 29.54,
+          "frame": 878,
+          "endFrame": 886
+        },
+        {
+          "token": "visits.",
+          "start": 29.598,
+          "end": 30.272,
+          "frame": 888,
+          "endFrame": 908
+        },
+        {
+          "token": "After",
+          "start": 30.898,
+          "end": 31.224,
+          "frame": 927,
+          "endFrame": 937
+        },
+        {
+          "token": "a",
+          "start": 31.293,
+          "end": 31.316,
+          "frame": 939,
+          "endFrame": 939
+        },
+        {
+          "token": "year,",
+          "start": 31.386,
+          "end": 31.804,
+          "frame": 942,
+          "endFrame": 954
+        },
+        {
+          "token": "almost",
+          "start": 31.885,
+          "end": 32.222,
+          "frame": 957,
+          "endFrame": 967
+        },
+        {
+          "token": "twice",
+          "start": 32.268,
+          "end": 32.582,
+          "frame": 968,
+          "endFrame": 977
+        },
+        {
+          "token": "as",
+          "start": 32.617,
+          "end": 32.686,
+          "frame": 979,
+          "endFrame": 981
+        },
+        {
+          "token": "many",
+          "start": 32.756,
+          "end": 32.977,
+          "frame": 983,
+          "endFrame": 989
+        },
+        {
+          "token": "had",
+          "start": 33.035,
+          "end": 33.162,
+          "frame": 991,
+          "endFrame": 995
+        },
+        {
+          "token": "their",
+          "start": 33.197,
+          "end": 33.325,
+          "frame": 996,
+          "endFrame": 1000
+        },
+        {
+          "token": "pressure",
+          "start": 33.371,
+          "end": 33.708,
+          "frame": 1001,
+          "endFrame": 1011
+        },
+        {
+          "token": "under",
+          "start": 33.766,
+          "end": 33.964,
+          "frame": 1013,
+          "endFrame": 1019
+        },
+        {
+          "token": "control.",
+          "start": 34.01,
+          "end": 34.683,
+          "frame": 1020,
+          "endFrame": 1040
+        },
+        {
+          "token": "Fifty-seven",
+          "start": 35.148,
+          "end": 35.798,
+          "frame": 1054,
+          "endFrame": 1074
+        },
+        {
+          "token": "percent,",
+          "start": 35.856,
+          "end": 36.413,
+          "frame": 1076,
+          "endFrame": 1092
+        },
+        {
+          "token": "against",
+          "start": 36.529,
+          "end": 36.889,
+          "frame": 1096,
+          "endFrame": 1107
+        },
+        {
+          "token": "thirty.",
+          "start": 36.959,
+          "end": 37.644,
+          "frame": 1109,
+          "endFrame": 1129
+        }
+      ],
+      "to": 1144,
+      "speechEnd": 1129,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S10",
+      "text": "You don't tune a piano by listening once. You listen between concerts. Small turns, often.",
+      "from": 1144,
+      "words": [
+        {
+          "token": "You",
+          "start": 38.244,
+          "end": 38.418,
+          "frame": 1147,
+          "endFrame": 1153
+        },
+        {
+          "token": "don't",
+          "start": 38.465,
+          "end": 38.65,
+          "frame": 1154,
+          "endFrame": 1159
+        },
+        {
+          "token": "tune",
+          "start": 38.685,
+          "end": 38.941,
+          "frame": 1161,
+          "endFrame": 1168
+        },
+        {
+          "token": "a",
+          "start": 38.964,
+          "end": 38.987,
+          "frame": 1169,
+          "endFrame": 1170
+        },
+        {
+          "token": "piano",
+          "start": 39.057,
+          "end": 39.475,
+          "frame": 1172,
+          "endFrame": 1184
+        },
+        {
+          "token": "by",
+          "start": 39.556,
+          "end": 39.672,
+          "frame": 1187,
+          "endFrame": 1190
+        },
+        {
+          "token": "listening",
+          "start": 39.753,
+          "end": 40.16,
+          "frame": 1193,
+          "endFrame": 1205
+        },
+        {
+          "token": "once.",
+          "start": 40.253,
+          "end": 40.717,
+          "frame": 1208,
+          "endFrame": 1222
+        },
+        {
+          "token": "You",
+          "start": 41.077,
+          "end": 41.216,
+          "frame": 1232,
+          "endFrame": 1236
+        },
+        {
+          "token": "listen",
+          "start": 41.309,
+          "end": 41.588,
+          "frame": 1239,
+          "endFrame": 1248
+        },
+        {
+          "token": "between",
+          "start": 41.669,
+          "end": 42.029,
+          "frame": 1250,
+          "endFrame": 1261
+        },
+        {
+          "token": "concerts.",
+          "start": 42.11,
+          "end": 42.992,
+          "frame": 1263,
+          "endFrame": 1290
+        },
+        {
+          "token": "Small",
+          "start": 43.48,
+          "end": 43.852,
+          "frame": 1304,
+          "endFrame": 1316
+        },
+        {
+          "token": "turns,",
+          "start": 43.944,
+          "end": 44.571,
+          "frame": 1318,
+          "endFrame": 1337
+        },
+        {
+          "token": "often.",
+          "start": 44.931,
+          "end": 45.721,
+          "frame": 1348,
+          "endFrame": 1372
+        }
+      ],
+      "to": 1384,
+      "speechEnd": 1372,
+      "speaker": "TUNER"
+    },
+    {
+      "id": "S11",
+      "text": "So his readings come to us from home. And we make small changes, before it drifts far.",
+      "from": 1384,
+      "words": [
+        {
+          "token": "So",
+          "start": 46.221,
+          "end": 46.384,
+          "frame": 1387,
+          "endFrame": 1392
+        },
+        {
+          "token": "his",
+          "start": 46.453,
+          "end": 46.558,
+          "frame": 1394,
+          "endFrame": 1397
+        },
+        {
+          "token": "readings",
+          "start": 46.627,
+          "end": 46.976,
+          "frame": 1399,
+          "endFrame": 1409
+        },
+        {
+          "token": "come",
+          "start": 47.034,
+          "end": 47.196,
+          "frame": 1411,
+          "endFrame": 1416
+        },
+        {
+          "token": "to",
+          "start": 47.219,
+          "end": 47.266,
+          "frame": 1417,
+          "endFrame": 1418
+        },
+        {
+          "token": "us",
+          "start": 47.336,
+          "end": 47.44,
+          "frame": 1420,
+          "endFrame": 1423
+        },
+        {
+          "token": "from",
+          "start": 47.486,
+          "end": 47.603,
+          "frame": 1425,
+          "endFrame": 1428
+        },
+        {
+          "token": "home.",
+          "start": 47.672,
+          "end": 48.102,
+          "frame": 1430,
+          "endFrame": 1443
+        },
+        {
+          "token": "And",
+          "start": 48.497,
+          "end": 48.624,
+          "frame": 1455,
+          "endFrame": 1459
+        },
+        {
+          "token": "we",
+          "start": 48.671,
+          "end": 48.74,
+          "frame": 1460,
+          "endFrame": 1462
+        },
+        {
+          "token": "make",
+          "start": 48.798,
+          "end": 48.973,
+          "frame": 1464,
+          "endFrame": 1469
+        },
+        {
+          "token": "small",
+          "start": 49.007,
+          "end": 49.286,
+          "frame": 1470,
+          "endFrame": 1479
+        },
+        {
+          "token": "changes,",
+          "start": 49.344,
+          "end": 49.925,
+          "frame": 1480,
+          "endFrame": 1498
+        },
+        {
+          "token": "before",
+          "start": 50.017,
+          "end": 50.331,
+          "frame": 1501,
+          "endFrame": 1510
+        },
+        {
+          "token": "it",
+          "start": 50.366,
+          "end": 50.424,
+          "frame": 1511,
+          "endFrame": 1513
+        },
+        {
+          "token": "drifts",
+          "start": 50.447,
+          "end": 50.726,
+          "frame": 1513,
+          "endFrame": 1522
+        },
+        {
+          "token": "far.",
+          "start": 50.784,
+          "end": 51.376,
+          "frame": 1524,
+          "endFrame": 1541
+        }
+      ],
+      "to": 1556,
+      "speechEnd": 1541,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S12",
+      "text": "Then it holds its tune.",
+      "from": 1556,
+      "words": [
+        {
+          "token": "Then",
+          "start": 51.976,
+          "end": 52.185,
+          "frame": 1559,
+          "endFrame": 1566
+        },
+        {
+          "token": "it",
+          "start": 52.231,
+          "end": 52.301,
+          "frame": 1567,
+          "endFrame": 1569
+        },
+        {
+          "token": "holds",
+          "start": 52.348,
+          "end": 52.661,
+          "frame": 1570,
+          "endFrame": 1580
+        },
+        {
+          "token": "its",
+          "start": 52.742,
+          "end": 52.882,
+          "frame": 1582,
+          "endFrame": 1586
+        },
+        {
+          "token": "tune.",
+          "start": 52.928,
+          "end": 53.648,
+          "frame": 1588,
+          "endFrame": 1609
+        }
+      ],
+      "to": 1670,
+      "speechEnd": 1609,
+      "speaker": "TUNER"
+    }
+  ]
+}

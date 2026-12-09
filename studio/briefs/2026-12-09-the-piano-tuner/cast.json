@@ -1,0 +1,4 @@
+{
+  "TUNER": {"voice": "en-IE-ConnorNeural", "rate": "-10%", "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4", "elevenlabs_settings": {"stability": 0.55, "similarity_boost": 0.75, "style": 0.15, "speed": 0.9}, "gap": 0.6},
+  "DOCTOR": {"voice": "en-US-AvaMultilingualNeural", "rate": "-4%", "elevenlabs_voice": "XrExE9yKIg1WjnnlVkGX", "elevenlabs_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "speed": 0.96}, "gap": 0.5}
+}

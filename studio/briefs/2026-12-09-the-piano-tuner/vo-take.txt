@@ -1,0 +1,12 @@
+[S1] TUNER: No piano goes out of tune in one day.
+[S2] DOCTOR: Then how does it happen?
+[S3] TUNER: It drifts. A little, every week. Nobody hears it until the concert.
+[S4] DOCTOR: I have a patient like that. His pressure looks fine every time I see him.
+[S5] TUNER: How often do you see him?
+[S6] DOCTOR: Four times a year.
+[S7] TUNER: And the rest of the year?
+[S8] DOCTOR: I don't know.
+[S9] DOCTOR: There was a trial. Patients sent their home readings, and a pharmacist adjusted treatment between visits. After a year, almost twice as many had their pressure under control. Fifty-seven percent, against thirty.
+[S10] TUNER: You don't tune a piano by listening once. You listen between concerts. Small turns, often.
+[S11] DOCTOR: So his readings come to us from home. And we make small changes, before it drifts far.
+[S12] TUNER: Then it holds its tune.
