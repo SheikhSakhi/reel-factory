@@ -1,0 +1,1000 @@
+{
+  "file": "vo/2026-12-11-the-watch-noticed/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1396,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "nPczCjzI2devNBz1zQrb",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.97
+      },
+      "gap": 0.4
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Your watch noticed something about your heart. Your doctor didn't.",
+      "from": 0,
+      "words": [
+        {
+          "token": "Your",
+          "start": 0.0,
+          "end": 0.244,
+          "frame": 0,
+          "endFrame": 7
+        },
+        {
+          "token": "watch",
+          "start": 0.302,
+          "end": 0.546,
+          "frame": 9,
+          "endFrame": 16
+        },
+        {
+          "token": "noticed",
+          "start": 0.615,
+          "end": 0.975,
+          "frame": 18,
+          "endFrame": 29
+        },
+        {
+          "token": "something",
+          "start": 1.045,
+          "end": 1.44,
+          "frame": 31,
+          "endFrame": 43
+        },
+        {
+          "token": "about",
+          "start": 1.474,
+          "end": 1.695,
+          "frame": 44,
+          "endFrame": 51
+        },
+        {
+          "token": "your",
+          "start": 1.73,
+          "end": 1.846,
+          "frame": 52,
+          "endFrame": 55
+        },
+        {
+          "token": "heart.",
+          "start": 1.904,
+          "end": 2.276,
+          "frame": 57,
+          "endFrame": 68
+        },
+        {
+          "token": "Your",
+          "start": 2.612,
+          "end": 2.763,
+          "frame": 78,
+          "endFrame": 83
+        },
+        {
+          "token": "doctor",
+          "start": 2.81,
+          "end": 3.1,
+          "frame": 84,
+          "endFrame": 93
+        },
+        {
+          "token": "didn't.",
+          "start": 3.146,
+          "end": 3.669,
+          "frame": 94,
+          "endFrame": 110
+        }
+      ],
+      "to": 119,
+      "speechEnd": 110,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "In one study, four hundred and nineteen thousand people wore a smartwatch that checked their pulse rhythm.",
+      "from": 119,
+      "words": [
+        {
+          "token": "In",
+          "start": 4.069,
+          "end": 4.208,
+          "frame": 122,
+          "endFrame": 126
+        },
+        {
+          "token": "one",
+          "start": 4.301,
+          "end": 4.51,
+          "frame": 129,
+          "endFrame": 135
+        },
+        {
+          "token": "study,",
+          "start": 4.545,
+          "end": 5.044,
+          "frame": 136,
+          "endFrame": 151
+        },
+        {
+          "token": "four",
+          "start": 5.265,
+          "end": 5.52,
+          "frame": 158,
+          "endFrame": 166
+        },
+        {
+          "token": "hundred",
+          "start": 5.578,
+          "end": 5.892,
+          "frame": 167,
+          "endFrame": 177
+        },
+        {
+          "token": "and",
+          "start": 5.927,
+          "end": 5.996,
+          "frame": 178,
+          "endFrame": 180
+        },
+        {
+          "token": "nineteen",
+          "start": 6.066,
+          "end": 6.507,
+          "frame": 182,
+          "endFrame": 195
+        },
+        {
+          "token": "thousand",
+          "start": 6.577,
+          "end": 6.948,
+          "frame": 197,
+          "endFrame": 208
+        },
+        {
+          "token": "people",
+          "start": 7.006,
+          "end": 7.343,
+          "frame": 210,
+          "endFrame": 220
+        },
+        {
+          "token": "wore",
+          "start": 7.389,
+          "end": 7.575,
+          "frame": 222,
+          "endFrame": 227
+        },
+        {
+          "token": "a",
+          "start": 7.598,
+          "end": 7.633,
+          "frame": 228,
+          "endFrame": 229
+        },
+        {
+          "token": "smartwatch",
+          "start": 7.68,
+          "end": 8.295,
+          "frame": 230,
+          "endFrame": 249
+        },
+        {
+          "token": "that",
+          "start": 8.341,
+          "end": 8.469,
+          "frame": 250,
+          "endFrame": 254
+        },
+        {
+          "token": "checked",
+          "start": 8.504,
+          "end": 8.759,
+          "frame": 255,
+          "endFrame": 263
+        },
+        {
+          "token": "their",
+          "start": 8.783,
+          "end": 8.91,
+          "frame": 263,
+          "endFrame": 267
+        },
+        {
+          "token": "pulse",
+          "start": 8.945,
+          "end": 9.189,
+          "frame": 268,
+          "endFrame": 276
+        },
+        {
+          "token": "rhythm.",
+          "start": 9.224,
+          "end": 9.828,
+          "frame": 277,
+          "endFrame": 295
+        }
+      ],
+      "to": 304,
+      "speechEnd": 295,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "About one in two hundred got an alert. Irregular pulse.",
+      "from": 304,
+      "words": [
+        {
+          "token": "About",
+          "start": 10.227,
+          "end": 10.564,
+          "frame": 307,
+          "endFrame": 317
+        },
+        {
+          "token": "one",
+          "start": 10.633,
+          "end": 10.796,
+          "frame": 319,
+          "endFrame": 324
+        },
+        {
+          "token": "in",
+          "start": 10.831,
+          "end": 10.889,
+          "frame": 325,
+          "endFrame": 327
+        },
+        {
+          "token": "two",
+          "start": 10.924,
+          "end": 11.063,
+          "frame": 328,
+          "endFrame": 332
+        },
+        {
+          "token": "hundred",
+          "start": 11.133,
+          "end": 11.4,
+          "frame": 334,
+          "endFrame": 342
+        },
+        {
+          "token": "got",
+          "start": 11.446,
+          "end": 11.585,
+          "frame": 343,
+          "endFrame": 348
+        },
+        {
+          "token": "an",
+          "start": 11.62,
+          "end": 11.678,
+          "frame": 349,
+          "endFrame": 350
+        },
+        {
+          "token": "alert.",
+          "start": 11.725,
+          "end": 12.143,
+          "frame": 352,
+          "endFrame": 364
+        },
+        {
+          "token": "Irregular",
+          "start": 12.398,
+          "end": 12.921,
+          "frame": 372,
+          "endFrame": 388
+        },
+        {
+          "token": "pulse.",
+          "start": 12.979,
+          "end": 13.524,
+          "frame": 389,
+          "endFrame": 406
+        }
+      ],
+      "to": 415,
+      "speechEnd": 406,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "When the alerts were checked against a medical heart monitor, eighty-four percent matched.",
+      "from": 415,
+      "words": [
+        {
+          "token": "When",
+          "start": 13.925,
+          "end": 14.134,
+          "frame": 418,
+          "endFrame": 424
+        },
+        {
+          "token": "the",
+          "start": 14.169,
+          "end": 14.238,
+          "frame": 425,
+          "endFrame": 427
+        },
+        {
+          "token": "alerts",
+          "start": 14.285,
+          "end": 14.598,
+          "frame": 429,
+          "endFrame": 438
+        },
+        {
+          "token": "were",
+          "start": 14.633,
+          "end": 14.773,
+          "frame": 439,
+          "endFrame": 443
+        },
+        {
+          "token": "checked",
+          "start": 14.796,
+          "end": 15.086,
+          "frame": 444,
+          "endFrame": 453
+        },
+        {
+          "token": "against",
+          "start": 15.121,
+          "end": 15.376,
+          "frame": 454,
+          "endFrame": 461
+        },
+        {
+          "token": "a",
+          "start": 15.423,
+          "end": 15.446,
+          "frame": 463,
+          "endFrame": 463
+        },
+        {
+          "token": "medical",
+          "start": 15.504,
+          "end": 15.794,
+          "frame": 465,
+          "endFrame": 474
+        },
+        {
+          "token": "heart",
+          "start": 15.852,
+          "end": 16.026,
+          "frame": 476,
+          "endFrame": 481
+        },
+        {
+          "token": "monitor,",
+          "start": 16.073,
+          "end": 16.584,
+          "frame": 482,
+          "endFrame": 498
+        },
+        {
+          "token": "eighty-four",
+          "start": 16.839,
+          "end": 17.327,
+          "frame": 505,
+          "endFrame": 520
+        },
+        {
+          "token": "percent",
+          "start": 17.373,
+          "end": 17.733,
+          "frame": 521,
+          "endFrame": 532
+        },
+        {
+          "token": "matched.",
+          "start": 17.803,
+          "end": 18.523,
+          "frame": 534,
+          "endFrame": 556
+        }
+      ],
+      "to": 565,
+      "speechEnd": 556,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "So the alert is real more often than not. But it lands on your wrist. Not in your doctor's plan.",
+      "from": 565,
+      "words": [
+        {
+          "token": "So",
+          "start": 18.922,
+          "end": 19.085,
+          "frame": 568,
+          "endFrame": 573
+        },
+        {
+          "token": "the",
+          "start": 19.143,
+          "end": 19.224,
+          "frame": 574,
+          "endFrame": 577
+        },
+        {
+          "token": "alert",
+          "start": 19.282,
+          "end": 19.584,
+          "frame": 578,
+          "endFrame": 588
+        },
+        {
+          "token": "is",
+          "start": 19.642,
+          "end": 19.723,
+          "frame": 589,
+          "endFrame": 592
+        },
+        {
+          "token": "real",
+          "start": 19.804,
+          "end": 19.979,
+          "frame": 594,
+          "endFrame": 599
+        },
+        {
+          "token": "more",
+          "start": 20.025,
+          "end": 20.176,
+          "frame": 601,
+          "endFrame": 605
+        },
+        {
+          "token": "often",
+          "start": 20.211,
+          "end": 20.443,
+          "frame": 606,
+          "endFrame": 613
+        },
+        {
+          "token": "than",
+          "start": 20.478,
+          "end": 20.582,
+          "frame": 614,
+          "endFrame": 617
+        },
+        {
+          "token": "not.",
+          "start": 20.629,
+          "end": 21.035,
+          "frame": 619,
+          "endFrame": 631
+        },
+        {
+          "token": "But",
+          "start": 21.43,
+          "end": 21.592,
+          "frame": 643,
+          "endFrame": 648
+        },
+        {
+          "token": "it",
+          "start": 21.627,
+          "end": 21.697,
+          "frame": 649,
+          "endFrame": 651
+        },
+        {
+          "token": "lands",
+          "start": 21.743,
+          "end": 22.033,
+          "frame": 652,
+          "endFrame": 661
+        },
+        {
+          "token": "on",
+          "start": 22.08,
+          "end": 22.161,
+          "frame": 662,
+          "endFrame": 665
+        },
+        {
+          "token": "your",
+          "start": 22.208,
+          "end": 22.324,
+          "frame": 666,
+          "endFrame": 670
+        },
+        {
+          "token": "wrist.",
+          "start": 22.382,
+          "end": 22.8,
+          "frame": 671,
+          "endFrame": 684
+        },
+        {
+          "token": "Not",
+          "start": 22.951,
+          "end": 23.183,
+          "frame": 689,
+          "endFrame": 695
+        },
+        {
+          "token": "in",
+          "start": 23.218,
+          "end": 23.264,
+          "frame": 697,
+          "endFrame": 698
+        },
+        {
+          "token": "your",
+          "start": 23.311,
+          "end": 23.415,
+          "frame": 699,
+          "endFrame": 702
+        },
+        {
+          "token": "doctor's",
+          "start": 23.462,
+          "end": 23.845,
+          "frame": 704,
+          "endFrame": 715
+        },
+        {
+          "token": "plan.",
+          "start": 23.891,
+          "end": 24.448,
+          "frame": 717,
+          "endFrame": 733
+        }
+      ],
+      "to": 742,
+      "speechEnd": 733,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "An alert isn't a diagnosis. It's a question. And someone has to answer it.",
+      "from": 742,
+      "words": [
+        {
+          "token": "An",
+          "start": 24.848,
+          "end": 24.987,
+          "frame": 745,
+          "endFrame": 750
+        },
+        {
+          "token": "alert",
+          "start": 25.045,
+          "end": 25.37,
+          "frame": 751,
+          "endFrame": 761
+        },
+        {
+          "token": "isn't",
+          "start": 25.428,
+          "end": 25.637,
+          "frame": 763,
+          "endFrame": 769
+        },
+        {
+          "token": "a",
+          "start": 25.672,
+          "end": 25.696,
+          "frame": 770,
+          "endFrame": 771
+        },
+        {
+          "token": "diagnosis.",
+          "start": 25.742,
+          "end": 26.589,
+          "frame": 772,
+          "endFrame": 798
+        },
+        {
+          "token": "It's",
+          "start": 26.764,
+          "end": 26.949,
+          "frame": 803,
+          "endFrame": 808
+        },
+        {
+          "token": "a",
+          "start": 26.984,
+          "end": 27.007,
+          "frame": 810,
+          "endFrame": 810
+        },
+        {
+          "token": "question.",
+          "start": 27.077,
+          "end": 27.611,
+          "frame": 812,
+          "endFrame": 828
+        },
+        {
+          "token": "And",
+          "start": 28.064,
+          "end": 28.227,
+          "frame": 842,
+          "endFrame": 847
+        },
+        {
+          "token": "someone",
+          "start": 28.296,
+          "end": 28.668,
+          "frame": 849,
+          "endFrame": 860
+        },
+        {
+          "token": "has",
+          "start": 28.703,
+          "end": 28.935,
+          "frame": 861,
+          "endFrame": 868
+        },
+        {
+          "token": "to",
+          "start": 29.004,
+          "end": 29.062,
+          "frame": 870,
+          "endFrame": 872
+        },
+        {
+          "token": "answer",
+          "start": 29.144,
+          "end": 29.434,
+          "frame": 874,
+          "endFrame": 883
+        },
+        {
+          "token": "it.",
+          "start": 29.492,
+          "end": 29.864,
+          "frame": 885,
+          "endFrame": 896
+        }
+      ],
+      "to": 905,
+      "speechEnd": 896,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "Good care looks like this. The alert reaches your care team. A proper heart recording confirms it, or rules it out. And the plan changes if it needs to. In days, not at the next visit.",
+      "from": 905,
+      "words": [
+        {
+          "token": "Good",
+          "start": 30.264,
+          "end": 30.519,
+          "frame": 908,
+          "endFrame": 916
+        },
+        {
+          "token": "care",
+          "start": 30.577,
+          "end": 30.833,
+          "frame": 917,
+          "endFrame": 925
+        },
+        {
+          "token": "looks",
+          "start": 30.868,
+          "end": 31.053,
+          "frame": 926,
+          "endFrame": 932
+        },
+        {
+          "token": "like",
+          "start": 31.1,
+          "end": 31.262,
+          "frame": 933,
+          "endFrame": 938
+        },
+        {
+          "token": "this.",
+          "start": 31.297,
+          "end": 31.75,
+          "frame": 939,
+          "endFrame": 953
+        },
+        {
+          "token": "The",
+          "start": 32.005,
+          "end": 32.133,
+          "frame": 960,
+          "endFrame": 964
+        },
+        {
+          "token": "alert",
+          "start": 32.18,
+          "end": 32.458,
+          "frame": 965,
+          "endFrame": 974
+        },
+        {
+          "token": "reaches",
+          "start": 32.528,
+          "end": 32.807,
+          "frame": 976,
+          "endFrame": 984
+        },
+        {
+          "token": "your",
+          "start": 32.853,
+          "end": 32.958,
+          "frame": 986,
+          "endFrame": 989
+        },
+        {
+          "token": "care",
+          "start": 33.004,
+          "end": 33.259,
+          "frame": 990,
+          "endFrame": 998
+        },
+        {
+          "token": "team.",
+          "start": 33.294,
+          "end": 33.689,
+          "frame": 999,
+          "endFrame": 1011
+        },
+        {
+          "token": "A",
+          "start": 34.142,
+          "end": 34.223,
+          "frame": 1024,
+          "endFrame": 1027
+        },
+        {
+          "token": "proper",
+          "start": 34.304,
+          "end": 34.629,
+          "frame": 1029,
+          "endFrame": 1039
+        },
+        {
+          "token": "heart",
+          "start": 34.699,
+          "end": 34.908,
+          "frame": 1041,
+          "endFrame": 1047
+        },
+        {
+          "token": "recording",
+          "start": 34.966,
+          "end": 35.384,
+          "frame": 1049,
+          "endFrame": 1062
+        },
+        {
+          "token": "confirms",
+          "start": 35.442,
+          "end": 35.895,
+          "frame": 1063,
+          "endFrame": 1077
+        },
+        {
+          "token": "it,",
+          "start": 35.941,
+          "end": 36.104,
+          "frame": 1078,
+          "endFrame": 1083
+        },
+        {
+          "token": "or",
+          "start": 36.15,
+          "end": 36.29,
+          "frame": 1085,
+          "endFrame": 1089
+        },
+        {
+          "token": "rules",
+          "start": 36.348,
+          "end": 36.591,
+          "frame": 1090,
+          "endFrame": 1098
+        },
+        {
+          "token": "it",
+          "start": 36.638,
+          "end": 36.708,
+          "frame": 1099,
+          "endFrame": 1101
+        },
+        {
+          "token": "out.",
+          "start": 36.742,
+          "end": 37.114,
+          "frame": 1102,
+          "endFrame": 1113
+        },
+        {
+          "token": "And",
+          "start": 37.404,
+          "end": 37.543,
+          "frame": 1122,
+          "endFrame": 1126
+        },
+        {
+          "token": "the",
+          "start": 37.59,
+          "end": 37.66,
+          "frame": 1128,
+          "endFrame": 1130
+        },
+        {
+          "token": "plan",
+          "start": 37.706,
+          "end": 37.996,
+          "frame": 1131,
+          "endFrame": 1140
+        },
+        {
+          "token": "changes",
+          "start": 38.066,
+          "end": 38.484,
+          "frame": 1142,
+          "endFrame": 1155
+        },
+        {
+          "token": "if",
+          "start": 38.53,
+          "end": 38.6,
+          "frame": 1156,
+          "endFrame": 1158
+        },
+        {
+          "token": "it",
+          "start": 38.658,
+          "end": 38.728,
+          "frame": 1160,
+          "endFrame": 1162
+        },
+        {
+          "token": "needs",
+          "start": 38.763,
+          "end": 38.971,
+          "frame": 1163,
+          "endFrame": 1169
+        },
+        {
+          "token": "to.",
+          "start": 39.018,
+          "end": 39.378,
+          "frame": 1171,
+          "endFrame": 1181
+        },
+        {
+          "token": "In",
+          "start": 39.773,
+          "end": 39.958,
+          "frame": 1193,
+          "endFrame": 1199
+        },
+        {
+          "token": "days,",
+          "start": 40.051,
+          "end": 40.527,
+          "frame": 1202,
+          "endFrame": 1216
+        },
+        {
+          "token": "not",
+          "start": 40.574,
+          "end": 40.736,
+          "frame": 1217,
+          "endFrame": 1222
+        },
+        {
+          "token": "at",
+          "start": 40.771,
+          "end": 40.817,
+          "frame": 1223,
+          "endFrame": 1225
+        },
+        {
+          "token": "the",
+          "start": 40.852,
+          "end": 40.922,
+          "frame": 1226,
+          "endFrame": 1228
+        },
+        {
+          "token": "next",
+          "start": 40.968,
+          "end": 41.154,
+          "frame": 1229,
+          "endFrame": 1235
+        },
+        {
+          "token": "visit.",
+          "start": 41.201,
+          "end": 41.688,
+          "frame": 1236,
+          "endFrame": 1251
+        }
+      ],
+      "to": 1260,
+      "speechEnd": 1251,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "The watch noticed. Now the plan has to.",
+      "from": 1260,
+      "words": [
+        {
+          "token": "The",
+          "start": 42.088,
+          "end": 42.239,
+          "frame": 1263,
+          "endFrame": 1267
+        },
+        {
+          "token": "watch",
+          "start": 42.297,
+          "end": 42.552,
+          "frame": 1269,
+          "endFrame": 1277
+        },
+        {
+          "token": "noticed.",
+          "start": 42.622,
+          "end": 43.086,
+          "frame": 1279,
+          "endFrame": 1293
+        },
+        {
+          "token": "Now",
+          "start": 43.237,
+          "end": 43.388,
+          "frame": 1297,
+          "endFrame": 1302
+        },
+        {
+          "token": "the",
+          "start": 43.435,
+          "end": 43.504,
+          "frame": 1303,
+          "endFrame": 1305
+        },
+        {
+          "token": "plan",
+          "start": 43.551,
+          "end": 43.795,
+          "frame": 1307,
+          "endFrame": 1314
+        },
+        {
+          "token": "has",
+          "start": 43.853,
+          "end": 44.073,
+          "frame": 1316,
+          "endFrame": 1322
+        },
+        {
+          "token": "to.",
+          "start": 44.131,
+          "end": 44.503,
+          "frame": 1324,
+          "endFrame": 1335
+        }
+      ],
+      "to": 1396,
+      "speechEnd": 1335,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
