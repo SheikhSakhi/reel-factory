@@ -1,0 +1,5 @@
+{
+  "SISTER": {"voice": "en-US-EmmaMultilingualNeural", "rate": "-4%", "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL", "elevenlabs_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "speed": 0.98}, "gap": 0.4},
+  "BROTHER": {"voice": "en-US-AndrewMultilingualNeural", "rate": "-4%", "elevenlabs_voice": "cjVigY5qzO86Huf0OWal", "elevenlabs_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2, "speed": 0.98}, "gap": 0.4},
+  "DAD": {"voice": "en-IE-ConnorNeural", "rate": "-8%", "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4", "elevenlabs_settings": {"stability": 0.55, "similarity_boost": 0.75, "style": 0.2, "speed": 0.92}, "gap": 0.6}
+}

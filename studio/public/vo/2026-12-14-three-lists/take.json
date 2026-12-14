@@ -1,0 +1,994 @@
+{
+  "file": "vo/2026-12-14-three-lists/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1326,
+  "cast": {
+    "SISTER": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.98
+      },
+      "gap": 0.4
+    },
+    "BROTHER": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "cjVigY5qzO86Huf0OWal",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.98
+      },
+      "gap": 0.4
+    },
+    "DAD": {
+      "voice": "en-IE-ConnorNeural",
+      "rate": "-8%",
+      "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.92
+      },
+      "gap": 0.6
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "The nurse wants Dad's medicine list. Who has it?",
+      "from": 0,
+      "words": [
+        {
+          "token": "The",
+          "start": 0.0,
+          "end": 0.139,
+          "frame": 0,
+          "endFrame": 4
+        },
+        {
+          "token": "nurse",
+          "start": 0.186,
+          "end": 0.406,
+          "frame": 6,
+          "endFrame": 12
+        },
+        {
+          "token": "wants",
+          "start": 0.441,
+          "end": 0.673,
+          "frame": 13,
+          "endFrame": 20
+        },
+        {
+          "token": "Dad's",
+          "start": 0.72,
+          "end": 1.01,
+          "frame": 22,
+          "endFrame": 30
+        },
+        {
+          "token": "medicine",
+          "start": 1.057,
+          "end": 1.44,
+          "frame": 32,
+          "endFrame": 43
+        },
+        {
+          "token": "list.",
+          "start": 1.486,
+          "end": 1.823,
+          "frame": 45,
+          "endFrame": 55
+        },
+        {
+          "token": "Who",
+          "start": 1.939,
+          "end": 2.125,
+          "frame": 58,
+          "endFrame": 64
+        },
+        {
+          "token": "has",
+          "start": 2.206,
+          "end": 2.426,
+          "frame": 66,
+          "endFrame": 73
+        },
+        {
+          "token": "it?",
+          "start": 2.508,
+          "end": 2.879,
+          "frame": 75,
+          "endFrame": 86
+        }
+      ],
+      "to": 95,
+      "speechEnd": 86,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S2",
+      "text": "The heart doctor gave him one. In March.",
+      "from": 95,
+      "words": [
+        {
+          "token": "The",
+          "start": 3.279,
+          "end": 3.43,
+          "frame": 98,
+          "endFrame": 103
+        },
+        {
+          "token": "heart",
+          "start": 3.476,
+          "end": 3.627,
+          "frame": 104,
+          "endFrame": 109
+        },
+        {
+          "token": "doctor",
+          "start": 3.662,
+          "end": 3.918,
+          "frame": 110,
+          "endFrame": 118
+        },
+        {
+          "token": "gave",
+          "start": 3.964,
+          "end": 4.103,
+          "frame": 119,
+          "endFrame": 123
+        },
+        {
+          "token": "him",
+          "start": 4.138,
+          "end": 4.219,
+          "frame": 124,
+          "endFrame": 127
+        },
+        {
+          "token": "one.",
+          "start": 4.266,
+          "end": 4.475,
+          "frame": 128,
+          "endFrame": 134
+        },
+        {
+          "token": "In",
+          "start": 4.521,
+          "end": 4.661,
+          "frame": 136,
+          "endFrame": 140
+        },
+        {
+          "token": "March.",
+          "start": 4.73,
+          "end": 5.229,
+          "frame": 142,
+          "endFrame": 157
+        }
+      ],
+      "to": 166,
+      "speechEnd": 157,
+      "speaker": "BROTHER"
+    },
+    {
+      "id": "S3",
+      "text": "The kidney doctor changed something in June.",
+      "from": 166,
+      "words": [
+        {
+          "token": "The",
+          "start": 5.63,
+          "end": 5.769,
+          "frame": 169,
+          "endFrame": 173
+        },
+        {
+          "token": "kidney",
+          "start": 5.804,
+          "end": 6.094,
+          "frame": 174,
+          "endFrame": 183
+        },
+        {
+          "token": "doctor",
+          "start": 6.141,
+          "end": 6.454,
+          "frame": 184,
+          "endFrame": 194
+        },
+        {
+          "token": "changed",
+          "start": 6.512,
+          "end": 6.849,
+          "frame": 195,
+          "endFrame": 205
+        },
+        {
+          "token": "something",
+          "start": 6.907,
+          "end": 7.221,
+          "frame": 207,
+          "endFrame": 217
+        },
+        {
+          "token": "in",
+          "start": 7.267,
+          "end": 7.337,
+          "frame": 218,
+          "endFrame": 220
+        },
+        {
+          "token": "June.",
+          "start": 7.395,
+          "end": 8.045,
+          "frame": 222,
+          "endFrame": 241
+        }
+      ],
+      "to": 250,
+      "speechEnd": 241,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S4",
+      "text": "And his family doctor started a new one last week. I think.",
+      "from": 250,
+      "words": [
+        {
+          "token": "And",
+          "start": 8.445,
+          "end": 8.619,
+          "frame": 253,
+          "endFrame": 259
+        },
+        {
+          "token": "his",
+          "start": 8.666,
+          "end": 8.747,
+          "frame": 260,
+          "endFrame": 262
+        },
+        {
+          "token": "family",
+          "start": 8.793,
+          "end": 9.037,
+          "frame": 264,
+          "endFrame": 271
+        },
+        {
+          "token": "doctor",
+          "start": 9.084,
+          "end": 9.385,
+          "frame": 273,
+          "endFrame": 282
+        },
+        {
+          "token": "started",
+          "start": 9.443,
+          "end": 9.78,
+          "frame": 283,
+          "endFrame": 293
+        },
+        {
+          "token": "a",
+          "start": 9.838,
+          "end": 9.861,
+          "frame": 295,
+          "endFrame": 296
+        },
+        {
+          "token": "new",
+          "start": 9.931,
+          "end": 10.047,
+          "frame": 298,
+          "endFrame": 301
+        },
+        {
+          "token": "one",
+          "start": 10.117,
+          "end": 10.268,
+          "frame": 304,
+          "endFrame": 308
+        },
+        {
+          "token": "last",
+          "start": 10.314,
+          "end": 10.523,
+          "frame": 309,
+          "endFrame": 316
+        },
+        {
+          "token": "week.",
+          "start": 10.57,
+          "end": 10.802,
+          "frame": 317,
+          "endFrame": 324
+        },
+        {
+          "token": "I",
+          "start": 10.825,
+          "end": 10.848,
+          "frame": 325,
+          "endFrame": 325
+        },
+        {
+          "token": "think.",
+          "start": 10.93,
+          "end": 11.51,
+          "frame": 328,
+          "endFrame": 345
+        }
+      ],
+      "to": 354,
+      "speechEnd": 345,
+      "speaker": "BROTHER"
+    },
+    {
+      "id": "S5",
+      "text": "Three doctors. Three lists. Which one is true?",
+      "from": 354,
+      "words": [
+        {
+          "token": "Three",
+          "start": 11.91,
+          "end": 12.27,
+          "frame": 357,
+          "endFrame": 368
+        },
+        {
+          "token": "doctors.",
+          "start": 12.328,
+          "end": 12.92,
+          "frame": 370,
+          "endFrame": 388
+        },
+        {
+          "token": "Three",
+          "start": 12.978,
+          "end": 13.28,
+          "frame": 389,
+          "endFrame": 398
+        },
+        {
+          "token": "lists.",
+          "start": 13.338,
+          "end": 13.814,
+          "frame": 400,
+          "endFrame": 414
+        },
+        {
+          "token": "Which",
+          "start": 13.849,
+          "end": 14.069,
+          "frame": 415,
+          "endFrame": 422
+        },
+        {
+          "token": "one",
+          "start": 14.116,
+          "end": 14.22,
+          "frame": 423,
+          "endFrame": 427
+        },
+        {
+          "token": "is",
+          "start": 14.255,
+          "end": 14.325,
+          "frame": 428,
+          "endFrame": 430
+        },
+        {
+          "token": "true?",
+          "start": 14.371,
+          "end": 14.929,
+          "frame": 431,
+          "endFrame": 448
+        }
+      ],
+      "to": 457,
+      "speechEnd": 448,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S6",
+      "text": "Sending you a photo of his pill box.",
+      "from": 457,
+      "words": [
+        {
+          "token": "Sending",
+          "start": 15.328,
+          "end": 15.653,
+          "frame": 460,
+          "endFrame": 470
+        },
+        {
+          "token": "you",
+          "start": 15.688,
+          "end": 15.769,
+          "frame": 471,
+          "endFrame": 473
+        },
+        {
+          "token": "a",
+          "start": 15.816,
+          "end": 15.839,
+          "frame": 474,
+          "endFrame": 475
+        },
+        {
+          "token": "photo",
+          "start": 15.874,
+          "end": 16.106,
+          "frame": 476,
+          "endFrame": 483
+        },
+        {
+          "token": "of",
+          "start": 16.164,
+          "end": 16.222,
+          "frame": 485,
+          "endFrame": 487
+        },
+        {
+          "token": "his",
+          "start": 16.257,
+          "end": 16.326,
+          "frame": 488,
+          "endFrame": 490
+        },
+        {
+          "token": "pill",
+          "start": 16.373,
+          "end": 16.559,
+          "frame": 491,
+          "endFrame": 497
+        },
+        {
+          "token": "box.",
+          "start": 16.628,
+          "end": 17.278,
+          "frame": 499,
+          "endFrame": 518
+        }
+      ],
+      "to": 527,
+      "speechEnd": 518,
+      "speaker": "BROTHER"
+    },
+    {
+      "id": "S7",
+      "text": "There's a white pill that's on none of the lists.",
+      "from": 527,
+      "words": [
+        {
+          "token": "There's",
+          "start": 17.679,
+          "end": 17.981,
+          "frame": 530,
+          "endFrame": 539
+        },
+        {
+          "token": "a",
+          "start": 18.016,
+          "end": 18.039,
+          "frame": 540,
+          "endFrame": 541
+        },
+        {
+          "token": "white",
+          "start": 18.097,
+          "end": 18.364,
+          "frame": 543,
+          "endFrame": 551
+        },
+        {
+          "token": "pill",
+          "start": 18.41,
+          "end": 18.712,
+          "frame": 552,
+          "endFrame": 561
+        },
+        {
+          "token": "that's",
+          "start": 18.782,
+          "end": 18.991,
+          "frame": 563,
+          "endFrame": 570
+        },
+        {
+          "token": "on",
+          "start": 19.049,
+          "end": 19.142,
+          "frame": 571,
+          "endFrame": 574
+        },
+        {
+          "token": "none",
+          "start": 19.235,
+          "end": 19.444,
+          "frame": 577,
+          "endFrame": 583
+        },
+        {
+          "token": "of",
+          "start": 19.479,
+          "end": 19.537,
+          "frame": 584,
+          "endFrame": 586
+        },
+        {
+          "token": "the",
+          "start": 19.595,
+          "end": 19.664,
+          "frame": 588,
+          "endFrame": 590
+        },
+        {
+          "token": "lists.",
+          "start": 19.746,
+          "end": 20.512,
+          "frame": 592,
+          "endFrame": 615
+        }
+      ],
+      "to": 624,
+      "speechEnd": 615,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S8",
+      "text": "One review of twenty-two studies found mistakes in the medicine list in up to two out of three hospital admissions.",
+      "from": 624,
+      "words": [
+        {
+          "token": "One",
+          "start": 20.912,
+          "end": 21.098,
+          "frame": 627,
+          "endFrame": 633
+        },
+        {
+          "token": "review",
+          "start": 21.144,
+          "end": 21.446,
+          "frame": 634,
+          "endFrame": 643
+        },
+        {
+          "token": "of",
+          "start": 21.516,
+          "end": 21.585,
+          "frame": 645,
+          "endFrame": 648
+        },
+        {
+          "token": "twenty-two",
+          "start": 21.643,
+          "end": 22.177,
+          "frame": 649,
+          "endFrame": 665
+        },
+        {
+          "token": "studies",
+          "start": 22.247,
+          "end": 22.665,
+          "frame": 667,
+          "endFrame": 680
+        },
+        {
+          "token": "found",
+          "start": 22.723,
+          "end": 22.979,
+          "frame": 682,
+          "endFrame": 689
+        },
+        {
+          "token": "mistakes",
+          "start": 23.06,
+          "end": 23.513,
+          "frame": 692,
+          "endFrame": 705
+        },
+        {
+          "token": "in",
+          "start": 23.559,
+          "end": 23.617,
+          "frame": 707,
+          "endFrame": 708
+        },
+        {
+          "token": "the",
+          "start": 23.664,
+          "end": 23.733,
+          "frame": 710,
+          "endFrame": 712
+        },
+        {
+          "token": "medicine",
+          "start": 23.768,
+          "end": 24.151,
+          "frame": 713,
+          "endFrame": 725
+        },
+        {
+          "token": "list",
+          "start": 24.198,
+          "end": 24.511,
+          "frame": 726,
+          "endFrame": 735
+        },
+        {
+          "token": "in",
+          "start": 24.755,
+          "end": 24.906,
+          "frame": 743,
+          "endFrame": 747
+        },
+        {
+          "token": "up",
+          "start": 24.999,
+          "end": 25.15,
+          "frame": 750,
+          "endFrame": 754
+        },
+        {
+          "token": "to",
+          "start": 25.219,
+          "end": 25.335,
+          "frame": 757,
+          "endFrame": 760
+        },
+        {
+          "token": "two",
+          "start": 25.452,
+          "end": 25.719,
+          "frame": 764,
+          "endFrame": 772
+        },
+        {
+          "token": "out",
+          "start": 25.835,
+          "end": 25.997,
+          "frame": 775,
+          "endFrame": 780
+        },
+        {
+          "token": "of",
+          "start": 26.032,
+          "end": 26.102,
+          "frame": 781,
+          "endFrame": 783
+        },
+        {
+          "token": "three",
+          "start": 26.171,
+          "end": 26.485,
+          "frame": 785,
+          "endFrame": 795
+        },
+        {
+          "token": "hospital",
+          "start": 26.554,
+          "end": 27.007,
+          "frame": 797,
+          "endFrame": 810
+        },
+        {
+          "token": "admissions.",
+          "start": 27.065,
+          "end": 27.971,
+          "frame": 812,
+          "endFrame": 839
+        }
+      ],
+      "to": 848,
+      "speechEnd": 839,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S9",
+      "text": "So what should we have had?",
+      "from": 848,
+      "words": [
+        {
+          "token": "So",
+          "start": 28.371,
+          "end": 28.51,
+          "frame": 851,
+          "endFrame": 855
+        },
+        {
+          "token": "what",
+          "start": 28.557,
+          "end": 28.673,
+          "frame": 857,
+          "endFrame": 860
+        },
+        {
+          "token": "should",
+          "start": 28.708,
+          "end": 28.87,
+          "frame": 861,
+          "endFrame": 866
+        },
+        {
+          "token": "we",
+          "start": 28.905,
+          "end": 28.975,
+          "frame": 867,
+          "endFrame": 869
+        },
+        {
+          "token": "have",
+          "start": 29.021,
+          "end": 29.149,
+          "frame": 871,
+          "endFrame": 874
+        },
+        {
+          "token": "had?",
+          "start": 29.184,
+          "end": 29.764,
+          "frame": 876,
+          "endFrame": 893
+        }
+      ],
+      "to": 902,
+      "speechEnd": 893,
+      "speaker": "BROTHER"
+    },
+    {
+      "id": "S10",
+      "text": "One list. Kept current. Every doctor sees it, and updates it when they change something.",
+      "from": 902,
+      "words": [
+        {
+          "token": "One",
+          "start": 30.164,
+          "end": 30.35,
+          "frame": 905,
+          "endFrame": 910
+        },
+        {
+          "token": "list.",
+          "start": 30.396,
+          "end": 30.826,
+          "frame": 912,
+          "endFrame": 925
+        },
+        {
+          "token": "Kept",
+          "start": 31.035,
+          "end": 31.36,
+          "frame": 931,
+          "endFrame": 941
+        },
+        {
+          "token": "current.",
+          "start": 31.429,
+          "end": 31.964,
+          "frame": 943,
+          "endFrame": 959
+        },
+        {
+          "token": "Every",
+          "start": 32.3,
+          "end": 32.614,
+          "frame": 969,
+          "endFrame": 978
+        },
+        {
+          "token": "doctor",
+          "start": 32.672,
+          "end": 33.02,
+          "frame": 980,
+          "endFrame": 991
+        },
+        {
+          "token": "sees",
+          "start": 33.09,
+          "end": 33.322,
+          "frame": 993,
+          "endFrame": 1000
+        },
+        {
+          "token": "it,",
+          "start": 33.392,
+          "end": 33.531,
+          "frame": 1002,
+          "endFrame": 1006
+        },
+        {
+          "token": "and",
+          "start": 33.554,
+          "end": 33.67,
+          "frame": 1007,
+          "endFrame": 1010
+        },
+        {
+          "token": "updates",
+          "start": 33.751,
+          "end": 34.216,
+          "frame": 1013,
+          "endFrame": 1026
+        },
+        {
+          "token": "it",
+          "start": 34.274,
+          "end": 34.344,
+          "frame": 1028,
+          "endFrame": 1030
+        },
+        {
+          "token": "when",
+          "start": 34.367,
+          "end": 34.495,
+          "frame": 1031,
+          "endFrame": 1035
+        },
+        {
+          "token": "they",
+          "start": 34.529,
+          "end": 34.645,
+          "frame": 1036,
+          "endFrame": 1039
+        },
+        {
+          "token": "change",
+          "start": 34.692,
+          "end": 35.005,
+          "frame": 1041,
+          "endFrame": 1050
+        },
+        {
+          "token": "something.",
+          "start": 35.04,
+          "end": 35.737,
+          "frame": 1051,
+          "endFrame": 1072
+        }
+      ],
+      "to": 1087,
+      "speechEnd": 1072,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S11",
+      "text": "I stopped the blue one in May. Forgot to tell anyone.",
+      "from": 1087,
+      "words": [
+        {
+          "token": "I",
+          "start": 36.337,
+          "end": 36.43,
+          "frame": 1090,
+          "endFrame": 1093
+        },
+        {
+          "token": "stopped",
+          "start": 36.534,
+          "end": 36.848,
+          "frame": 1096,
+          "endFrame": 1105
+        },
+        {
+          "token": "the",
+          "start": 36.871,
+          "end": 36.941,
+          "frame": 1106,
+          "endFrame": 1108
+        },
+        {
+          "token": "blue",
+          "start": 36.976,
+          "end": 37.219,
+          "frame": 1109,
+          "endFrame": 1117
+        },
+        {
+          "token": "one",
+          "start": 37.277,
+          "end": 37.486,
+          "frame": 1118,
+          "endFrame": 1125
+        },
+        {
+          "token": "in",
+          "start": 37.521,
+          "end": 37.591,
+          "frame": 1126,
+          "endFrame": 1128
+        },
+        {
+          "token": "May.",
+          "start": 37.649,
+          "end": 38.09,
+          "frame": 1129,
+          "endFrame": 1143
+        },
+        {
+          "token": "Forgot",
+          "start": 38.438,
+          "end": 38.81,
+          "frame": 1153,
+          "endFrame": 1164
+        },
+        {
+          "token": "to",
+          "start": 38.845,
+          "end": 38.903,
+          "frame": 1165,
+          "endFrame": 1167
+        },
+        {
+          "token": "tell",
+          "start": 38.961,
+          "end": 39.158,
+          "frame": 1169,
+          "endFrame": 1175
+        },
+        {
+          "token": "anyone.",
+          "start": 39.239,
+          "end": 40.099,
+          "frame": 1177,
+          "endFrame": 1203
+        }
+      ],
+      "to": 1212,
+      "speechEnd": 1203,
+      "speaker": "DAD"
+    },
+    {
+      "id": "S12",
+      "text": "Dad. That's exactly why.",
+      "from": 1212,
+      "words": [
+        {
+          "token": "Dad.",
+          "start": 40.498,
+          "end": 40.916,
+          "frame": 1215,
+          "endFrame": 1227
+        },
+        {
+          "token": "That's",
+          "start": 40.951,
+          "end": 41.183,
+          "frame": 1229,
+          "endFrame": 1235
+        },
+        {
+          "token": "exactly",
+          "start": 41.229,
+          "end": 41.589,
+          "frame": 1237,
+          "endFrame": 1248
+        },
+        {
+          "token": "why.",
+          "start": 41.636,
+          "end": 42.17,
+          "frame": 1249,
+          "endFrame": 1265
+        }
+      ],
+      "to": 1326,
+      "speechEnd": 1265,
+      "speaker": "SISTER"
+    }
+  ]
+}

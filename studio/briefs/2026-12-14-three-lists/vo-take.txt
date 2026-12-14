@@ -1,0 +1,12 @@
+[S1] SISTER: The nurse wants Dad's medicine list. Who has it?
+[S2] BROTHER: The heart doctor gave him one. In March.
+[S3] SISTER: The kidney doctor changed something in June.
+[S4] BROTHER: And his family doctor started a new one last week. I think.
+[S5] SISTER: Three doctors. Three lists. Which one is true?
+[S6] BROTHER: Sending you a photo of his pill box.
+[S7] SISTER: There's a white pill that's on none of the lists.
+[S8] SISTER: One review of twenty-two studies found mistakes in the medicine list in up to two out of three hospital admissions.
+[S9] BROTHER: So what should we have had?
+[S10] SISTER: One list. Kept current. Every doctor sees it, and updates it when they change something.
+[S11] DAD: I stopped the blue one in May. Forgot to tell anyone.
+[S12] SISTER: Dad. That's exactly why.
