@@ -26,6 +26,7 @@ import { TheRadioRoom, RADIO_COVER, RADIO_DURATION } from "./2026-12-07-the-radi
 import { ThePianoTuner, PIANO_COVER, PIANO_DURATION } from "./2026-12-09-the-piano-tuner/Reel";
 import { TheWatchNoticed, WATCH_COVER, WATCH_DURATION } from "./2026-12-11-the-watch-noticed/Reel";
 import { ThreeLists, LISTS_COVER, LISTS_DURATION } from "./2026-12-14-three-lists/Reel";
+import { TheGround, GROUND_COVER, GROUND_DURATION } from "./2026-12-16-the-ground/Reel";
 import { LookUp, LOOKUP_COVER, LOOKUP_DURATION } from "./2026-11-19-look-up/Reel";
 import { TheClockmaker, CLOCK_COVER, CLOCK_DURATION } from "./2026-11-20-the-clockmaker/Reel";
 import { ResultsAreReady, RESULTS_COVER, RESULTS_DURATION } from "./2026-11-23-results-are-ready/Reel";
@@ -69,6 +70,7 @@ export const REELS: readonly ReelEntry[] = [
   { id: "2026-12-09-the-piano-tuner", component: ThePianoTuner, durationInFrames: PIANO_DURATION, coverFrame: PIANO_COVER },
   { id: "2026-12-11-the-watch-noticed", component: TheWatchNoticed, durationInFrames: WATCH_DURATION, coverFrame: WATCH_COVER },
   { id: "2026-12-14-three-lists", component: ThreeLists, durationInFrames: LISTS_DURATION, coverFrame: LISTS_COVER },
+  { id: "2026-12-16-the-ground", component: TheGround, durationInFrames: GROUND_DURATION, coverFrame: GROUND_COVER },
   { id: "2026-11-19-look-up", component: LookUp, durationInFrames: LOOKUP_DURATION, coverFrame: LOOKUP_COVER },
   { id: "2026-11-20-the-clockmaker", component: TheClockmaker, durationInFrames: CLOCK_DURATION, coverFrame: CLOCK_COVER },
   { id: "2026-11-23-results-are-ready", component: ResultsAreReady, durationInFrames: RESULTS_DURATION, coverFrame: RESULTS_COVER },
