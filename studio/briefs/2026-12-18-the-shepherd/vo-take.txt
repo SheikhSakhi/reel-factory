@@ -1,0 +1,10 @@
+[S1] DOCTOR: Three hundred sheep. How do you know when one is missing?
+[S2] SHEPHERD: I don't count the ones that come. I watch for the one that doesn't.
+[S3] DOCTOR: I had a patient like that. She missed one visit. Then another. Nobody called.
+[S4] SHEPHERD: And when did you notice?
+[S5] DOCTOR: When she came back. Through the emergency room.
+[S6] SHEPHERD: The flock tells you nothing. The gap does.
+[S7] DOCTOR: A review of a hundred and five studies found that, on average, almost one appointment in four is missed. And one missed visit is a strong sign of the next.
+[S8] SHEPHERD: Then don't wait at the gate. Walk the hills.
+[S9] DOCTOR: So a missed visit is a signal. Someone calls that same week, and asks what's in the way.
+[S10] SHEPHERD: Then none of them gets lost quietly.
