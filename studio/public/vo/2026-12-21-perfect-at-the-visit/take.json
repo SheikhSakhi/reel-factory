@@ -1,0 +1,1059 @@
+{
+  "file": "vo/2026-12-21-perfect-at-the-visit/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1407,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "cjVigY5qzO86Huf0OWal",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.96
+      },
+      "gap": 0.45
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "My blood pressure was perfect at every visit. That was the problem.",
+      "from": 0,
+      "words": [
+        {
+          "token": "My",
+          "start": 0.0,
+          "end": 0.197,
+          "frame": 0,
+          "endFrame": 6
+        },
+        {
+          "token": "blood",
+          "start": 0.267,
+          "end": 0.464,
+          "frame": 8,
+          "endFrame": 14
+        },
+        {
+          "token": "pressure",
+          "start": 0.499,
+          "end": 0.789,
+          "frame": 15,
+          "endFrame": 24
+        },
+        {
+          "token": "was",
+          "start": 0.824,
+          "end": 0.917,
+          "frame": 25,
+          "endFrame": 28
+        },
+        {
+          "token": "perfect",
+          "start": 0.987,
+          "end": 1.324,
+          "frame": 30,
+          "endFrame": 40
+        },
+        {
+          "token": "at",
+          "start": 1.37,
+          "end": 1.44,
+          "frame": 41,
+          "endFrame": 43
+        },
+        {
+          "token": "every",
+          "start": 1.521,
+          "end": 1.741,
+          "frame": 46,
+          "endFrame": 52
+        },
+        {
+          "token": "visit.",
+          "start": 1.788,
+          "end": 2.159,
+          "frame": 54,
+          "endFrame": 65
+        },
+        {
+          "token": "That",
+          "start": 2.38,
+          "end": 2.601,
+          "frame": 71,
+          "endFrame": 78
+        },
+        {
+          "token": "was",
+          "start": 2.647,
+          "end": 2.752,
+          "frame": 79,
+          "endFrame": 83
+        },
+        {
+          "token": "the",
+          "start": 2.81,
+          "end": 2.879,
+          "frame": 84,
+          "endFrame": 86
+        },
+        {
+          "token": "problem.",
+          "start": 2.926,
+          "end": 3.669,
+          "frame": 88,
+          "endFrame": 110
+        }
+      ],
+      "to": 121,
+      "speechEnd": 110,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "In the clinic I sat still, and the cuff said one twenty over eighty.",
+      "from": 121,
+      "words": [
+        {
+          "token": "In",
+          "start": 4.119,
+          "end": 4.258,
+          "frame": 124,
+          "endFrame": 128
+        },
+        {
+          "token": "the",
+          "start": 4.293,
+          "end": 4.363,
+          "frame": 129,
+          "endFrame": 131
+        },
+        {
+          "token": "clinic",
+          "start": 4.398,
+          "end": 4.688,
+          "frame": 132,
+          "endFrame": 141
+        },
+        {
+          "token": "I",
+          "start": 4.758,
+          "end": 4.781,
+          "frame": 143,
+          "endFrame": 143
+        },
+        {
+          "token": "sat",
+          "start": 4.862,
+          "end": 5.071,
+          "frame": 146,
+          "endFrame": 152
+        },
+        {
+          "token": "still,",
+          "start": 5.152,
+          "end": 5.489,
+          "frame": 155,
+          "endFrame": 165
+        },
+        {
+          "token": "and",
+          "start": 5.512,
+          "end": 5.582,
+          "frame": 165,
+          "endFrame": 167
+        },
+        {
+          "token": "the",
+          "start": 5.617,
+          "end": 5.686,
+          "frame": 169,
+          "endFrame": 171
+        },
+        {
+          "token": "cuff",
+          "start": 5.721,
+          "end": 5.93,
+          "frame": 172,
+          "endFrame": 178
+        },
+        {
+          "token": "said",
+          "start": 5.988,
+          "end": 6.197,
+          "frame": 180,
+          "endFrame": 186
+        },
+        {
+          "token": "one",
+          "start": 6.267,
+          "end": 6.453,
+          "frame": 188,
+          "endFrame": 194
+        },
+        {
+          "token": "twenty",
+          "start": 6.487,
+          "end": 6.731,
+          "frame": 195,
+          "endFrame": 202
+        },
+        {
+          "token": "over",
+          "start": 6.801,
+          "end": 6.975,
+          "frame": 204,
+          "endFrame": 209
+        },
+        {
+          "token": "eighty.",
+          "start": 7.045,
+          "end": 7.695,
+          "frame": 211,
+          "endFrame": 231
+        }
+      ],
+      "to": 241,
+      "speechEnd": 231,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "At work, on the train, at three in the morning, nobody was measuring.",
+      "from": 241,
+      "words": [
+        {
+          "token": "At",
+          "start": 8.145,
+          "end": 8.319,
+          "frame": 244,
+          "endFrame": 250
+        },
+        {
+          "token": "work,",
+          "start": 8.377,
+          "end": 8.691,
+          "frame": 251,
+          "endFrame": 261
+        },
+        {
+          "token": "on",
+          "start": 8.737,
+          "end": 8.923,
+          "frame": 262,
+          "endFrame": 268
+        },
+        {
+          "token": "the",
+          "start": 8.969,
+          "end": 9.039,
+          "frame": 269,
+          "endFrame": 271
+        },
+        {
+          "token": "train,",
+          "start": 9.097,
+          "end": 9.55,
+          "frame": 273,
+          "endFrame": 286
+        },
+        {
+          "token": "at",
+          "start": 9.666,
+          "end": 9.817,
+          "frame": 290,
+          "endFrame": 294
+        },
+        {
+          "token": "three",
+          "start": 9.863,
+          "end": 10.049,
+          "frame": 296,
+          "endFrame": 301
+        },
+        {
+          "token": "in",
+          "start": 10.084,
+          "end": 10.13,
+          "frame": 303,
+          "endFrame": 304
+        },
+        {
+          "token": "the",
+          "start": 10.165,
+          "end": 10.235,
+          "frame": 305,
+          "endFrame": 307
+        },
+        {
+          "token": "morning,",
+          "start": 10.27,
+          "end": 10.676,
+          "frame": 308,
+          "endFrame": 320
+        },
+        {
+          "token": "nobody",
+          "start": 10.931,
+          "end": 11.233,
+          "frame": 328,
+          "endFrame": 337
+        },
+        {
+          "token": "was",
+          "start": 11.28,
+          "end": 11.373,
+          "frame": 338,
+          "endFrame": 341
+        },
+        {
+          "token": "measuring.",
+          "start": 11.442,
+          "end": 12.185,
+          "frame": 343,
+          "endFrame": 366
+        }
+      ],
+      "to": 376,
+      "speechEnd": 366,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "A study in Spain gave almost sixty-four thousand patients a monitor to wear for a full day and night.",
+      "from": 376,
+      "words": [
+        {
+          "token": "A",
+          "start": 12.635,
+          "end": 12.705,
+          "frame": 379,
+          "endFrame": 381
+        },
+        {
+          "token": "study",
+          "start": 12.786,
+          "end": 13.076,
+          "frame": 384,
+          "endFrame": 392
+        },
+        {
+          "token": "in",
+          "start": 13.123,
+          "end": 13.181,
+          "frame": 394,
+          "endFrame": 395
+        },
+        {
+          "token": "Spain",
+          "start": 13.25,
+          "end": 13.587,
+          "frame": 397,
+          "endFrame": 408
+        },
+        {
+          "token": "gave",
+          "start": 13.645,
+          "end": 13.877,
+          "frame": 409,
+          "endFrame": 416
+        },
+        {
+          "token": "almost",
+          "start": 13.924,
+          "end": 14.226,
+          "frame": 418,
+          "endFrame": 427
+        },
+        {
+          "token": "sixty-four",
+          "start": 14.272,
+          "end": 14.887,
+          "frame": 428,
+          "endFrame": 447
+        },
+        {
+          "token": "thousand",
+          "start": 15.003,
+          "end": 15.526,
+          "frame": 450,
+          "endFrame": 466
+        },
+        {
+          "token": "patients",
+          "start": 15.584,
+          "end": 16.048,
+          "frame": 468,
+          "endFrame": 481
+        },
+        {
+          "token": "a",
+          "start": 16.106,
+          "end": 16.153,
+          "frame": 483,
+          "endFrame": 485
+        },
+        {
+          "token": "monitor",
+          "start": 16.246,
+          "end": 16.71,
+          "frame": 487,
+          "endFrame": 501
+        },
+        {
+          "token": "to",
+          "start": 16.78,
+          "end": 16.873,
+          "frame": 503,
+          "endFrame": 506
+        },
+        {
+          "token": "wear",
+          "start": 16.942,
+          "end": 17.175,
+          "frame": 508,
+          "endFrame": 515
+        },
+        {
+          "token": "for",
+          "start": 17.256,
+          "end": 17.407,
+          "frame": 518,
+          "endFrame": 522
+        },
+        {
+          "token": "a",
+          "start": 17.453,
+          "end": 17.476,
+          "frame": 524,
+          "endFrame": 524
+        },
+        {
+          "token": "full",
+          "start": 17.534,
+          "end": 17.778,
+          "frame": 526,
+          "endFrame": 533
+        },
+        {
+          "token": "day",
+          "start": 17.848,
+          "end": 17.999,
+          "frame": 535,
+          "endFrame": 540
+        },
+        {
+          "token": "and",
+          "start": 18.045,
+          "end": 18.115,
+          "frame": 541,
+          "endFrame": 543
+        },
+        {
+          "token": "night.",
+          "start": 18.161,
+          "end": 18.765,
+          "frame": 545,
+          "endFrame": 563
+        }
+      ],
+      "to": 573,
+      "speechEnd": 563,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "The all-day readings were far more strongly linked to death than the clinic ones.",
+      "from": 573,
+      "words": [
+        {
+          "token": "The",
+          "start": 19.215,
+          "end": 19.378,
+          "frame": 576,
+          "endFrame": 581
+        },
+        {
+          "token": "all-day",
+          "start": 19.424,
+          "end": 19.726,
+          "frame": 583,
+          "endFrame": 592
+        },
+        {
+          "token": "readings",
+          "start": 19.807,
+          "end": 20.144,
+          "frame": 594,
+          "endFrame": 604
+        },
+        {
+          "token": "were",
+          "start": 20.19,
+          "end": 20.341,
+          "frame": 606,
+          "endFrame": 610
+        },
+        {
+          "token": "far",
+          "start": 20.399,
+          "end": 20.585,
+          "frame": 612,
+          "endFrame": 618
+        },
+        {
+          "token": "more",
+          "start": 20.655,
+          "end": 20.817,
+          "frame": 620,
+          "endFrame": 625
+        },
+        {
+          "token": "strongly",
+          "start": 20.864,
+          "end": 21.305,
+          "frame": 626,
+          "endFrame": 639
+        },
+        {
+          "token": "linked",
+          "start": 21.374,
+          "end": 21.595,
+          "frame": 641,
+          "endFrame": 648
+        },
+        {
+          "token": "to",
+          "start": 21.618,
+          "end": 21.676,
+          "frame": 649,
+          "endFrame": 650
+        },
+        {
+          "token": "death",
+          "start": 21.758,
+          "end": 22.013,
+          "frame": 653,
+          "endFrame": 660
+        },
+        {
+          "token": "than",
+          "start": 22.048,
+          "end": 22.164,
+          "frame": 661,
+          "endFrame": 665
+        },
+        {
+          "token": "the",
+          "start": 22.21,
+          "end": 22.28,
+          "frame": 666,
+          "endFrame": 668
+        },
+        {
+          "token": "clinic",
+          "start": 22.315,
+          "end": 22.582,
+          "frame": 669,
+          "endFrame": 677
+        },
+        {
+          "token": "ones.",
+          "start": 22.663,
+          "end": 23.255,
+          "frame": 680,
+          "endFrame": 698
+        }
+      ],
+      "to": 708,
+      "speechEnd": 698,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "Normal in the clinic, high everywhere else: that group had a higher risk of death than people whose high pressure the clinic did catch.",
+      "from": 708,
+      "words": [
+        {
+          "token": "Normal",
+          "start": 23.705,
+          "end": 24.1,
+          "frame": 711,
+          "endFrame": 723
+        },
+        {
+          "token": "in",
+          "start": 24.146,
+          "end": 24.204,
+          "frame": 724,
+          "endFrame": 726
+        },
+        {
+          "token": "the",
+          "start": 24.239,
+          "end": 24.309,
+          "frame": 727,
+          "endFrame": 729
+        },
+        {
+          "token": "clinic,",
+          "start": 24.355,
+          "end": 24.808,
+          "frame": 731,
+          "endFrame": 744
+        },
+        {
+          "token": "high",
+          "start": 24.97,
+          "end": 25.226,
+          "frame": 749,
+          "endFrame": 757
+        },
+        {
+          "token": "everywhere",
+          "start": 25.261,
+          "end": 25.644,
+          "frame": 758,
+          "endFrame": 769
+        },
+        {
+          "token": "else:",
+          "start": 25.69,
+          "end": 26.062,
+          "frame": 771,
+          "endFrame": 782
+        },
+        {
+          "token": "that",
+          "start": 26.317,
+          "end": 26.503,
+          "frame": 790,
+          "endFrame": 795
+        },
+        {
+          "token": "group",
+          "start": 26.549,
+          "end": 26.758,
+          "frame": 796,
+          "endFrame": 803
+        },
+        {
+          "token": "had",
+          "start": 26.805,
+          "end": 26.898,
+          "frame": 804,
+          "endFrame": 807
+        },
+        {
+          "token": "a",
+          "start": 26.921,
+          "end": 26.956,
+          "frame": 808,
+          "endFrame": 809
+        },
+        {
+          "token": "higher",
+          "start": 27.014,
+          "end": 27.246,
+          "frame": 810,
+          "endFrame": 817
+        },
+        {
+          "token": "risk",
+          "start": 27.304,
+          "end": 27.501,
+          "frame": 819,
+          "endFrame": 825
+        },
+        {
+          "token": "of",
+          "start": 27.548,
+          "end": 27.606,
+          "frame": 826,
+          "endFrame": 828
+        },
+        {
+          "token": "death",
+          "start": 27.687,
+          "end": 27.943,
+          "frame": 831,
+          "endFrame": 838
+        },
+        {
+          "token": "than",
+          "start": 27.989,
+          "end": 28.152,
+          "frame": 840,
+          "endFrame": 845
+        },
+        {
+          "token": "people",
+          "start": 28.221,
+          "end": 28.512,
+          "frame": 847,
+          "endFrame": 855
+        },
+        {
+          "token": "whose",
+          "start": 28.546,
+          "end": 28.744,
+          "frame": 856,
+          "endFrame": 862
+        },
+        {
+          "token": "high",
+          "start": 28.79,
+          "end": 28.976,
+          "frame": 864,
+          "endFrame": 869
+        },
+        {
+          "token": "pressure",
+          "start": 29.022,
+          "end": 29.382,
+          "frame": 871,
+          "endFrame": 881
+        },
+        {
+          "token": "the",
+          "start": 29.417,
+          "end": 29.487,
+          "frame": 883,
+          "endFrame": 885
+        },
+        {
+          "token": "clinic",
+          "start": 29.545,
+          "end": 29.847,
+          "frame": 886,
+          "endFrame": 895
+        },
+        {
+          "token": "did",
+          "start": 29.893,
+          "end": 30.021,
+          "frame": 897,
+          "endFrame": 901
+        },
+        {
+          "token": "catch.",
+          "start": 30.079,
+          "end": 30.81,
+          "frame": 902,
+          "endFrame": 924
+        }
+      ],
+      "to": 935,
+      "speechEnd": 924,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "It's called masked hypertension. The visit is the one place it hides.",
+      "from": 935,
+      "words": [
+        {
+          "token": "It's",
+          "start": 31.261,
+          "end": 31.482,
+          "frame": 938,
+          "endFrame": 944
+        },
+        {
+          "token": "called",
+          "start": 31.528,
+          "end": 31.818,
+          "frame": 946,
+          "endFrame": 955
+        },
+        {
+          "token": "masked",
+          "start": 31.9,
+          "end": 32.364,
+          "frame": 957,
+          "endFrame": 971
+        },
+        {
+          "token": "hypertension.",
+          "start": 32.48,
+          "end": 33.432,
+          "frame": 974,
+          "endFrame": 1003
+        },
+        {
+          "token": "The",
+          "start": 34.059,
+          "end": 34.187,
+          "frame": 1022,
+          "endFrame": 1026
+        },
+        {
+          "token": "visit",
+          "start": 34.245,
+          "end": 34.558,
+          "frame": 1027,
+          "endFrame": 1037
+        },
+        {
+          "token": "is",
+          "start": 34.628,
+          "end": 34.721,
+          "frame": 1039,
+          "endFrame": 1042
+        },
+        {
+          "token": "the",
+          "start": 34.767,
+          "end": 34.837,
+          "frame": 1043,
+          "endFrame": 1045
+        },
+        {
+          "token": "one",
+          "start": 34.895,
+          "end": 35.023,
+          "frame": 1047,
+          "endFrame": 1051
+        },
+        {
+          "token": "place",
+          "start": 35.057,
+          "end": 35.29,
+          "frame": 1052,
+          "endFrame": 1059
+        },
+        {
+          "token": "it",
+          "start": 35.324,
+          "end": 35.394,
+          "frame": 1060,
+          "endFrame": 1062
+        },
+        {
+          "token": "hides.",
+          "start": 35.441,
+          "end": 36.137,
+          "frame": 1063,
+          "endFrame": 1084
+        }
+      ],
+      "to": 1095,
+      "speechEnd": 1084,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "So the reading that matters is taken at home, on an ordinary day. And someone actually looks at it.",
+      "from": 1095,
+      "words": [
+        {
+          "token": "So",
+          "start": 36.587,
+          "end": 36.773,
+          "frame": 1098,
+          "endFrame": 1103
+        },
+        {
+          "token": "the",
+          "start": 36.831,
+          "end": 36.9,
+          "frame": 1105,
+          "endFrame": 1107
+        },
+        {
+          "token": "reading",
+          "start": 36.947,
+          "end": 37.167,
+          "frame": 1108,
+          "endFrame": 1115
+        },
+        {
+          "token": "that",
+          "start": 37.202,
+          "end": 37.307,
+          "frame": 1116,
+          "endFrame": 1119
+        },
+        {
+          "token": "matters",
+          "start": 37.365,
+          "end": 37.736,
+          "frame": 1121,
+          "endFrame": 1132
+        },
+        {
+          "token": "is",
+          "start": 37.794,
+          "end": 37.922,
+          "frame": 1134,
+          "endFrame": 1138
+        },
+        {
+          "token": "taken",
+          "start": 37.98,
+          "end": 38.224,
+          "frame": 1139,
+          "endFrame": 1147
+        },
+        {
+          "token": "at",
+          "start": 38.259,
+          "end": 38.328,
+          "frame": 1148,
+          "endFrame": 1150
+        },
+        {
+          "token": "home,",
+          "start": 38.387,
+          "end": 38.758,
+          "frame": 1152,
+          "endFrame": 1163
+        },
+        {
+          "token": "on",
+          "start": 39.095,
+          "end": 39.257,
+          "frame": 1173,
+          "endFrame": 1178
+        },
+        {
+          "token": "an",
+          "start": 39.304,
+          "end": 39.373,
+          "frame": 1179,
+          "endFrame": 1181
+        },
+        {
+          "token": "ordinary",
+          "start": 39.443,
+          "end": 39.826,
+          "frame": 1183,
+          "endFrame": 1195
+        },
+        {
+          "token": "day.",
+          "start": 39.896,
+          "end": 40.267,
+          "frame": 1197,
+          "endFrame": 1208
+        },
+        {
+          "token": "And",
+          "start": 40.604,
+          "end": 40.767,
+          "frame": 1218,
+          "endFrame": 1223
+        },
+        {
+          "token": "someone",
+          "start": 40.836,
+          "end": 41.127,
+          "frame": 1225,
+          "endFrame": 1234
+        },
+        {
+          "token": "actually",
+          "start": 41.161,
+          "end": 41.51,
+          "frame": 1235,
+          "endFrame": 1245
+        },
+        {
+          "token": "looks",
+          "start": 41.568,
+          "end": 41.811,
+          "frame": 1247,
+          "endFrame": 1254
+        },
+        {
+          "token": "at",
+          "start": 41.858,
+          "end": 41.974,
+          "frame": 1256,
+          "endFrame": 1259
+        },
+        {
+          "token": "it.",
+          "start": 42.009,
+          "end": 42.485,
+          "frame": 1260,
+          "endFrame": 1275
+        }
+      ],
+      "to": 1285,
+      "speechEnd": 1275,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S9",
+      "text": "Perfect at the visit. That was the problem.",
+      "from": 1285,
+      "words": [
+        {
+          "token": "Perfect",
+          "start": 42.935,
+          "end": 43.341,
+          "frame": 1288,
+          "endFrame": 1300
+        },
+        {
+          "token": "at",
+          "start": 43.376,
+          "end": 43.446,
+          "frame": 1301,
+          "endFrame": 1303
+        },
+        {
+          "token": "the",
+          "start": 43.481,
+          "end": 43.55,
+          "frame": 1304,
+          "endFrame": 1306
+        },
+        {
+          "token": "visit.",
+          "start": 43.585,
+          "end": 43.899,
+          "frame": 1308,
+          "endFrame": 1317
+        },
+        {
+          "token": "That",
+          "start": 43.968,
+          "end": 44.142,
+          "frame": 1319,
+          "endFrame": 1324
+        },
+        {
+          "token": "was",
+          "start": 44.177,
+          "end": 44.27,
+          "frame": 1325,
+          "endFrame": 1328
+        },
+        {
+          "token": "the",
+          "start": 44.317,
+          "end": 44.386,
+          "frame": 1330,
+          "endFrame": 1332
+        },
+        {
+          "token": "problem.",
+          "start": 44.421,
+          "end": 44.885,
+          "frame": 1333,
+          "endFrame": 1347
+        }
+      ],
+      "to": 1407,
+      "speechEnd": 1347,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
