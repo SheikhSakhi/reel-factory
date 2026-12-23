@@ -1,0 +1,938 @@
+{
+  "file": "vo/2026-12-23-day-nine/take.mp3",
+  "voice": "dialogue",
+  "engine": "elevenlabs",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1402,
+  "cast": {
+    "MUM": {
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "XrExE9yKIg1WjnnlVkGX",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.95
+      },
+      "gap": 0.5
+    },
+    "SISTER": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "pFZP5JQG7iQjIQuC4Bku",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.98
+      },
+      "gap": 0.4
+    },
+    "NARRATOR": {
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "-4%",
+      "elevenlabs_voice": "nPczCjzI2devNBz1zQrb",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.96
+      },
+      "gap": 0.6
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Day nine. Baby finally asleep. Me, not so much.",
+      "from": 0,
+      "words": [
+        {
+          "token": "Day",
+          "start": 0.0,
+          "end": 0.221,
+          "frame": 0,
+          "endFrame": 7
+        },
+        {
+          "token": "nine.",
+          "start": 0.29,
+          "end": 0.743,
+          "frame": 9,
+          "endFrame": 22
+        },
+        {
+          "token": "Baby",
+          "start": 0.964,
+          "end": 1.254,
+          "frame": 29,
+          "endFrame": 38
+        },
+        {
+          "token": "finally",
+          "start": 1.324,
+          "end": 1.66,
+          "frame": 40,
+          "endFrame": 50
+        },
+        {
+          "token": "asleep.",
+          "start": 1.707,
+          "end": 2.183,
+          "frame": 51,
+          "endFrame": 65
+        },
+        {
+          "token": "Me,",
+          "start": 2.473,
+          "end": 2.891,
+          "frame": 74,
+          "endFrame": 87
+        },
+        {
+          "token": "not",
+          "start": 2.984,
+          "end": 3.158,
+          "frame": 90,
+          "endFrame": 95
+        },
+        {
+          "token": "so",
+          "start": 3.204,
+          "end": 3.297,
+          "frame": 96,
+          "endFrame": 99
+        },
+        {
+          "token": "much.",
+          "start": 3.367,
+          "end": 3.715,
+          "frame": 101,
+          "endFrame": 111
+        }
+      ],
+      "to": 120,
+      "speechEnd": 111,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S2",
+      "text": "You sounded off on the phone. You okay?",
+      "from": 120,
+      "words": [
+        {
+          "token": "You",
+          "start": 4.115,
+          "end": 4.278,
+          "frame": 123,
+          "endFrame": 128
+        },
+        {
+          "token": "sounded",
+          "start": 4.359,
+          "end": 4.637,
+          "frame": 131,
+          "endFrame": 139
+        },
+        {
+          "token": "off",
+          "start": 4.661,
+          "end": 4.754,
+          "frame": 140,
+          "endFrame": 143
+        },
+        {
+          "token": "on",
+          "start": 4.8,
+          "end": 4.858,
+          "frame": 144,
+          "endFrame": 146
+        },
+        {
+          "token": "the",
+          "start": 4.893,
+          "end": 4.963,
+          "frame": 147,
+          "endFrame": 149
+        },
+        {
+          "token": "phone.",
+          "start": 4.986,
+          "end": 5.346,
+          "frame": 150,
+          "endFrame": 160
+        },
+        {
+          "token": "You",
+          "start": 5.462,
+          "end": 5.601,
+          "frame": 164,
+          "endFrame": 168
+        },
+        {
+          "token": "okay?",
+          "start": 5.648,
+          "end": 6.344,
+          "frame": 169,
+          "endFrame": 190
+        }
+      ],
+      "to": 202,
+      "speechEnd": 190,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S3",
+      "text": "Headache since yesterday. Painkillers aren't touching it.",
+      "from": 202,
+      "words": [
+        {
+          "token": "Headache",
+          "start": 6.844,
+          "end": 7.274,
+          "frame": 205,
+          "endFrame": 218
+        },
+        {
+          "token": "since",
+          "start": 7.297,
+          "end": 7.494,
+          "frame": 219,
+          "endFrame": 225
+        },
+        {
+          "token": "yesterday.",
+          "start": 7.529,
+          "end": 8.144,
+          "frame": 226,
+          "endFrame": 244
+        },
+        {
+          "token": "Painkillers",
+          "start": 8.365,
+          "end": 8.945,
+          "frame": 251,
+          "endFrame": 268
+        },
+        {
+          "token": "aren't",
+          "start": 8.969,
+          "end": 9.131,
+          "frame": 269,
+          "endFrame": 274
+        },
+        {
+          "token": "touching",
+          "start": 9.166,
+          "end": 9.468,
+          "frame": 275,
+          "endFrame": 284
+        },
+        {
+          "token": "it.",
+          "start": 9.526,
+          "end": 10.002,
+          "frame": 286,
+          "endFrame": 300
+        }
+      ],
+      "to": 312,
+      "speechEnd": 300,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S4",
+      "text": "And my face looks puffy. Probably just no sleep.",
+      "from": 312,
+      "words": [
+        {
+          "token": "And",
+          "start": 10.502,
+          "end": 10.653,
+          "frame": 315,
+          "endFrame": 320
+        },
+        {
+          "token": "my",
+          "start": 10.711,
+          "end": 10.781,
+          "frame": 321,
+          "endFrame": 323
+        },
+        {
+          "token": "face",
+          "start": 10.862,
+          "end": 11.141,
+          "frame": 326,
+          "endFrame": 334
+        },
+        {
+          "token": "looks",
+          "start": 11.164,
+          "end": 11.35,
+          "frame": 335,
+          "endFrame": 341
+        },
+        {
+          "token": "puffy.",
+          "start": 11.396,
+          "end": 11.93,
+          "frame": 342,
+          "endFrame": 358
+        },
+        {
+          "token": "Probably",
+          "start": 12.151,
+          "end": 12.557,
+          "frame": 365,
+          "endFrame": 377
+        },
+        {
+          "token": "just",
+          "start": 12.603,
+          "end": 12.766,
+          "frame": 378,
+          "endFrame": 383
+        },
+        {
+          "token": "no",
+          "start": 12.824,
+          "end": 12.94,
+          "frame": 385,
+          "endFrame": 388
+        },
+        {
+          "token": "sleep.",
+          "start": 13.01,
+          "end": 13.706,
+          "frame": 390,
+          "endFrame": 411
+        }
+      ],
+      "to": 420,
+      "speechEnd": 411,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S5",
+      "text": "How's your vision?",
+      "from": 420,
+      "words": [
+        {
+          "token": "How's",
+          "start": 14.107,
+          "end": 14.397,
+          "frame": 423,
+          "endFrame": 432
+        },
+        {
+          "token": "your",
+          "start": 14.432,
+          "end": 14.571,
+          "frame": 433,
+          "endFrame": 437
+        },
+        {
+          "token": "vision?",
+          "start": 14.629,
+          "end": 15.268,
+          "frame": 439,
+          "endFrame": 458
+        }
+      ],
+      "to": 470,
+      "speechEnd": 458,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S6",
+      "text": "Bit blurry. Why?",
+      "from": 470,
+      "words": [
+        {
+          "token": "Bit",
+          "start": 15.768,
+          "end": 16.0,
+          "frame": 473,
+          "endFrame": 480
+        },
+        {
+          "token": "blurry.",
+          "start": 16.035,
+          "end": 16.511,
+          "frame": 481,
+          "endFrame": 495
+        },
+        {
+          "token": "Why?",
+          "start": 16.569,
+          "end": 17.301,
+          "frame": 497,
+          "endFrame": 519
+        }
+      ],
+      "to": 528,
+      "speechEnd": 519,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S7",
+      "text": "Those are warning signs after a birth. Call the maternity unit. Now. I'm coming over.",
+      "from": 528,
+      "words": [
+        {
+          "token": "Those",
+          "start": 17.7,
+          "end": 17.99,
+          "frame": 531,
+          "endFrame": 540
+        },
+        {
+          "token": "are",
+          "start": 18.025,
+          "end": 18.106,
+          "frame": 541,
+          "endFrame": 543
+        },
+        {
+          "token": "warning",
+          "start": 18.13,
+          "end": 18.443,
+          "frame": 544,
+          "endFrame": 553
+        },
+        {
+          "token": "signs",
+          "start": 18.501,
+          "end": 18.838,
+          "frame": 555,
+          "endFrame": 565
+        },
+        {
+          "token": "after",
+          "start": 18.896,
+          "end": 19.163,
+          "frame": 567,
+          "endFrame": 575
+        },
+        {
+          "token": "a",
+          "start": 19.209,
+          "end": 19.233,
+          "frame": 576,
+          "endFrame": 577
+        },
+        {
+          "token": "birth.",
+          "start": 19.302,
+          "end": 19.709,
+          "frame": 579,
+          "endFrame": 591
+        },
+        {
+          "token": "Call",
+          "start": 19.883,
+          "end": 20.08,
+          "frame": 596,
+          "endFrame": 602
+        },
+        {
+          "token": "the",
+          "start": 20.126,
+          "end": 20.196,
+          "frame": 604,
+          "endFrame": 606
+        },
+        {
+          "token": "maternity",
+          "start": 20.231,
+          "end": 20.73,
+          "frame": 607,
+          "endFrame": 622
+        },
+        {
+          "token": "unit.",
+          "start": 20.823,
+          "end": 21.09,
+          "frame": 625,
+          "endFrame": 633
+        },
+        {
+          "token": "Now.",
+          "start": 21.137,
+          "end": 21.473,
+          "frame": 634,
+          "endFrame": 644
+        },
+        {
+          "token": "I'm",
+          "start": 21.496,
+          "end": 21.636,
+          "frame": 645,
+          "endFrame": 649
+        },
+        {
+          "token": "coming",
+          "start": 21.694,
+          "end": 21.961,
+          "frame": 651,
+          "endFrame": 659
+        },
+        {
+          "token": "over.",
+          "start": 22.031,
+          "end": 22.716,
+          "frame": 661,
+          "endFrame": 681
+        }
+      ],
+      "to": 693,
+      "speechEnd": 681,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S8",
+      "text": "My check-up isn't for five more weeks.",
+      "from": 693,
+      "words": [
+        {
+          "token": "My",
+          "start": 23.216,
+          "end": 23.39,
+          "frame": 696,
+          "endFrame": 702
+        },
+        {
+          "token": "check-up",
+          "start": 23.46,
+          "end": 23.82,
+          "frame": 704,
+          "endFrame": 715
+        },
+        {
+          "token": "isn't",
+          "start": 23.866,
+          "end": 24.064,
+          "frame": 716,
+          "endFrame": 722
+        },
+        {
+          "token": "for",
+          "start": 24.098,
+          "end": 24.203,
+          "frame": 723,
+          "endFrame": 726
+        },
+        {
+          "token": "five",
+          "start": 24.249,
+          "end": 24.481,
+          "frame": 727,
+          "endFrame": 734
+        },
+        {
+          "token": "more",
+          "start": 24.516,
+          "end": 24.667,
+          "frame": 735,
+          "endFrame": 740
+        },
+        {
+          "token": "weeks.",
+          "start": 24.702,
+          "end": 25.352,
+          "frame": 741,
+          "endFrame": 761
+        }
+      ],
+      "to": 770,
+      "speechEnd": 761,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S9",
+      "text": "Please. Call them.",
+      "from": 770,
+      "words": [
+        {
+          "token": "Please.",
+          "start": 25.752,
+          "end": 26.193,
+          "frame": 773,
+          "endFrame": 786
+        },
+        {
+          "token": "Call",
+          "start": 26.228,
+          "end": 26.472,
+          "frame": 787,
+          "endFrame": 794
+        },
+        {
+          "token": "them.",
+          "start": 26.541,
+          "end": 27.099,
+          "frame": 796,
+          "endFrame": 813
+        }
+      ],
+      "to": 828,
+      "speechEnd": 813,
+      "speaker": "SISTER"
+    },
+    {
+      "id": "S10",
+      "text": "In US data, about one in three pregnancy-related deaths happened a week or more after the birth. About three in five were judged preventable.",
+      "from": 828,
+      "words": [
+        {
+          "token": "In",
+          "start": 27.699,
+          "end": 27.838,
+          "frame": 831,
+          "endFrame": 835
+        },
+        {
+          "token": "US",
+          "start": 27.92,
+          "end": 28.268,
+          "frame": 838,
+          "endFrame": 848
+        },
+        {
+          "token": "data,",
+          "start": 28.338,
+          "end": 28.802,
+          "frame": 850,
+          "endFrame": 864
+        },
+        {
+          "token": "about",
+          "start": 28.883,
+          "end": 29.197,
+          "frame": 866,
+          "endFrame": 876
+        },
+        {
+          "token": "one",
+          "start": 29.266,
+          "end": 29.58,
+          "frame": 878,
+          "endFrame": 887
+        },
+        {
+          "token": "in",
+          "start": 29.649,
+          "end": 29.766,
+          "frame": 889,
+          "endFrame": 893
+        },
+        {
+          "token": "three",
+          "start": 29.882,
+          "end": 30.3,
+          "frame": 896,
+          "endFrame": 909
+        },
+        {
+          "token": "pregnancy-related",
+          "start": 30.369,
+          "end": 31.333,
+          "frame": 911,
+          "endFrame": 940
+        },
+        {
+          "token": "deaths",
+          "start": 31.379,
+          "end": 31.658,
+          "frame": 941,
+          "endFrame": 950
+        },
+        {
+          "token": "happened",
+          "start": 31.704,
+          "end": 32.006,
+          "frame": 951,
+          "endFrame": 960
+        },
+        {
+          "token": "a",
+          "start": 32.041,
+          "end": 32.064,
+          "frame": 961,
+          "endFrame": 962
+        },
+        {
+          "token": "week",
+          "start": 32.134,
+          "end": 32.331,
+          "frame": 964,
+          "endFrame": 970
+        },
+        {
+          "token": "or",
+          "start": 32.378,
+          "end": 32.447,
+          "frame": 971,
+          "endFrame": 973
+        },
+        {
+          "token": "more",
+          "start": 32.506,
+          "end": 32.656,
+          "frame": 975,
+          "endFrame": 980
+        },
+        {
+          "token": "after",
+          "start": 32.691,
+          "end": 32.9,
+          "frame": 981,
+          "endFrame": 987
+        },
+        {
+          "token": "the",
+          "start": 32.947,
+          "end": 33.016,
+          "frame": 988,
+          "endFrame": 990
+        },
+        {
+          "token": "birth.",
+          "start": 33.051,
+          "end": 33.446,
+          "frame": 992,
+          "endFrame": 1003
+        },
+        {
+          "token": "About",
+          "start": 33.98,
+          "end": 34.27,
+          "frame": 1019,
+          "endFrame": 1028
+        },
+        {
+          "token": "three",
+          "start": 34.317,
+          "end": 34.526,
+          "frame": 1030,
+          "endFrame": 1036
+        },
+        {
+          "token": "in",
+          "start": 34.56,
+          "end": 34.619,
+          "frame": 1037,
+          "endFrame": 1039
+        },
+        {
+          "token": "five",
+          "start": 34.688,
+          "end": 35.037,
+          "frame": 1041,
+          "endFrame": 1051
+        },
+        {
+          "token": "were",
+          "start": 35.071,
+          "end": 35.199,
+          "frame": 1052,
+          "endFrame": 1056
+        },
+        {
+          "token": "judged",
+          "start": 35.234,
+          "end": 35.466,
+          "frame": 1057,
+          "endFrame": 1064
+        },
+        {
+          "token": "preventable.",
+          "start": 35.501,
+          "end": 36.383,
+          "frame": 1065,
+          "endFrame": 1091
+        }
+      ],
+      "to": 1103,
+      "speechEnd": 1091,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S11",
+      "text": "They kept me in. They said last night mattered.",
+      "from": 1103,
+      "words": [
+        {
+          "token": "They",
+          "start": 36.883,
+          "end": 37.069,
+          "frame": 1106,
+          "endFrame": 1112
+        },
+        {
+          "token": "kept",
+          "start": 37.127,
+          "end": 37.336,
+          "frame": 1114,
+          "endFrame": 1120
+        },
+        {
+          "token": "me",
+          "start": 37.405,
+          "end": 37.498,
+          "frame": 1122,
+          "endFrame": 1125
+        },
+        {
+          "token": "in.",
+          "start": 37.58,
+          "end": 37.963,
+          "frame": 1127,
+          "endFrame": 1139
+        },
+        {
+          "token": "They",
+          "start": 38.299,
+          "end": 38.462,
+          "frame": 1149,
+          "endFrame": 1154
+        },
+        {
+          "token": "said",
+          "start": 38.497,
+          "end": 38.648,
+          "frame": 1155,
+          "endFrame": 1159
+        },
+        {
+          "token": "last",
+          "start": 38.694,
+          "end": 38.88,
+          "frame": 1161,
+          "endFrame": 1166
+        },
+        {
+          "token": "night",
+          "start": 38.938,
+          "end": 39.124,
+          "frame": 1168,
+          "endFrame": 1174
+        },
+        {
+          "token": "mattered.",
+          "start": 39.182,
+          "end": 39.948,
+          "frame": 1175,
+          "endFrame": 1198
+        }
+      ],
+      "to": 1213,
+      "speechEnd": 1198,
+      "speaker": "MUM"
+    },
+    {
+      "id": "S12",
+      "text": "The weeks after birth need someone checking in. Not just at six weeks.",
+      "from": 1213,
+      "words": [
+        {
+          "token": "The",
+          "start": 40.548,
+          "end": 40.699,
+          "frame": 1216,
+          "endFrame": 1221
+        },
+        {
+          "token": "weeks",
+          "start": 40.745,
+          "end": 40.943,
+          "frame": 1222,
+          "endFrame": 1228
+        },
+        {
+          "token": "after",
+          "start": 40.989,
+          "end": 41.187,
+          "frame": 1230,
+          "endFrame": 1236
+        },
+        {
+          "token": "birth",
+          "start": 41.256,
+          "end": 41.477,
+          "frame": 1238,
+          "endFrame": 1244
+        },
+        {
+          "token": "need",
+          "start": 41.546,
+          "end": 41.686,
+          "frame": 1246,
+          "endFrame": 1251
+        },
+        {
+          "token": "someone",
+          "start": 41.721,
+          "end": 41.953,
+          "frame": 1252,
+          "endFrame": 1259
+        },
+        {
+          "token": "checking",
+          "start": 41.976,
+          "end": 42.255,
+          "frame": 1259,
+          "endFrame": 1268
+        },
+        {
+          "token": "in.",
+          "start": 42.313,
+          "end": 42.591,
+          "frame": 1269,
+          "endFrame": 1278
+        },
+        {
+          "token": "Not",
+          "start": 43.125,
+          "end": 43.311,
+          "frame": 1294,
+          "endFrame": 1299
+        },
+        {
+          "token": "just",
+          "start": 43.358,
+          "end": 43.52,
+          "frame": 1301,
+          "endFrame": 1306
+        },
+        {
+          "token": "at",
+          "start": 43.567,
+          "end": 43.636,
+          "frame": 1307,
+          "endFrame": 1309
+        },
+        {
+          "token": "six",
+          "start": 43.718,
+          "end": 43.95,
+          "frame": 1312,
+          "endFrame": 1318
+        },
+        {
+          "token": "weeks.",
+          "start": 44.019,
+          "end": 44.728,
+          "frame": 1321,
+          "endFrame": 1342
+        }
+      ],
+      "to": 1402,
+      "speechEnd": 1342,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
