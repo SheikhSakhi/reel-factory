@@ -1,0 +1,1266 @@
+{
+  "file": "vo/2026-12-25-the-storm-cone/take.mp3",
+  "voice": "dialogue",
+  "engine": "edge",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1856,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-IE-ConnorNeural",
+      "rate": "+6%",
+      "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.95
+      },
+      "gap": 0.4
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "October 1859. A storm sweeps the Irish Sea, and the Royal Charter breaks up on the rocks of Anglesey. More than four hundred and fifty people on board are lost.",
+      "from": 0,
+      "words": [
+        {
+          "token": "October",
+          "start": 0.097,
+          "end": 0.911,
+          "frame": 3,
+          "endFrame": 27
+        },
+        {
+          "token": "1859.",
+          "start": 0.911,
+          "end": 1.725,
+          "frame": 27,
+          "endFrame": 52
+        },
+        {
+          "token": "A",
+          "start": 2.559,
+          "end": 2.641,
+          "frame": 77,
+          "endFrame": 79
+        },
+        {
+          "token": "storm",
+          "start": 2.653,
+          "end": 2.983,
+          "frame": 80,
+          "endFrame": 90
+        },
+        {
+          "token": "sweeps",
+          "start": 2.995,
+          "end": 3.314,
+          "frame": 90,
+          "endFrame": 99
+        },
+        {
+          "token": "the",
+          "start": 3.314,
+          "end": 3.42,
+          "frame": 99,
+          "endFrame": 103
+        },
+        {
+          "token": "Irish",
+          "start": 3.491,
+          "end": 3.797,
+          "frame": 105,
+          "endFrame": 114
+        },
+        {
+          "token": "Sea,",
+          "start": 3.797,
+          "end": 4.068,
+          "frame": 114,
+          "endFrame": 122
+        },
+        {
+          "token": "and",
+          "start": 4.399,
+          "end": 4.481,
+          "frame": 132,
+          "endFrame": 134
+        },
+        {
+          "token": "the",
+          "start": 4.516,
+          "end": 4.54,
+          "frame": 135,
+          "endFrame": 136
+        },
+        {
+          "token": "Royal",
+          "start": 4.599,
+          "end": 4.894,
+          "frame": 138,
+          "endFrame": 147
+        },
+        {
+          "token": "Charter",
+          "start": 4.941,
+          "end": 5.248,
+          "frame": 148,
+          "endFrame": 157
+        },
+        {
+          "token": "breaks",
+          "start": 5.271,
+          "end": 5.578,
+          "frame": 158,
+          "endFrame": 167
+        },
+        {
+          "token": "up",
+          "start": 5.578,
+          "end": 5.743,
+          "frame": 167,
+          "endFrame": 172
+        },
+        {
+          "token": "on",
+          "start": 5.79,
+          "end": 5.896,
+          "frame": 174,
+          "endFrame": 177
+        },
+        {
+          "token": "the",
+          "start": 5.932,
+          "end": 5.955,
+          "frame": 178,
+          "endFrame": 179
+        },
+        {
+          "token": "rocks",
+          "start": 6.014,
+          "end": 6.297,
+          "frame": 180,
+          "endFrame": 189
+        },
+        {
+          "token": "of",
+          "start": 6.297,
+          "end": 6.403,
+          "frame": 189,
+          "endFrame": 192
+        },
+        {
+          "token": "Anglesey.",
+          "start": 6.415,
+          "end": 6.91,
+          "frame": 192,
+          "endFrame": 207
+        },
+        {
+          "token": "More",
+          "start": 7.818,
+          "end": 8.031,
+          "frame": 235,
+          "endFrame": 241
+        },
+        {
+          "token": "than",
+          "start": 8.066,
+          "end": 8.184,
+          "frame": 242,
+          "endFrame": 246
+        },
+        {
+          "token": "four",
+          "start": 8.196,
+          "end": 8.384,
+          "frame": 246,
+          "endFrame": 252
+        },
+        {
+          "token": "hundred",
+          "start": 8.408,
+          "end": 8.667,
+          "frame": 252,
+          "endFrame": 260
+        },
+        {
+          "token": "and",
+          "start": 8.667,
+          "end": 8.75,
+          "frame": 260,
+          "endFrame": 262
+        },
+        {
+          "token": "fifty",
+          "start": 8.762,
+          "end": 9.068,
+          "frame": 263,
+          "endFrame": 272
+        },
+        {
+          "token": "people",
+          "start": 9.116,
+          "end": 9.446,
+          "frame": 273,
+          "endFrame": 283
+        },
+        {
+          "token": "on",
+          "start": 9.517,
+          "end": 9.658,
+          "frame": 285,
+          "endFrame": 290
+        },
+        {
+          "token": "board",
+          "start": 9.693,
+          "end": 9.988,
+          "frame": 291,
+          "endFrame": 300
+        },
+        {
+          "token": "are",
+          "start": 10.035,
+          "end": 10.13,
+          "frame": 301,
+          "endFrame": 304
+        },
+        {
+          "token": "lost.",
+          "start": 10.165,
+          "end": 10.554,
+          "frame": 305,
+          "endFrame": 317
+        }
+      ],
+      "to": 332,
+      "speechEnd": 317,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "Robert FitzRoy had been collecting weather readings from around the coast for years. He argued for more of them, sent in from the coast, so a storm could be seen coming.",
+      "from": 332,
+      "words": [
+        {
+          "token": "Robert",
+          "start": 11.171,
+          "end": 11.501,
+          "frame": 335,
+          "endFrame": 345
+        },
+        {
+          "token": "FitzRoy",
+          "start": 11.501,
+          "end": 11.997,
+          "frame": 345,
+          "endFrame": 360
+        },
+        {
+          "token": "had",
+          "start": 12.02,
+          "end": 12.162,
+          "frame": 361,
+          "endFrame": 365
+        },
+        {
+          "token": "been",
+          "start": 12.162,
+          "end": 12.291,
+          "frame": 365,
+          "endFrame": 369
+        },
+        {
+          "token": "collecting",
+          "start": 12.362,
+          "end": 12.728,
+          "frame": 371,
+          "endFrame": 382
+        },
+        {
+          "token": "weather",
+          "start": 12.763,
+          "end": 12.975,
+          "frame": 383,
+          "endFrame": 389
+        },
+        {
+          "token": "readings",
+          "start": 13.034,
+          "end": 13.4,
+          "frame": 391,
+          "endFrame": 402
+        },
+        {
+          "token": "from",
+          "start": 13.447,
+          "end": 13.589,
+          "frame": 403,
+          "endFrame": 408
+        },
+        {
+          "token": "around",
+          "start": 13.589,
+          "end": 13.848,
+          "frame": 408,
+          "endFrame": 415
+        },
+        {
+          "token": "the",
+          "start": 13.895,
+          "end": 13.931,
+          "frame": 417,
+          "endFrame": 418
+        },
+        {
+          "token": "coast",
+          "start": 14.001,
+          "end": 14.249,
+          "frame": 420,
+          "endFrame": 427
+        },
+        {
+          "token": "for",
+          "start": 14.261,
+          "end": 14.332,
+          "frame": 428,
+          "endFrame": 430
+        },
+        {
+          "token": "years.",
+          "start": 14.402,
+          "end": 14.768,
+          "frame": 432,
+          "endFrame": 443
+        },
+        {
+          "token": "He",
+          "start": 15.661,
+          "end": 15.767,
+          "frame": 470,
+          "endFrame": 473
+        },
+        {
+          "token": "argued",
+          "start": 15.838,
+          "end": 16.157,
+          "frame": 475,
+          "endFrame": 485
+        },
+        {
+          "token": "for",
+          "start": 16.157,
+          "end": 16.227,
+          "frame": 485,
+          "endFrame": 487
+        },
+        {
+          "token": "more",
+          "start": 16.251,
+          "end": 16.44,
+          "frame": 488,
+          "endFrame": 493
+        },
+        {
+          "token": "of",
+          "start": 16.475,
+          "end": 16.557,
+          "frame": 494,
+          "endFrame": 497
+        },
+        {
+          "token": "them,",
+          "start": 16.558,
+          "end": 16.852,
+          "frame": 497,
+          "endFrame": 506
+        },
+        {
+          "token": "sent",
+          "start": 17.017,
+          "end": 17.277,
+          "frame": 511,
+          "endFrame": 518
+        },
+        {
+          "token": "in",
+          "start": 17.277,
+          "end": 17.371,
+          "frame": 518,
+          "endFrame": 521
+        },
+        {
+          "token": "from",
+          "start": 17.383,
+          "end": 17.513,
+          "frame": 521,
+          "endFrame": 525
+        },
+        {
+          "token": "the",
+          "start": 17.56,
+          "end": 17.595,
+          "frame": 527,
+          "endFrame": 528
+        },
+        {
+          "token": "coast,",
+          "start": 17.654,
+          "end": 18.02,
+          "frame": 530,
+          "endFrame": 541
+        },
+        {
+          "token": "so",
+          "start": 18.315,
+          "end": 18.421,
+          "frame": 549,
+          "endFrame": 553
+        },
+        {
+          "token": "a",
+          "start": 18.468,
+          "end": 18.515,
+          "frame": 554,
+          "endFrame": 555
+        },
+        {
+          "token": "storm",
+          "start": 18.539,
+          "end": 18.892,
+          "frame": 556,
+          "endFrame": 567
+        },
+        {
+          "token": "could",
+          "start": 18.951,
+          "end": 19.058,
+          "frame": 569,
+          "endFrame": 572
+        },
+        {
+          "token": "be",
+          "start": 19.081,
+          "end": 19.164,
+          "frame": 572,
+          "endFrame": 575
+        },
+        {
+          "token": "seen",
+          "start": 19.199,
+          "end": 19.423,
+          "frame": 576,
+          "endFrame": 583
+        },
+        {
+          "token": "coming.",
+          "start": 19.47,
+          "end": 19.859,
+          "frame": 584,
+          "endFrame": 596
+        }
+      ],
+      "to": 611,
+      "speechEnd": 596,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "In February 1861, his first storm warning went up. Canvas cones and drums, hoisted on a mast. Storm coming. Stay in port.",
+      "from": 611,
+      "words": [
+        {
+          "token": "In",
+          "start": 20.476,
+          "end": 20.618,
+          "frame": 614,
+          "endFrame": 619
+        },
+        {
+          "token": "February",
+          "start": 20.629,
+          "end": 21.361,
+          "frame": 619,
+          "endFrame": 641
+        },
+        {
+          "token": "1861,",
+          "start": 21.361,
+          "end": 22.092,
+          "frame": 641,
+          "endFrame": 663
+        },
+        {
+          "token": "his",
+          "start": 22.245,
+          "end": 22.398,
+          "frame": 667,
+          "endFrame": 672
+        },
+        {
+          "token": "first",
+          "start": 22.422,
+          "end": 22.693,
+          "frame": 673,
+          "endFrame": 681
+        },
+        {
+          "token": "storm",
+          "start": 22.717,
+          "end": 23.023,
+          "frame": 682,
+          "endFrame": 691
+        },
+        {
+          "token": "warning",
+          "start": 23.059,
+          "end": 23.342,
+          "frame": 692,
+          "endFrame": 700
+        },
+        {
+          "token": "went",
+          "start": 23.354,
+          "end": 23.578,
+          "frame": 701,
+          "endFrame": 707
+        },
+        {
+          "token": "up.",
+          "start": 23.589,
+          "end": 23.802,
+          "frame": 708,
+          "endFrame": 714
+        },
+        {
+          "token": "Canvas",
+          "start": 24.671,
+          "end": 25.061,
+          "frame": 740,
+          "endFrame": 752
+        },
+        {
+          "token": "cones",
+          "start": 25.12,
+          "end": 25.426,
+          "frame": 754,
+          "endFrame": 763
+        },
+        {
+          "token": "and",
+          "start": 25.426,
+          "end": 25.509,
+          "frame": 763,
+          "endFrame": 765
+        },
+        {
+          "token": "drums,",
+          "start": 25.568,
+          "end": 26.028,
+          "frame": 767,
+          "endFrame": 781
+        },
+        {
+          "token": "hoisted",
+          "start": 26.24,
+          "end": 26.617,
+          "frame": 787,
+          "endFrame": 799
+        },
+        {
+          "token": "on",
+          "start": 26.629,
+          "end": 26.747,
+          "frame": 799,
+          "endFrame": 802
+        },
+        {
+          "token": "a",
+          "start": 26.747,
+          "end": 26.794,
+          "frame": 802,
+          "endFrame": 804
+        },
+        {
+          "token": "mast.",
+          "start": 26.818,
+          "end": 27.219,
+          "frame": 805,
+          "endFrame": 817
+        },
+        {
+          "token": "Storm",
+          "start": 28.103,
+          "end": 28.469,
+          "frame": 843,
+          "endFrame": 854
+        },
+        {
+          "token": "coming.",
+          "start": 28.516,
+          "end": 28.893,
+          "frame": 855,
+          "endFrame": 867
+        },
+        {
+          "token": "Stay",
+          "start": 29.719,
+          "end": 30.002,
+          "frame": 892,
+          "endFrame": 900
+        },
+        {
+          "token": "in",
+          "start": 30.049,
+          "end": 30.12,
+          "frame": 901,
+          "endFrame": 904
+        },
+        {
+          "token": "port.",
+          "start": 30.179,
+          "end": 30.462,
+          "frame": 905,
+          "endFrame": 914
+        }
+      ],
+      "to": 929,
+      "speechEnd": 914,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "A hospital ward has its own weather.",
+      "from": 929,
+      "words": [
+        {
+          "token": "A",
+          "start": 31.079,
+          "end": 31.162,
+          "frame": 932,
+          "endFrame": 935
+        },
+        {
+          "token": "hospital",
+          "start": 31.185,
+          "end": 31.622,
+          "frame": 936,
+          "endFrame": 949
+        },
+        {
+          "token": "ward",
+          "start": 31.645,
+          "end": 31.94,
+          "frame": 949,
+          "endFrame": 958
+        },
+        {
+          "token": "has",
+          "start": 31.952,
+          "end": 32.152,
+          "frame": 959,
+          "endFrame": 965
+        },
+        {
+          "token": "its",
+          "start": 32.152,
+          "end": 32.294,
+          "frame": 965,
+          "endFrame": 969
+        },
+        {
+          "token": "own",
+          "start": 32.353,
+          "end": 32.53,
+          "frame": 971,
+          "endFrame": 976
+        },
+        {
+          "token": "weather.",
+          "start": 32.541,
+          "end": 32.824,
+          "frame": 976,
+          "endFrame": 985
+        }
+      ],
+      "to": 1000,
+      "speechEnd": 985,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "In one study of sixty-four patients who had a cardiac arrest on a general ward, eighty-four percent had documented signs of getting worse, or new complaints, in the eight hours before.",
+      "from": 1000,
+      "words": [
+        {
+          "token": "In",
+          "start": 33.441,
+          "end": 33.571,
+          "frame": 1003,
+          "endFrame": 1007
+        },
+        {
+          "token": "one",
+          "start": 33.571,
+          "end": 33.783,
+          "frame": 1007,
+          "endFrame": 1013
+        },
+        {
+          "token": "study",
+          "start": 33.795,
+          "end": 34.102,
+          "frame": 1014,
+          "endFrame": 1023
+        },
+        {
+          "token": "of",
+          "start": 34.149,
+          "end": 34.219,
+          "frame": 1024,
+          "endFrame": 1027
+        },
+        {
+          "token": "sixty-four",
+          "start": 34.231,
+          "end": 34.762,
+          "frame": 1027,
+          "endFrame": 1043
+        },
+        {
+          "token": "patients",
+          "start": 34.821,
+          "end": 35.245,
+          "frame": 1045,
+          "endFrame": 1057
+        },
+        {
+          "token": "who",
+          "start": 35.269,
+          "end": 35.316,
+          "frame": 1058,
+          "endFrame": 1059
+        },
+        {
+          "token": "had",
+          "start": 35.375,
+          "end": 35.481,
+          "frame": 1061,
+          "endFrame": 1064
+        },
+        {
+          "token": "a",
+          "start": 35.481,
+          "end": 35.505,
+          "frame": 1064,
+          "endFrame": 1065
+        },
+        {
+          "token": "cardiac",
+          "start": 35.587,
+          "end": 36.035,
+          "frame": 1068,
+          "endFrame": 1081
+        },
+        {
+          "token": "arrest",
+          "start": 36.035,
+          "end": 36.425,
+          "frame": 1081,
+          "endFrame": 1093
+        },
+        {
+          "token": "on",
+          "start": 36.425,
+          "end": 36.531,
+          "frame": 1093,
+          "endFrame": 1096
+        },
+        {
+          "token": "a",
+          "start": 36.531,
+          "end": 36.566,
+          "frame": 1096,
+          "endFrame": 1097
+        },
+        {
+          "token": "general",
+          "start": 36.625,
+          "end": 36.944,
+          "frame": 1099,
+          "endFrame": 1108
+        },
+        {
+          "token": "ward,",
+          "start": 36.967,
+          "end": 37.286,
+          "frame": 1109,
+          "endFrame": 1119
+        },
+        {
+          "token": "eighty-four",
+          "start": 37.651,
+          "end": 38.064,
+          "frame": 1130,
+          "endFrame": 1142
+        },
+        {
+          "token": "percent",
+          "start": 38.087,
+          "end": 38.465,
+          "frame": 1143,
+          "endFrame": 1154
+        },
+        {
+          "token": "had",
+          "start": 38.477,
+          "end": 38.63,
+          "frame": 1154,
+          "endFrame": 1159
+        },
+        {
+          "token": "documented",
+          "start": 38.653,
+          "end": 39.196,
+          "frame": 1160,
+          "endFrame": 1176
+        },
+        {
+          "token": "signs",
+          "start": 39.208,
+          "end": 39.514,
+          "frame": 1176,
+          "endFrame": 1185
+        },
+        {
+          "token": "of",
+          "start": 39.514,
+          "end": 39.597,
+          "frame": 1185,
+          "endFrame": 1188
+        },
+        {
+          "token": "getting",
+          "start": 39.632,
+          "end": 39.88,
+          "frame": 1189,
+          "endFrame": 1196
+        },
+        {
+          "token": "worse,",
+          "start": 39.892,
+          "end": 40.257,
+          "frame": 1197,
+          "endFrame": 1208
+        },
+        {
+          "token": "or",
+          "start": 40.528,
+          "end": 40.635,
+          "frame": 1216,
+          "endFrame": 1219
+        },
+        {
+          "token": "new",
+          "start": 40.67,
+          "end": 40.823,
+          "frame": 1220,
+          "endFrame": 1225
+        },
+        {
+          "token": "complaints,",
+          "start": 40.859,
+          "end": 41.366,
+          "frame": 1226,
+          "endFrame": 1241
+        },
+        {
+          "token": "in",
+          "start": 41.578,
+          "end": 41.66,
+          "frame": 1247,
+          "endFrame": 1250
+        },
+        {
+          "token": "the",
+          "start": 41.684,
+          "end": 41.743,
+          "frame": 1251,
+          "endFrame": 1252
+        },
+        {
+          "token": "eight",
+          "start": 41.826,
+          "end": 41.991,
+          "frame": 1255,
+          "endFrame": 1260
+        },
+        {
+          "token": "hours",
+          "start": 42.002,
+          "end": 42.344,
+          "frame": 1260,
+          "endFrame": 1270
+        },
+        {
+          "token": "before.",
+          "start": 42.344,
+          "end": 42.757,
+          "frame": 1270,
+          "endFrame": 1283
+        }
+      ],
+      "to": 1298,
+      "speechEnd": 1283,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "The warning was already in the notes. The question is whether anyone reads it in time.",
+      "from": 1298,
+      "words": [
+        {
+          "token": "The",
+          "start": 43.374,
+          "end": 43.457,
+          "frame": 1301,
+          "endFrame": 1304
+        },
+        {
+          "token": "warning",
+          "start": 43.492,
+          "end": 43.834,
+          "frame": 1305,
+          "endFrame": 1315
+        },
+        {
+          "token": "was",
+          "start": 43.869,
+          "end": 44.035,
+          "frame": 1316,
+          "endFrame": 1321
+        },
+        {
+          "token": "already",
+          "start": 44.07,
+          "end": 44.471,
+          "frame": 1322,
+          "endFrame": 1334
+        },
+        {
+          "token": "in",
+          "start": 44.518,
+          "end": 44.601,
+          "frame": 1336,
+          "endFrame": 1338
+        },
+        {
+          "token": "the",
+          "start": 44.648,
+          "end": 44.683,
+          "frame": 1339,
+          "endFrame": 1340
+        },
+        {
+          "token": "notes.",
+          "start": 44.718,
+          "end": 45.096,
+          "frame": 1342,
+          "endFrame": 1353
+        },
+        {
+          "token": "The",
+          "start": 45.977,
+          "end": 46.048,
+          "frame": 1379,
+          "endFrame": 1381
+        },
+        {
+          "token": "question",
+          "start": 46.107,
+          "end": 46.473,
+          "frame": 1383,
+          "endFrame": 1394
+        },
+        {
+          "token": "is",
+          "start": 46.485,
+          "end": 46.579,
+          "frame": 1395,
+          "endFrame": 1397
+        },
+        {
+          "token": "whether",
+          "start": 46.602,
+          "end": 46.826,
+          "frame": 1398,
+          "endFrame": 1405
+        },
+        {
+          "token": "anyone",
+          "start": 46.897,
+          "end": 47.227,
+          "frame": 1407,
+          "endFrame": 1417
+        },
+        {
+          "token": "reads",
+          "start": 47.263,
+          "end": 47.569,
+          "frame": 1418,
+          "endFrame": 1427
+        },
+        {
+          "token": "it",
+          "start": 47.569,
+          "end": 47.652,
+          "frame": 1427,
+          "endFrame": 1430
+        },
+        {
+          "token": "in",
+          "start": 47.652,
+          "end": 47.758,
+          "frame": 1430,
+          "endFrame": 1433
+        },
+        {
+          "token": "time.",
+          "start": 47.793,
+          "end": 48.159,
+          "frame": 1434,
+          "endFrame": 1445
+        }
+      ],
+      "to": 1460,
+      "speechEnd": 1445,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "That's what early warning means. Every reading goes to one place. Someone watches the trend. And the cone goes up before the storm.",
+      "from": 1460,
+      "words": [
+        {
+          "token": "That's",
+          "start": 48.776,
+          "end": 48.965,
+          "frame": 1463,
+          "endFrame": 1469
+        },
+        {
+          "token": "what",
+          "start": 49.0,
+          "end": 49.165,
+          "frame": 1470,
+          "endFrame": 1475
+        },
+        {
+          "token": "early",
+          "start": 49.212,
+          "end": 49.437,
+          "frame": 1476,
+          "endFrame": 1483
+        },
+        {
+          "token": "warning",
+          "start": 49.484,
+          "end": 49.802,
+          "frame": 1485,
+          "endFrame": 1494
+        },
+        {
+          "token": "means.",
+          "start": 49.837,
+          "end": 50.238,
+          "frame": 1495,
+          "endFrame": 1507
+        },
+        {
+          "token": "Every",
+          "start": 51.132,
+          "end": 51.391,
+          "frame": 1534,
+          "endFrame": 1542
+        },
+        {
+          "token": "reading",
+          "start": 51.45,
+          "end": 51.745,
+          "frame": 1544,
+          "endFrame": 1552
+        },
+        {
+          "token": "goes",
+          "start": 51.792,
+          "end": 52.04,
+          "frame": 1554,
+          "endFrame": 1561
+        },
+        {
+          "token": "to",
+          "start": 52.04,
+          "end": 52.111,
+          "frame": 1561,
+          "endFrame": 1563
+        },
+        {
+          "token": "one",
+          "start": 52.122,
+          "end": 52.323,
+          "frame": 1564,
+          "endFrame": 1570
+        },
+        {
+          "token": "place.",
+          "start": 52.382,
+          "end": 52.771,
+          "frame": 1571,
+          "endFrame": 1583
+        },
+        {
+          "token": "Someone",
+          "start": 53.655,
+          "end": 53.997,
+          "frame": 1610,
+          "endFrame": 1620
+        },
+        {
+          "token": "watches",
+          "start": 53.997,
+          "end": 54.387,
+          "frame": 1620,
+          "endFrame": 1632
+        },
+        {
+          "token": "the",
+          "start": 54.387,
+          "end": 54.481,
+          "frame": 1632,
+          "endFrame": 1634
+        },
+        {
+          "token": "trend.",
+          "start": 54.54,
+          "end": 54.929,
+          "frame": 1636,
+          "endFrame": 1648
+        },
+        {
+          "token": "And",
+          "start": 55.837,
+          "end": 55.931,
+          "frame": 1675,
+          "endFrame": 1678
+        },
+        {
+          "token": "the",
+          "start": 55.967,
+          "end": 56.002,
+          "frame": 1679,
+          "endFrame": 1680
+        },
+        {
+          "token": "cone",
+          "start": 56.073,
+          "end": 56.297,
+          "frame": 1682,
+          "endFrame": 1689
+        },
+        {
+          "token": "goes",
+          "start": 56.344,
+          "end": 56.58,
+          "frame": 1690,
+          "endFrame": 1697
+        },
+        {
+          "token": "up",
+          "start": 56.58,
+          "end": 56.71,
+          "frame": 1697,
+          "endFrame": 1701
+        },
+        {
+          "token": "before",
+          "start": 56.745,
+          "end": 57.016,
+          "frame": 1702,
+          "endFrame": 1710
+        },
+        {
+          "token": "the",
+          "start": 57.04,
+          "end": 57.134,
+          "frame": 1711,
+          "endFrame": 1714
+        },
+        {
+          "token": "storm.",
+          "start": 57.158,
+          "end": 57.618,
+          "frame": 1715,
+          "endFrame": 1729
+        }
+      ],
+      "to": 1744,
+      "speechEnd": 1729,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "The storm never comes from nowhere.",
+      "from": 1744,
+      "words": [
+        {
+          "token": "The",
+          "start": 58.235,
+          "end": 58.318,
+          "frame": 1747,
+          "endFrame": 1750
+        },
+        {
+          "token": "storm",
+          "start": 58.341,
+          "end": 58.683,
+          "frame": 1750,
+          "endFrame": 1760
+        },
+        {
+          "token": "never",
+          "start": 58.683,
+          "end": 58.907,
+          "frame": 1760,
+          "endFrame": 1767
+        },
+        {
+          "token": "comes",
+          "start": 58.978,
+          "end": 59.261,
+          "frame": 1769,
+          "endFrame": 1778
+        },
+        {
+          "token": "from",
+          "start": 59.296,
+          "end": 59.438,
+          "frame": 1779,
+          "endFrame": 1783
+        },
+        {
+          "token": "nowhere.",
+          "start": 59.462,
+          "end": 59.863,
+          "frame": 1784,
+          "endFrame": 1796
+        }
+      ],
+      "to": 1856,
+      "speechEnd": 1796,
+      "speaker": "NARRATOR"
+    }
+  ]
+}

@@ -30,6 +30,7 @@ import { TheGround, GROUND_COVER, GROUND_DURATION } from "./2026-12-16-the-groun
 import { TheShepherd, SHEP_COVER, SHEP_DURATION } from "./2026-12-18-the-shepherd/Reel";
 import { PerfectAtTheVisit, PATV_COVER, PATV_DURATION } from "./2026-12-21-perfect-at-the-visit/Reel";
 import { DayNine, NINE_COVER, NINE_DURATION } from "./2026-12-23-day-nine/Reel";
+import { TheStormCone, CONE_COVER, CONE_DURATION } from "./2026-12-25-the-storm-cone/Reel";
 import { LookUp, LOOKUP_COVER, LOOKUP_DURATION } from "./2026-11-19-look-up/Reel";
 import { TheClockmaker, CLOCK_COVER, CLOCK_DURATION } from "./2026-11-20-the-clockmaker/Reel";
 import { ResultsAreReady, RESULTS_COVER, RESULTS_DURATION } from "./2026-11-23-results-are-ready/Reel";
@@ -77,6 +78,7 @@ export const REELS: readonly ReelEntry[] = [
   { id: "2026-12-18-the-shepherd", component: TheShepherd, durationInFrames: SHEP_DURATION, coverFrame: SHEP_COVER },
   { id: "2026-12-21-perfect-at-the-visit", component: PerfectAtTheVisit, durationInFrames: PATV_DURATION, coverFrame: PATV_COVER },
   { id: "2026-12-23-day-nine", component: DayNine, durationInFrames: NINE_DURATION, coverFrame: NINE_COVER },
+  { id: "2026-12-25-the-storm-cone", component: TheStormCone, durationInFrames: CONE_DURATION, coverFrame: CONE_COVER },
   { id: "2026-11-19-look-up", component: LookUp, durationInFrames: LOOKUP_DURATION, coverFrame: LOOKUP_COVER },
   { id: "2026-11-20-the-clockmaker", component: TheClockmaker, durationInFrames: CLOCK_DURATION, coverFrame: CLOCK_COVER },
   { id: "2026-11-23-results-are-ready", component: ResultsAreReady, durationInFrames: RESULTS_DURATION, coverFrame: RESULTS_COVER },
