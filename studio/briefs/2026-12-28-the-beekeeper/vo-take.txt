@@ -1,0 +1,10 @@
+[S1] DOCTOR: You don't open every hive? Then how do you know which one is in trouble?
+[S2] BEEKEEPER: I listen. A hive in trouble changes its hum long before it looks sick.
+[S3] DOCTOR: My patients on chemotherapy see me every few weeks. In between, most of them suffer quietly.
+[S4] BEEKEEPER: Then they need a way to hum. And someone to hear it.
+[S5] DOCTOR: One trial tried that. Seven hundred and sixty-six patients reported their symptoms online, between visits. When a symptom got severe or worse, a nurse was alerted.
+[S6] DOCTOR: Half of them were still alive at thirty-one months. With usual care, at twenty-six.
+[S7] BEEKEEPER: Five more months. Because someone was listening?
+[S8] DOCTOR: That's what the trial suggests.
+[S9] DOCTOR: So the plan asks how they feel between visits. And someone answers when it changes.
+[S10] BEEKEEPER: The hum was always there. Someone just has to listen.

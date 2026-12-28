@@ -1,0 +1,1074 @@
+{
+  "file": "vo/2026-12-28-the-beekeeper/take.mp3",
+  "voice": "dialogue",
+  "engine": "edge",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1711,
+  "cast": {
+    "BEEKEEPER": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-6%",
+      "elevenlabs_voice": "JBFqnCBsd6RMkjVDRZzb",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.9
+      },
+      "gap": 0.6
+    },
+    "DOCTOR": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "-2%",
+      "elevenlabs_voice": "EXAVITQu4vr4xnSDxMaL",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.96
+      },
+      "gap": 0.5
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "You don't open every hive? Then how do you know which one is in trouble?",
+      "from": 0,
+      "words": [
+        {
+          "token": "You",
+          "start": 0.102,
+          "end": 0.179,
+          "frame": 3,
+          "endFrame": 5
+        },
+        {
+          "token": "don't",
+          "start": 0.191,
+          "end": 0.485,
+          "frame": 6,
+          "endFrame": 15
+        },
+        {
+          "token": "open",
+          "start": 0.497,
+          "end": 0.829,
+          "frame": 15,
+          "endFrame": 25
+        },
+        {
+          "token": "every",
+          "start": 0.842,
+          "end": 1.11,
+          "frame": 25,
+          "endFrame": 33
+        },
+        {
+          "token": "hive?",
+          "start": 1.122,
+          "end": 1.594,
+          "frame": 34,
+          "endFrame": 48
+        },
+        {
+          "token": "Then",
+          "start": 2.015,
+          "end": 2.207,
+          "frame": 60,
+          "endFrame": 66
+        },
+        {
+          "token": "how",
+          "start": 2.219,
+          "end": 2.372,
+          "frame": 67,
+          "endFrame": 71
+        },
+        {
+          "token": "do",
+          "start": 2.385,
+          "end": 2.462,
+          "frame": 72,
+          "endFrame": 74
+        },
+        {
+          "token": "you",
+          "start": 2.474,
+          "end": 2.577,
+          "frame": 74,
+          "endFrame": 77
+        },
+        {
+          "token": "know",
+          "start": 2.589,
+          "end": 2.768,
+          "frame": 78,
+          "endFrame": 83
+        },
+        {
+          "token": "which",
+          "start": 2.781,
+          "end": 3.023,
+          "frame": 83,
+          "endFrame": 91
+        },
+        {
+          "token": "one",
+          "start": 3.036,
+          "end": 3.253,
+          "frame": 91,
+          "endFrame": 98
+        },
+        {
+          "token": "is",
+          "start": 3.265,
+          "end": 3.393,
+          "frame": 98,
+          "endFrame": 102
+        },
+        {
+          "token": "in",
+          "start": 3.406,
+          "end": 3.52,
+          "frame": 102,
+          "endFrame": 106
+        },
+        {
+          "token": "trouble?",
+          "start": 3.533,
+          "end": 4.069,
+          "frame": 106,
+          "endFrame": 122
+        }
+      ],
+      "to": 144,
+      "speechEnd": 122,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S2",
+      "text": "I listen. A hive in trouble changes its hum long before it looks sick.",
+      "from": 144,
+      "words": [
+        {
+          "token": "I",
+          "start": 4.892,
+          "end": 4.999,
+          "frame": 147,
+          "endFrame": 150
+        },
+        {
+          "token": "listen.",
+          "start": 5.012,
+          "end": 5.544,
+          "frame": 150,
+          "endFrame": 166
+        },
+        {
+          "token": "A",
+          "start": 6.465,
+          "end": 6.544,
+          "frame": 194,
+          "endFrame": 196
+        },
+        {
+          "token": "hive",
+          "start": 6.558,
+          "end": 6.877,
+          "frame": 197,
+          "endFrame": 206
+        },
+        {
+          "token": "in",
+          "start": 6.89,
+          "end": 6.996,
+          "frame": 207,
+          "endFrame": 210
+        },
+        {
+          "token": "trouble",
+          "start": 7.01,
+          "end": 7.369,
+          "frame": 210,
+          "endFrame": 221
+        },
+        {
+          "token": "changes",
+          "start": 7.382,
+          "end": 7.861,
+          "frame": 221,
+          "endFrame": 236
+        },
+        {
+          "token": "its",
+          "start": 7.874,
+          "end": 8.034,
+          "frame": 236,
+          "endFrame": 241
+        },
+        {
+          "token": "hum",
+          "start": 8.047,
+          "end": 8.233,
+          "frame": 241,
+          "endFrame": 247
+        },
+        {
+          "token": "long",
+          "start": 8.246,
+          "end": 8.526,
+          "frame": 247,
+          "endFrame": 256
+        },
+        {
+          "token": "before",
+          "start": 8.539,
+          "end": 8.938,
+          "frame": 256,
+          "endFrame": 268
+        },
+        {
+          "token": "it",
+          "start": 8.951,
+          "end": 9.071,
+          "frame": 269,
+          "endFrame": 272
+        },
+        {
+          "token": "looks",
+          "start": 9.084,
+          "end": 9.363,
+          "frame": 273,
+          "endFrame": 281
+        },
+        {
+          "token": "sick.",
+          "start": 9.377,
+          "end": 9.736,
+          "frame": 281,
+          "endFrame": 292
+        }
+      ],
+      "to": 310,
+      "speechEnd": 292,
+      "speaker": "BEEKEEPER"
+    },
+    {
+      "id": "S3",
+      "text": "My patients on chemotherapy see me every few weeks. In between, most of them suffer quietly.",
+      "from": 310,
+      "words": [
+        {
+          "token": "My",
+          "start": 10.445,
+          "end": 10.573,
+          "frame": 313,
+          "endFrame": 317
+        },
+        {
+          "token": "patients",
+          "start": 10.586,
+          "end": 11.121,
+          "frame": 318,
+          "endFrame": 334
+        },
+        {
+          "token": "on",
+          "start": 11.134,
+          "end": 11.274,
+          "frame": 334,
+          "endFrame": 338
+        },
+        {
+          "token": "chemotherapy",
+          "start": 11.287,
+          "end": 12.129,
+          "frame": 339,
+          "endFrame": 364
+        },
+        {
+          "token": "see",
+          "start": 12.142,
+          "end": 12.346,
+          "frame": 364,
+          "endFrame": 370
+        },
+        {
+          "token": "me",
+          "start": 12.359,
+          "end": 12.537,
+          "frame": 371,
+          "endFrame": 376
+        },
+        {
+          "token": "every",
+          "start": 12.55,
+          "end": 12.831,
+          "frame": 376,
+          "endFrame": 385
+        },
+        {
+          "token": "few",
+          "start": 12.843,
+          "end": 13.086,
+          "frame": 385,
+          "endFrame": 393
+        },
+        {
+          "token": "weeks.",
+          "start": 13.098,
+          "end": 13.647,
+          "frame": 393,
+          "endFrame": 409
+        },
+        {
+          "token": "In",
+          "start": 14.068,
+          "end": 14.183,
+          "frame": 422,
+          "endFrame": 425
+        },
+        {
+          "token": "between,",
+          "start": 14.195,
+          "end": 14.616,
+          "frame": 426,
+          "endFrame": 438
+        },
+        {
+          "token": "most",
+          "start": 14.654,
+          "end": 14.986,
+          "frame": 440,
+          "endFrame": 450
+        },
+        {
+          "token": "of",
+          "start": 14.999,
+          "end": 15.075,
+          "frame": 450,
+          "endFrame": 452
+        },
+        {
+          "token": "them",
+          "start": 15.088,
+          "end": 15.254,
+          "frame": 453,
+          "endFrame": 458
+        },
+        {
+          "token": "suffer",
+          "start": 15.267,
+          "end": 15.649,
+          "frame": 458,
+          "endFrame": 469
+        },
+        {
+          "token": "quietly.",
+          "start": 15.662,
+          "end": 16.313,
+          "frame": 470,
+          "endFrame": 489
+        }
+      ],
+      "to": 511,
+      "speechEnd": 489,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S4",
+      "text": "Then they need a way to hum. And someone to hear it.",
+      "from": 511,
+      "words": [
+        {
+          "token": "Then",
+          "start": 17.136,
+          "end": 17.362,
+          "frame": 514,
+          "endFrame": 521
+        },
+        {
+          "token": "they",
+          "start": 17.376,
+          "end": 17.508,
+          "frame": 521,
+          "endFrame": 525
+        },
+        {
+          "token": "need",
+          "start": 17.522,
+          "end": 17.761,
+          "frame": 526,
+          "endFrame": 533
+        },
+        {
+          "token": "a",
+          "start": 17.774,
+          "end": 17.828,
+          "frame": 533,
+          "endFrame": 535
+        },
+        {
+          "token": "way",
+          "start": 17.841,
+          "end": 18.027,
+          "frame": 535,
+          "endFrame": 541
+        },
+        {
+          "token": "to",
+          "start": 18.04,
+          "end": 18.187,
+          "frame": 541,
+          "endFrame": 546
+        },
+        {
+          "token": "hum.",
+          "start": 18.2,
+          "end": 18.626,
+          "frame": 546,
+          "endFrame": 559
+        },
+        {
+          "token": "And",
+          "start": 19.546,
+          "end": 19.693,
+          "frame": 586,
+          "endFrame": 591
+        },
+        {
+          "token": "someone",
+          "start": 19.706,
+          "end": 20.012,
+          "frame": 591,
+          "endFrame": 600
+        },
+        {
+          "token": "to",
+          "start": 20.025,
+          "end": 20.131,
+          "frame": 601,
+          "endFrame": 604
+        },
+        {
+          "token": "hear",
+          "start": 20.145,
+          "end": 20.411,
+          "frame": 604,
+          "endFrame": 612
+        },
+        {
+          "token": "it.",
+          "start": 20.424,
+          "end": 20.69,
+          "frame": 613,
+          "endFrame": 621
+        }
+      ],
+      "to": 639,
+      "speechEnd": 621,
+      "speaker": "BEEKEEPER"
+    },
+    {
+      "id": "S5",
+      "text": "One trial tried that. Seven hundred and sixty-six patients reported their symptoms online, between visits. When a symptom got severe or worse, a nurse was alerted.",
+      "from": 639,
+      "words": [
+        {
+          "token": "One",
+          "start": 21.399,
+          "end": 21.603,
+          "frame": 642,
+          "endFrame": 648
+        },
+        {
+          "token": "trial",
+          "start": 21.616,
+          "end": 21.973,
+          "frame": 648,
+          "endFrame": 659
+        },
+        {
+          "token": "tried",
+          "start": 21.986,
+          "end": 22.33,
+          "frame": 660,
+          "endFrame": 670
+        },
+        {
+          "token": "that.",
+          "start": 22.343,
+          "end": 22.751,
+          "frame": 670,
+          "endFrame": 683
+        },
+        {
+          "token": "Seven",
+          "start": 23.16,
+          "end": 23.517,
+          "frame": 695,
+          "endFrame": 705
+        },
+        {
+          "token": "hundred",
+          "start": 23.529,
+          "end": 23.887,
+          "frame": 706,
+          "endFrame": 717
+        },
+        {
+          "token": "and",
+          "start": 23.899,
+          "end": 24.014,
+          "frame": 717,
+          "endFrame": 720
+        },
+        {
+          "token": "sixty-six",
+          "start": 24.027,
+          "end": 24.792,
+          "frame": 721,
+          "endFrame": 744
+        },
+        {
+          "token": "patients",
+          "start": 24.805,
+          "end": 25.379,
+          "frame": 744,
+          "endFrame": 761
+        },
+        {
+          "token": "reported",
+          "start": 25.392,
+          "end": 25.902,
+          "frame": 762,
+          "endFrame": 777
+        },
+        {
+          "token": "their",
+          "start": 25.915,
+          "end": 26.093,
+          "frame": 777,
+          "endFrame": 783
+        },
+        {
+          "token": "symptoms",
+          "start": 26.106,
+          "end": 26.603,
+          "frame": 783,
+          "endFrame": 798
+        },
+        {
+          "token": "online,",
+          "start": 26.616,
+          "end": 27.19,
+          "frame": 798,
+          "endFrame": 816
+        },
+        {
+          "token": "between",
+          "start": 27.356,
+          "end": 27.751,
+          "frame": 821,
+          "endFrame": 833
+        },
+        {
+          "token": "visits.",
+          "start": 27.764,
+          "end": 28.427,
+          "frame": 833,
+          "endFrame": 853
+        },
+        {
+          "token": "When",
+          "start": 28.861,
+          "end": 28.989,
+          "frame": 866,
+          "endFrame": 870
+        },
+        {
+          "token": "a",
+          "start": 29.001,
+          "end": 29.065,
+          "frame": 870,
+          "endFrame": 872
+        },
+        {
+          "token": "symptom",
+          "start": 29.078,
+          "end": 29.512,
+          "frame": 872,
+          "endFrame": 885
+        },
+        {
+          "token": "got",
+          "start": 29.524,
+          "end": 29.754,
+          "frame": 886,
+          "endFrame": 893
+        },
+        {
+          "token": "severe",
+          "start": 29.767,
+          "end": 30.251,
+          "frame": 893,
+          "endFrame": 908
+        },
+        {
+          "token": "or",
+          "start": 30.264,
+          "end": 30.417,
+          "frame": 908,
+          "endFrame": 913
+        },
+        {
+          "token": "worse,",
+          "start": 30.43,
+          "end": 30.876,
+          "frame": 913,
+          "endFrame": 926
+        },
+        {
+          "token": "a",
+          "start": 31.131,
+          "end": 31.17,
+          "frame": 934,
+          "endFrame": 935
+        },
+        {
+          "token": "nurse",
+          "start": 31.182,
+          "end": 31.489,
+          "frame": 935,
+          "endFrame": 945
+        },
+        {
+          "token": "was",
+          "start": 31.501,
+          "end": 31.654,
+          "frame": 945,
+          "endFrame": 950
+        },
+        {
+          "token": "alerted.",
+          "start": 31.667,
+          "end": 32.241,
+          "frame": 950,
+          "endFrame": 967
+        }
+      ],
+      "to": 986,
+      "speechEnd": 967,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S6",
+      "text": "Half of them were still alive at thirty-one months. With usual care, at twenty-six.",
+      "from": 986,
+      "words": [
+        {
+          "token": "Half",
+          "start": 32.95,
+          "end": 33.18,
+          "frame": 989,
+          "endFrame": 995
+        },
+        {
+          "token": "of",
+          "start": 33.193,
+          "end": 33.295,
+          "frame": 996,
+          "endFrame": 999
+        },
+        {
+          "token": "them",
+          "start": 33.307,
+          "end": 33.524,
+          "frame": 999,
+          "endFrame": 1006
+        },
+        {
+          "token": "were",
+          "start": 33.537,
+          "end": 33.665,
+          "frame": 1006,
+          "endFrame": 1010
+        },
+        {
+          "token": "still",
+          "start": 33.677,
+          "end": 33.971,
+          "frame": 1010,
+          "endFrame": 1019
+        },
+        {
+          "token": "alive",
+          "start": 33.983,
+          "end": 34.379,
+          "frame": 1020,
+          "endFrame": 1031
+        },
+        {
+          "token": "at",
+          "start": 34.392,
+          "end": 34.532,
+          "frame": 1032,
+          "endFrame": 1036
+        },
+        {
+          "token": "thirty-one",
+          "start": 34.545,
+          "end": 35.055,
+          "frame": 1036,
+          "endFrame": 1052
+        },
+        {
+          "token": "months.",
+          "start": 35.068,
+          "end": 35.629,
+          "frame": 1052,
+          "endFrame": 1069
+        },
+        {
+          "token": "With",
+          "start": 36.05,
+          "end": 36.19,
+          "frame": 1081,
+          "endFrame": 1086
+        },
+        {
+          "token": "usual",
+          "start": 36.203,
+          "end": 36.649,
+          "frame": 1086,
+          "endFrame": 1099
+        },
+        {
+          "token": "care,",
+          "start": 36.662,
+          "end": 37.032,
+          "frame": 1100,
+          "endFrame": 1111
+        },
+        {
+          "token": "at",
+          "start": 37.096,
+          "end": 37.198,
+          "frame": 1113,
+          "endFrame": 1116
+        },
+        {
+          "token": "twenty-six.",
+          "start": 37.211,
+          "end": 38.116,
+          "frame": 1116,
+          "endFrame": 1143
+        }
+      ],
+      "to": 1165,
+      "speechEnd": 1143,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S7",
+      "text": "Five more months. Because someone was listening?",
+      "from": 1165,
+      "words": [
+        {
+          "token": "Five",
+          "start": 38.939,
+          "end": 39.325,
+          "frame": 1168,
+          "endFrame": 1180
+        },
+        {
+          "token": "more",
+          "start": 39.338,
+          "end": 39.538,
+          "frame": 1180,
+          "endFrame": 1186
+        },
+        {
+          "token": "months.",
+          "start": 39.551,
+          "end": 40.096,
+          "frame": 1187,
+          "endFrame": 1203
+        },
+        {
+          "token": "Because",
+          "start": 41.03,
+          "end": 41.323,
+          "frame": 1231,
+          "endFrame": 1240
+        },
+        {
+          "token": "someone",
+          "start": 41.336,
+          "end": 41.668,
+          "frame": 1240,
+          "endFrame": 1250
+        },
+        {
+          "token": "was",
+          "start": 41.682,
+          "end": 41.841,
+          "frame": 1250,
+          "endFrame": 1255
+        },
+        {
+          "token": "listening?",
+          "start": 41.855,
+          "end": 42.307,
+          "frame": 1256,
+          "endFrame": 1269
+        }
+      ],
+      "to": 1288,
+      "speechEnd": 1269,
+      "speaker": "BEEKEEPER"
+    },
+    {
+      "id": "S8",
+      "text": "That's what the trial suggests.",
+      "from": 1288,
+      "words": [
+        {
+          "token": "That's",
+          "start": 43.029,
+          "end": 43.271,
+          "frame": 1291,
+          "endFrame": 1298
+        },
+        {
+          "token": "what",
+          "start": 43.284,
+          "end": 43.437,
+          "frame": 1299,
+          "endFrame": 1303
+        },
+        {
+          "token": "the",
+          "start": 43.45,
+          "end": 43.539,
+          "frame": 1303,
+          "endFrame": 1306
+        },
+        {
+          "token": "trial",
+          "start": 43.552,
+          "end": 43.935,
+          "frame": 1307,
+          "endFrame": 1318
+        },
+        {
+          "token": "suggests.",
+          "start": 43.947,
+          "end": 44.789,
+          "frame": 1318,
+          "endFrame": 1344
+        }
+      ],
+      "to": 1362,
+      "speechEnd": 1344,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S9",
+      "text": "So the plan asks how they feel between visits. And someone answers when it changes.",
+      "from": 1362,
+      "words": [
+        {
+          "token": "So",
+          "start": 45.486,
+          "end": 45.626,
+          "frame": 1365,
+          "endFrame": 1369
+        },
+        {
+          "token": "the",
+          "start": 45.639,
+          "end": 45.753,
+          "frame": 1369,
+          "endFrame": 1373
+        },
+        {
+          "token": "plan",
+          "start": 45.766,
+          "end": 46.111,
+          "frame": 1373,
+          "endFrame": 1383
+        },
+        {
+          "token": "asks",
+          "start": 46.123,
+          "end": 46.455,
+          "frame": 1384,
+          "endFrame": 1394
+        },
+        {
+          "token": "how",
+          "start": 46.468,
+          "end": 46.608,
+          "frame": 1394,
+          "endFrame": 1398
+        },
+        {
+          "token": "they",
+          "start": 46.621,
+          "end": 46.761,
+          "frame": 1399,
+          "endFrame": 1403
+        },
+        {
+          "token": "feel",
+          "start": 46.774,
+          "end": 47.067,
+          "frame": 1403,
+          "endFrame": 1412
+        },
+        {
+          "token": "between",
+          "start": 47.08,
+          "end": 47.463,
+          "frame": 1412,
+          "endFrame": 1424
+        },
+        {
+          "token": "visits.",
+          "start": 47.475,
+          "end": 48.126,
+          "frame": 1424,
+          "endFrame": 1444
+        },
+        {
+          "token": "And",
+          "start": 48.534,
+          "end": 48.662,
+          "frame": 1456,
+          "endFrame": 1460
+        },
+        {
+          "token": "someone",
+          "start": 48.674,
+          "end": 49.095,
+          "frame": 1460,
+          "endFrame": 1473
+        },
+        {
+          "token": "answers",
+          "start": 49.108,
+          "end": 49.605,
+          "frame": 1473,
+          "endFrame": 1488
+        },
+        {
+          "token": "when",
+          "start": 49.618,
+          "end": 49.771,
+          "frame": 1489,
+          "endFrame": 1493
+        },
+        {
+          "token": "it",
+          "start": 49.784,
+          "end": 49.899,
+          "frame": 1494,
+          "endFrame": 1497
+        },
+        {
+          "token": "changes.",
+          "start": 49.912,
+          "end": 50.639,
+          "frame": 1497,
+          "endFrame": 1519
+        }
+      ],
+      "to": 1541,
+      "speechEnd": 1519,
+      "speaker": "DOCTOR"
+    },
+    {
+      "id": "S10",
+      "text": "The hum was always there. Someone just has to listen.",
+      "from": 1541,
+      "words": [
+        {
+          "token": "The",
+          "start": 51.462,
+          "end": 51.569,
+          "frame": 1544,
+          "endFrame": 1547
+        },
+        {
+          "token": "hum",
+          "start": 51.582,
+          "end": 51.835,
+          "frame": 1547,
+          "endFrame": 1555
+        },
+        {
+          "token": "was",
+          "start": 51.848,
+          "end": 52.007,
+          "frame": 1555,
+          "endFrame": 1560
+        },
+        {
+          "token": "always",
+          "start": 52.021,
+          "end": 52.42,
+          "frame": 1561,
+          "endFrame": 1573
+        },
+        {
+          "token": "there.",
+          "start": 52.433,
+          "end": 52.672,
+          "frame": 1573,
+          "endFrame": 1580
+        },
+        {
+          "token": "Someone",
+          "start": 53.593,
+          "end": 54.005,
+          "frame": 1608,
+          "endFrame": 1620
+        },
+        {
+          "token": "just",
+          "start": 54.019,
+          "end": 54.245,
+          "frame": 1621,
+          "endFrame": 1627
+        },
+        {
+          "token": "has",
+          "start": 54.258,
+          "end": 54.391,
+          "frame": 1628,
+          "endFrame": 1632
+        },
+        {
+          "token": "to",
+          "start": 54.404,
+          "end": 54.524,
+          "frame": 1632,
+          "endFrame": 1636
+        },
+        {
+          "token": "listen.",
+          "start": 54.537,
+          "end": 55.016,
+          "frame": 1636,
+          "endFrame": 1650
+        }
+      ],
+      "to": 1711,
+      "speechEnd": 1650,
+      "speaker": "BEEKEEPER"
+    }
+  ]
+}
