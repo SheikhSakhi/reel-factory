@@ -32,6 +32,7 @@ import { PerfectAtTheVisit, PATV_COVER, PATV_DURATION } from "./2026-12-21-perfe
 import { DayNine, NINE_COVER, NINE_DURATION } from "./2026-12-23-day-nine/Reel";
 import { TheStormCone, CONE_COVER, CONE_DURATION } from "./2026-12-25-the-storm-cone/Reel";
 import { TheBeekeeper, BEE_COVER, BEE_DURATION } from "./2026-12-28-the-beekeeper/Reel";
+import { RoundTrip, TRIP_COVER, TRIP_DURATION } from "./2026-12-30-round-trip/Reel";
 import { LookUp, LOOKUP_COVER, LOOKUP_DURATION } from "./2026-11-19-look-up/Reel";
 import { TheClockmaker, CLOCK_COVER, CLOCK_DURATION } from "./2026-11-20-the-clockmaker/Reel";
 import { ResultsAreReady, RESULTS_COVER, RESULTS_DURATION } from "./2026-11-23-results-are-ready/Reel";
@@ -81,6 +82,7 @@ export const REELS: readonly ReelEntry[] = [
   { id: "2026-12-23-day-nine", component: DayNine, durationInFrames: NINE_DURATION, coverFrame: NINE_COVER },
   { id: "2026-12-25-the-storm-cone", component: TheStormCone, durationInFrames: CONE_DURATION, coverFrame: CONE_COVER },
   { id: "2026-12-28-the-beekeeper", component: TheBeekeeper, durationInFrames: BEE_DURATION, coverFrame: BEE_COVER },
+  { id: "2026-12-30-round-trip", component: RoundTrip, durationInFrames: TRIP_DURATION, coverFrame: TRIP_COVER },
   { id: "2026-11-19-look-up", component: LookUp, durationInFrames: LOOKUP_DURATION, coverFrame: LOOKUP_COVER },
   { id: "2026-11-20-the-clockmaker", component: TheClockmaker, durationInFrames: CLOCK_DURATION, coverFrame: CLOCK_COVER },
   { id: "2026-11-23-results-are-ready", component: ResultsAreReady, durationInFrames: RESULTS_DURATION, coverFrame: RESULTS_COVER },

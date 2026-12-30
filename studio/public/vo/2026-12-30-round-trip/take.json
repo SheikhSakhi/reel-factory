@@ -1,0 +1,986 @@
+{
+  "file": "vo/2026-12-30-round-trip/take.mp3",
+  "voice": "dialogue",
+  "engine": "edge",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1462,
+  "cast": {
+    "NARRATOR": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+2%",
+      "elevenlabs_voice": "cjVigY5qzO86Huf0OWal",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.97
+      },
+      "gap": 0.4
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "My doctor said, you need to see a specialist. That was the last time anyone connected the dots.",
+      "from": 0,
+      "words": [
+        {
+          "token": "My",
+          "start": 0.099,
+          "end": 0.307,
+          "frame": 3,
+          "endFrame": 9
+        },
+        {
+          "token": "doctor",
+          "start": 0.32,
+          "end": 0.65,
+          "frame": 10,
+          "endFrame": 20
+        },
+        {
+          "token": "said,",
+          "start": 0.663,
+          "end": 0.957,
+          "frame": 20,
+          "endFrame": 29
+        },
+        {
+          "token": "you",
+          "start": 1.214,
+          "end": 1.288,
+          "frame": 36,
+          "endFrame": 39
+        },
+        {
+          "token": "need",
+          "start": 1.3,
+          "end": 1.508,
+          "frame": 39,
+          "endFrame": 45
+        },
+        {
+          "token": "to",
+          "start": 1.521,
+          "end": 1.594,
+          "frame": 46,
+          "endFrame": 48
+        },
+        {
+          "token": "see",
+          "start": 1.606,
+          "end": 1.827,
+          "frame": 48,
+          "endFrame": 55
+        },
+        {
+          "token": "a",
+          "start": 1.839,
+          "end": 1.888,
+          "frame": 55,
+          "endFrame": 57
+        },
+        {
+          "token": "specialist.",
+          "start": 1.901,
+          "end": 2.587,
+          "frame": 57,
+          "endFrame": 78
+        },
+        {
+          "token": "That",
+          "start": 3.444,
+          "end": 3.603,
+          "frame": 103,
+          "endFrame": 108
+        },
+        {
+          "token": "was",
+          "start": 3.615,
+          "end": 3.738,
+          "frame": 108,
+          "endFrame": 112
+        },
+        {
+          "token": "the",
+          "start": 3.75,
+          "end": 3.836,
+          "frame": 112,
+          "endFrame": 115
+        },
+        {
+          "token": "last",
+          "start": 3.848,
+          "end": 4.179,
+          "frame": 115,
+          "endFrame": 125
+        },
+        {
+          "token": "time",
+          "start": 4.191,
+          "end": 4.436,
+          "frame": 126,
+          "endFrame": 133
+        },
+        {
+          "token": "anyone",
+          "start": 4.449,
+          "end": 4.792,
+          "frame": 133,
+          "endFrame": 144
+        },
+        {
+          "token": "connected",
+          "start": 4.804,
+          "end": 5.233,
+          "frame": 144,
+          "endFrame": 157
+        },
+        {
+          "token": "the",
+          "start": 5.245,
+          "end": 5.331,
+          "frame": 157,
+          "endFrame": 160
+        },
+        {
+          "token": "dots.",
+          "start": 5.343,
+          "end": 5.821,
+          "frame": 160,
+          "endFrame": 175
+        }
+      ],
+      "to": 190,
+      "speechEnd": 175,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S2",
+      "text": "Six weeks later, the specialist asked why I was there. My notes hadn't arrived.",
+      "from": 190,
+      "words": [
+        {
+          "token": "Six",
+          "start": 6.44,
+          "end": 6.746,
+          "frame": 193,
+          "endFrame": 202
+        },
+        {
+          "token": "weeks",
+          "start": 6.759,
+          "end": 7.041,
+          "frame": 203,
+          "endFrame": 211
+        },
+        {
+          "token": "later,",
+          "start": 7.053,
+          "end": 7.408,
+          "frame": 212,
+          "endFrame": 222
+        },
+        {
+          "token": "the",
+          "start": 7.604,
+          "end": 7.69,
+          "frame": 228,
+          "endFrame": 231
+        },
+        {
+          "token": "specialist",
+          "start": 7.702,
+          "end": 8.229,
+          "frame": 231,
+          "endFrame": 247
+        },
+        {
+          "token": "asked",
+          "start": 8.242,
+          "end": 8.572,
+          "frame": 247,
+          "endFrame": 257
+        },
+        {
+          "token": "why",
+          "start": 8.585,
+          "end": 8.867,
+          "frame": 258,
+          "endFrame": 266
+        },
+        {
+          "token": "I",
+          "start": 8.879,
+          "end": 9.014,
+          "frame": 266,
+          "endFrame": 270
+        },
+        {
+          "token": "was",
+          "start": 9.026,
+          "end": 9.21,
+          "frame": 271,
+          "endFrame": 276
+        },
+        {
+          "token": "there.",
+          "start": 9.222,
+          "end": 9.479,
+          "frame": 277,
+          "endFrame": 284
+        },
+        {
+          "token": "My",
+          "start": 10.324,
+          "end": 10.52,
+          "frame": 310,
+          "endFrame": 316
+        },
+        {
+          "token": "notes",
+          "start": 10.532,
+          "end": 10.839,
+          "frame": 316,
+          "endFrame": 325
+        },
+        {
+          "token": "hadn't",
+          "start": 10.851,
+          "end": 11.133,
+          "frame": 326,
+          "endFrame": 334
+        },
+        {
+          "token": "arrived.",
+          "start": 11.145,
+          "end": 11.745,
+          "frame": 334,
+          "endFrame": 352
+        }
+      ],
+      "to": 368,
+      "speechEnd": 352,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S3",
+      "text": "In one hospital survey, sixty-eight percent of specialists said they got no information from the referring doctor before the visit.",
+      "from": 368,
+      "words": [
+        {
+          "token": "In",
+          "start": 12.364,
+          "end": 12.523,
+          "frame": 371,
+          "endFrame": 376
+        },
+        {
+          "token": "one",
+          "start": 12.536,
+          "end": 12.744,
+          "frame": 376,
+          "endFrame": 382
+        },
+        {
+          "token": "hospital",
+          "start": 12.756,
+          "end": 13.222,
+          "frame": 383,
+          "endFrame": 397
+        },
+        {
+          "token": "survey,",
+          "start": 13.234,
+          "end": 13.675,
+          "frame": 397,
+          "endFrame": 410
+        },
+        {
+          "token": "sixty-eight",
+          "start": 13.908,
+          "end": 14.423,
+          "frame": 417,
+          "endFrame": 433
+        },
+        {
+          "token": "percent",
+          "start": 14.435,
+          "end": 14.803,
+          "frame": 433,
+          "endFrame": 444
+        },
+        {
+          "token": "of",
+          "start": 14.815,
+          "end": 14.901,
+          "frame": 444,
+          "endFrame": 447
+        },
+        {
+          "token": "specialists",
+          "start": 14.913,
+          "end": 15.489,
+          "frame": 447,
+          "endFrame": 465
+        },
+        {
+          "token": "said",
+          "start": 15.501,
+          "end": 15.685,
+          "frame": 465,
+          "endFrame": 471
+        },
+        {
+          "token": "they",
+          "start": 15.697,
+          "end": 15.795,
+          "frame": 471,
+          "endFrame": 474
+        },
+        {
+          "token": "got",
+          "start": 15.808,
+          "end": 16.04,
+          "frame": 474,
+          "endFrame": 481
+        },
+        {
+          "token": "no",
+          "start": 16.053,
+          "end": 16.286,
+          "frame": 482,
+          "endFrame": 489
+        },
+        {
+          "token": "information",
+          "start": 16.298,
+          "end": 16.874,
+          "frame": 489,
+          "endFrame": 506
+        },
+        {
+          "token": "from",
+          "start": 16.886,
+          "end": 17.058,
+          "frame": 507,
+          "endFrame": 512
+        },
+        {
+          "token": "the",
+          "start": 17.07,
+          "end": 17.131,
+          "frame": 512,
+          "endFrame": 514
+        },
+        {
+          "token": "referring",
+          "start": 17.143,
+          "end": 17.646,
+          "frame": 514,
+          "endFrame": 529
+        },
+        {
+          "token": "doctor",
+          "start": 17.658,
+          "end": 17.989,
+          "frame": 530,
+          "endFrame": 540
+        },
+        {
+          "token": "before",
+          "start": 18.001,
+          "end": 18.332,
+          "frame": 540,
+          "endFrame": 550
+        },
+        {
+          "token": "the",
+          "start": 18.344,
+          "end": 18.43,
+          "frame": 550,
+          "endFrame": 553
+        },
+        {
+          "token": "visit.",
+          "start": 18.442,
+          "end": 18.835,
+          "frame": 553,
+          "endFrame": 565
+        }
+      ],
+      "to": 581,
+      "speechEnd": 565,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S4",
+      "text": "And four weeks after the visit, a quarter of the family doctors had still heard nothing back.",
+      "from": 581,
+      "words": [
+        {
+          "token": "And",
+          "start": 19.454,
+          "end": 19.601,
+          "frame": 584,
+          "endFrame": 588
+        },
+        {
+          "token": "four",
+          "start": 19.613,
+          "end": 19.846,
+          "frame": 588,
+          "endFrame": 595
+        },
+        {
+          "token": "weeks",
+          "start": 19.858,
+          "end": 20.189,
+          "frame": 596,
+          "endFrame": 606
+        },
+        {
+          "token": "after",
+          "start": 20.202,
+          "end": 20.459,
+          "frame": 606,
+          "endFrame": 614
+        },
+        {
+          "token": "the",
+          "start": 20.471,
+          "end": 20.545,
+          "frame": 614,
+          "endFrame": 616
+        },
+        {
+          "token": "visit,",
+          "start": 20.557,
+          "end": 20.888,
+          "frame": 617,
+          "endFrame": 627
+        },
+        {
+          "token": "a",
+          "start": 21.096,
+          "end": 21.133,
+          "frame": 633,
+          "endFrame": 634
+        },
+        {
+          "token": "quarter",
+          "start": 21.145,
+          "end": 21.537,
+          "frame": 634,
+          "endFrame": 646
+        },
+        {
+          "token": "of",
+          "start": 21.55,
+          "end": 21.623,
+          "frame": 646,
+          "endFrame": 649
+        },
+        {
+          "token": "the",
+          "start": 21.635,
+          "end": 21.721,
+          "frame": 649,
+          "endFrame": 652
+        },
+        {
+          "token": "family",
+          "start": 21.733,
+          "end": 22.089,
+          "frame": 652,
+          "endFrame": 663
+        },
+        {
+          "token": "doctors",
+          "start": 22.101,
+          "end": 22.505,
+          "frame": 663,
+          "endFrame": 675
+        },
+        {
+          "token": "had",
+          "start": 22.518,
+          "end": 22.677,
+          "frame": 676,
+          "endFrame": 680
+        },
+        {
+          "token": "still",
+          "start": 22.689,
+          "end": 23.008,
+          "frame": 681,
+          "endFrame": 690
+        },
+        {
+          "token": "heard",
+          "start": 23.02,
+          "end": 23.302,
+          "frame": 691,
+          "endFrame": 699
+        },
+        {
+          "token": "nothing",
+          "start": 23.314,
+          "end": 23.657,
+          "frame": 699,
+          "endFrame": 710
+        },
+        {
+          "token": "back.",
+          "start": 23.67,
+          "end": 24.074,
+          "frame": 710,
+          "endFrame": 722
+        }
+      ],
+      "to": 738,
+      "speechEnd": 722,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S5",
+      "text": "A major review put it plainly. Family doctors often don't know whether the patient went, or what the specialist said.",
+      "from": 738,
+      "words": [
+        {
+          "token": "A",
+          "start": 24.693,
+          "end": 24.779,
+          "frame": 741,
+          "endFrame": 743
+        },
+        {
+          "token": "major",
+          "start": 24.791,
+          "end": 25.134,
+          "frame": 744,
+          "endFrame": 754
+        },
+        {
+          "token": "review",
+          "start": 25.146,
+          "end": 25.514,
+          "frame": 754,
+          "endFrame": 765
+        },
+        {
+          "token": "put",
+          "start": 25.526,
+          "end": 25.722,
+          "frame": 766,
+          "endFrame": 772
+        },
+        {
+          "token": "it",
+          "start": 25.735,
+          "end": 25.845,
+          "frame": 772,
+          "endFrame": 775
+        },
+        {
+          "token": "plainly.",
+          "start": 25.857,
+          "end": 26.36,
+          "frame": 776,
+          "endFrame": 791
+        },
+        {
+          "token": "Family",
+          "start": 27.217,
+          "end": 27.621,
+          "frame": 816,
+          "endFrame": 829
+        },
+        {
+          "token": "doctors",
+          "start": 27.633,
+          "end": 28.038,
+          "frame": 829,
+          "endFrame": 841
+        },
+        {
+          "token": "often",
+          "start": 28.05,
+          "end": 28.344,
+          "frame": 841,
+          "endFrame": 850
+        },
+        {
+          "token": "don't",
+          "start": 28.356,
+          "end": 28.552,
+          "frame": 851,
+          "endFrame": 857
+        },
+        {
+          "token": "know",
+          "start": 28.565,
+          "end": 28.699,
+          "frame": 857,
+          "endFrame": 861
+        },
+        {
+          "token": "whether",
+          "start": 28.712,
+          "end": 28.932,
+          "frame": 861,
+          "endFrame": 868
+        },
+        {
+          "token": "the",
+          "start": 28.945,
+          "end": 29.043,
+          "frame": 868,
+          "endFrame": 871
+        },
+        {
+          "token": "patient",
+          "start": 29.055,
+          "end": 29.447,
+          "frame": 872,
+          "endFrame": 883
+        },
+        {
+          "token": "went,",
+          "start": 29.459,
+          "end": 29.766,
+          "frame": 884,
+          "endFrame": 893
+        },
+        {
+          "token": "or",
+          "start": 29.962,
+          "end": 30.035,
+          "frame": 899,
+          "endFrame": 901
+        },
+        {
+          "token": "what",
+          "start": 30.047,
+          "end": 30.243,
+          "frame": 901,
+          "endFrame": 907
+        },
+        {
+          "token": "the",
+          "start": 30.256,
+          "end": 30.329,
+          "frame": 908,
+          "endFrame": 910
+        },
+        {
+          "token": "specialist",
+          "start": 30.342,
+          "end": 30.918,
+          "frame": 910,
+          "endFrame": 928
+        },
+        {
+          "token": "said.",
+          "start": 30.93,
+          "end": 31.248,
+          "frame": 928,
+          "endFrame": 937
+        }
+      ],
+      "to": 953,
+      "speechEnd": 937,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S6",
+      "text": "A referral isn't a ticket. It's a round trip.",
+      "from": 953,
+      "words": [
+        {
+          "token": "A",
+          "start": 31.867,
+          "end": 31.941,
+          "frame": 956,
+          "endFrame": 958
+        },
+        {
+          "token": "referral",
+          "start": 31.953,
+          "end": 32.48,
+          "frame": 959,
+          "endFrame": 974
+        },
+        {
+          "token": "isn't",
+          "start": 32.492,
+          "end": 32.737,
+          "frame": 975,
+          "endFrame": 982
+        },
+        {
+          "token": "a",
+          "start": 32.749,
+          "end": 32.798,
+          "frame": 982,
+          "endFrame": 984
+        },
+        {
+          "token": "ticket.",
+          "start": 32.811,
+          "end": 33.252,
+          "frame": 984,
+          "endFrame": 998
+        },
+        {
+          "token": "It's",
+          "start": 34.109,
+          "end": 34.268,
+          "frame": 1023,
+          "endFrame": 1028
+        },
+        {
+          "token": "a",
+          "start": 34.28,
+          "end": 34.342,
+          "frame": 1028,
+          "endFrame": 1030
+        },
+        {
+          "token": "round",
+          "start": 34.354,
+          "end": 34.685,
+          "frame": 1031,
+          "endFrame": 1041
+        },
+        {
+          "token": "trip.",
+          "start": 34.697,
+          "end": 35.065,
+          "frame": 1041,
+          "endFrame": 1052
+        }
+      ],
+      "to": 1068,
+      "speechEnd": 1052,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S7",
+      "text": "The reason travels with the patient. The answer comes back. And someone checks that the patient actually arrived.",
+      "from": 1068,
+      "words": [
+        {
+          "token": "The",
+          "start": 35.684,
+          "end": 35.807,
+          "frame": 1071,
+          "endFrame": 1074
+        },
+        {
+          "token": "reason",
+          "start": 35.819,
+          "end": 36.174,
+          "frame": 1075,
+          "endFrame": 1085
+        },
+        {
+          "token": "travels",
+          "start": 36.186,
+          "end": 36.628,
+          "frame": 1086,
+          "endFrame": 1099
+        },
+        {
+          "token": "with",
+          "start": 36.64,
+          "end": 36.775,
+          "frame": 1099,
+          "endFrame": 1103
+        },
+        {
+          "token": "the",
+          "start": 36.787,
+          "end": 36.885,
+          "frame": 1104,
+          "endFrame": 1107
+        },
+        {
+          "token": "patient.",
+          "start": 36.897,
+          "end": 37.449,
+          "frame": 1107,
+          "endFrame": 1123
+        },
+        {
+          "token": "The",
+          "start": 38.306,
+          "end": 38.428,
+          "frame": 1149,
+          "endFrame": 1153
+        },
+        {
+          "token": "answer",
+          "start": 38.44,
+          "end": 38.722,
+          "frame": 1153,
+          "endFrame": 1162
+        },
+        {
+          "token": "comes",
+          "start": 38.735,
+          "end": 39.029,
+          "frame": 1162,
+          "endFrame": 1171
+        },
+        {
+          "token": "back.",
+          "start": 39.041,
+          "end": 39.47,
+          "frame": 1171,
+          "endFrame": 1184
+        },
+        {
+          "token": "And",
+          "start": 40.315,
+          "end": 40.462,
+          "frame": 1209,
+          "endFrame": 1214
+        },
+        {
+          "token": "someone",
+          "start": 40.475,
+          "end": 40.818,
+          "frame": 1214,
+          "endFrame": 1225
+        },
+        {
+          "token": "checks",
+          "start": 40.83,
+          "end": 41.136,
+          "frame": 1225,
+          "endFrame": 1234
+        },
+        {
+          "token": "that",
+          "start": 41.149,
+          "end": 41.271,
+          "frame": 1234,
+          "endFrame": 1238
+        },
+        {
+          "token": "the",
+          "start": 41.284,
+          "end": 41.369,
+          "frame": 1239,
+          "endFrame": 1241
+        },
+        {
+          "token": "patient",
+          "start": 41.382,
+          "end": 41.761,
+          "frame": 1241,
+          "endFrame": 1253
+        },
+        {
+          "token": "actually",
+          "start": 41.774,
+          "end": 42.178,
+          "frame": 1253,
+          "endFrame": 1265
+        },
+        {
+          "token": "arrived.",
+          "start": 42.19,
+          "end": 42.779,
+          "frame": 1266,
+          "endFrame": 1283
+        }
+      ],
+      "to": 1299,
+      "speechEnd": 1283,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "Otherwise the line just ends, at a station nobody's watching.",
+      "from": 1299,
+      "words": [
+        {
+          "token": "Otherwise",
+          "start": 43.398,
+          "end": 43.864,
+          "frame": 1302,
+          "endFrame": 1316
+        },
+        {
+          "token": "the",
+          "start": 43.876,
+          "end": 43.962,
+          "frame": 1316,
+          "endFrame": 1319
+        },
+        {
+          "token": "line",
+          "start": 43.974,
+          "end": 44.28,
+          "frame": 1319,
+          "endFrame": 1328
+        },
+        {
+          "token": "just",
+          "start": 44.293,
+          "end": 44.55,
+          "frame": 1329,
+          "endFrame": 1336
+        },
+        {
+          "token": "ends,",
+          "start": 44.562,
+          "end": 44.93,
+          "frame": 1337,
+          "endFrame": 1348
+        },
+        {
+          "token": "at",
+          "start": 45.077,
+          "end": 45.187,
+          "frame": 1352,
+          "endFrame": 1356
+        },
+        {
+          "token": "a",
+          "start": 45.2,
+          "end": 45.261,
+          "frame": 1356,
+          "endFrame": 1358
+        },
+        {
+          "token": "station",
+          "start": 45.273,
+          "end": 45.714,
+          "frame": 1358,
+          "endFrame": 1371
+        },
+        {
+          "token": "nobody's",
+          "start": 45.726,
+          "end": 46.192,
+          "frame": 1372,
+          "endFrame": 1386
+        },
+        {
+          "token": "watching.",
+          "start": 46.204,
+          "end": 46.707,
+          "frame": 1386,
+          "endFrame": 1401
+        }
+      ],
+      "to": 1462,
+      "speechEnd": 1401,
+      "speaker": "NARRATOR"
+    }
+  ]
+}
