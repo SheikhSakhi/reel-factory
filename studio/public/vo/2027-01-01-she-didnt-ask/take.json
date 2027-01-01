@@ -1,0 +1,1002 @@
+{
+  "file": "vo/2027-01-01-she-didnt-ask/take.mp3",
+  "voice": "dialogue",
+  "engine": "edge",
+  "rate": "+6%",
+  "fps": 30,
+  "totalFrames": 1626,
+  "cast": {
+    "DAUGHTER": {
+      "voice": "en-US-JennyNeural",
+      "rate": "-2%",
+      "elevenlabs_voice": "XrExE9yKIg1WjnnlVkGX",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.97
+      },
+      "gap": 0.45
+    },
+    "DAD": {
+      "voice": "en-IE-ConnorNeural",
+      "rate": "-6%",
+      "elevenlabs_voice": "pqHfZKP75CvOlQylNhV4",
+      "elevenlabs_settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.2,
+        "speed": 0.92
+      },
+      "gap": 0.55
+    },
+    "NARRATOR": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "elevenlabs_voice": "nPczCjzI2devNBz1zQrb",
+      "elevenlabs_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.15,
+        "speed": 0.96
+      },
+      "gap": 0.6
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "text": "Dad, why is there a bruise on your arm in that photo?",
+      "from": 0,
+      "words": [
+        {
+          "token": "Dad,",
+          "start": 0.101,
+          "end": 0.522,
+          "frame": 3,
+          "endFrame": 16
+        },
+        {
+          "token": "why",
+          "start": 0.726,
+          "end": 0.917,
+          "frame": 22,
+          "endFrame": 28
+        },
+        {
+          "token": "is",
+          "start": 0.93,
+          "end": 1.019,
+          "frame": 28,
+          "endFrame": 31
+        },
+        {
+          "token": "there",
+          "start": 1.032,
+          "end": 1.185,
+          "frame": 31,
+          "endFrame": 36
+        },
+        {
+          "token": "a",
+          "start": 1.198,
+          "end": 1.262,
+          "frame": 36,
+          "endFrame": 38
+        },
+        {
+          "token": "bruise",
+          "start": 1.274,
+          "end": 1.568,
+          "frame": 38,
+          "endFrame": 47
+        },
+        {
+          "token": "on",
+          "start": 1.581,
+          "end": 1.683,
+          "frame": 47,
+          "endFrame": 50
+        },
+        {
+          "token": "your",
+          "start": 1.695,
+          "end": 1.836,
+          "frame": 51,
+          "endFrame": 55
+        },
+        {
+          "token": "arm",
+          "start": 1.848,
+          "end": 2.053,
+          "frame": 55,
+          "endFrame": 62
+        },
+        {
+          "token": "in",
+          "start": 2.065,
+          "end": 2.142,
+          "frame": 62,
+          "endFrame": 64
+        },
+        {
+          "token": "that",
+          "start": 2.155,
+          "end": 2.32,
+          "frame": 65,
+          "endFrame": 70
+        },
+        {
+          "token": "photo?",
+          "start": 2.333,
+          "end": 2.818,
+          "frame": 70,
+          "endFrame": 85
+        }
+      ],
+      "to": 105,
+      "speechEnd": 85,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S2",
+      "text": "Bumped the door. It's nothing.",
+      "from": 105,
+      "words": [
+        {
+          "token": "Bumped",
+          "start": 3.591,
+          "end": 3.884,
+          "frame": 108,
+          "endFrame": 117
+        },
+        {
+          "token": "the",
+          "start": 3.884,
+          "end": 3.977,
+          "frame": 117,
+          "endFrame": 119
+        },
+        {
+          "token": "door.",
+          "start": 4.057,
+          "end": 4.323,
+          "frame": 122,
+          "endFrame": 130
+        },
+        {
+          "token": "It's",
+          "start": 5.376,
+          "end": 5.549,
+          "frame": 161,
+          "endFrame": 166
+        },
+        {
+          "token": "nothing.",
+          "start": 5.576,
+          "end": 6.001,
+          "frame": 167,
+          "endFrame": 180
+        }
+      ],
+      "to": 197,
+      "speechEnd": 180,
+      "speaker": "DAD"
+    },
+    {
+      "id": "S3",
+      "text": "Mum says you were on the bathroom floor on Tuesday.",
+      "from": 197,
+      "words": [
+        {
+          "token": "Mum",
+          "start": 6.672,
+          "end": 6.953,
+          "frame": 200,
+          "endFrame": 209
+        },
+        {
+          "token": "says",
+          "start": 6.965,
+          "end": 7.208,
+          "frame": 209,
+          "endFrame": 216
+        },
+        {
+          "token": "you",
+          "start": 7.221,
+          "end": 7.31,
+          "frame": 217,
+          "endFrame": 219
+        },
+        {
+          "token": "were",
+          "start": 7.323,
+          "end": 7.437,
+          "frame": 220,
+          "endFrame": 223
+        },
+        {
+          "token": "on",
+          "start": 7.45,
+          "end": 7.565,
+          "frame": 224,
+          "endFrame": 227
+        },
+        {
+          "token": "the",
+          "start": 7.578,
+          "end": 7.654,
+          "frame": 227,
+          "endFrame": 230
+        },
+        {
+          "token": "bathroom",
+          "start": 7.667,
+          "end": 8.088,
+          "frame": 230,
+          "endFrame": 243
+        },
+        {
+          "token": "floor",
+          "start": 8.101,
+          "end": 8.432,
+          "frame": 243,
+          "endFrame": 253
+        },
+        {
+          "token": "on",
+          "start": 8.445,
+          "end": 8.56,
+          "frame": 253,
+          "endFrame": 257
+        },
+        {
+          "token": "Tuesday.",
+          "start": 8.573,
+          "end": 9.198,
+          "frame": 257,
+          "endFrame": 276
+        }
+      ],
+      "to": 296,
+      "speechEnd": 276,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S4",
+      "text": "Slipped. Got up by myself. Don't make a fuss.",
+      "from": 296,
+      "words": [
+        {
+          "token": "Slipped.",
+          "start": 9.971,
+          "end": 10.397,
+          "frame": 299,
+          "endFrame": 312
+        },
+        {
+          "token": "Got",
+          "start": 11.411,
+          "end": 11.61,
+          "frame": 342,
+          "endFrame": 348
+        },
+        {
+          "token": "up",
+          "start": 11.61,
+          "end": 11.756,
+          "frame": 348,
+          "endFrame": 353
+        },
+        {
+          "token": "by",
+          "start": 11.796,
+          "end": 11.916,
+          "frame": 354,
+          "endFrame": 357
+        },
+        {
+          "token": "myself.",
+          "start": 11.942,
+          "end": 12.514,
+          "frame": 358,
+          "endFrame": 375
+        },
+        {
+          "token": "Don't",
+          "start": 13.512,
+          "end": 13.738,
+          "frame": 405,
+          "endFrame": 412
+        },
+        {
+          "token": "make",
+          "start": 13.764,
+          "end": 13.964,
+          "frame": 413,
+          "endFrame": 419
+        },
+        {
+          "token": "a",
+          "start": 13.964,
+          "end": 14.03,
+          "frame": 419,
+          "endFrame": 421
+        },
+        {
+          "token": "fuss.",
+          "start": 14.057,
+          "end": 14.522,
+          "frame": 422,
+          "endFrame": 436
+        }
+      ],
+      "to": 453,
+      "speechEnd": 436,
+      "speaker": "DAD"
+    },
+    {
+      "id": "S5",
+      "text": "Did you tell Doctor Rao? You saw her on Thursday.",
+      "from": 453,
+      "words": [
+        {
+          "token": "Did",
+          "start": 15.193,
+          "end": 15.359,
+          "frame": 456,
+          "endFrame": 461
+        },
+        {
+          "token": "you",
+          "start": 15.372,
+          "end": 15.474,
+          "frame": 461,
+          "endFrame": 464
+        },
+        {
+          "token": "tell",
+          "start": 15.486,
+          "end": 15.716,
+          "frame": 465,
+          "endFrame": 471
+        },
+        {
+          "token": "Doctor",
+          "start": 15.729,
+          "end": 16.111,
+          "frame": 472,
+          "endFrame": 483
+        },
+        {
+          "token": "Rao?",
+          "start": 16.124,
+          "end": 16.456,
+          "frame": 484,
+          "endFrame": 494
+        },
+        {
+          "token": "You",
+          "start": 17.337,
+          "end": 17.515,
+          "frame": 520,
+          "endFrame": 525
+        },
+        {
+          "token": "saw",
+          "start": 17.528,
+          "end": 17.72,
+          "frame": 526,
+          "endFrame": 532
+        },
+        {
+          "token": "her",
+          "start": 17.732,
+          "end": 17.885,
+          "frame": 532,
+          "endFrame": 537
+        },
+        {
+          "token": "on",
+          "start": 17.898,
+          "end": 18.038,
+          "frame": 537,
+          "endFrame": 541
+        },
+        {
+          "token": "Thursday.",
+          "start": 18.051,
+          "end": 18.689,
+          "frame": 542,
+          "endFrame": 561
+        }
+      ],
+      "to": 581,
+      "speechEnd": 561,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S6",
+      "text": "She didn't ask. I didn't say.",
+      "from": 581,
+      "words": [
+        {
+          "token": "She",
+          "start": 19.462,
+          "end": 19.635,
+          "frame": 584,
+          "endFrame": 589
+        },
+        {
+          "token": "didn't",
+          "start": 19.662,
+          "end": 19.928,
+          "frame": 590,
+          "endFrame": 598
+        },
+        {
+          "token": "ask.",
+          "start": 19.941,
+          "end": 20.313,
+          "frame": 598,
+          "endFrame": 609
+        },
+        {
+          "token": "I",
+          "start": 21.314,
+          "end": 21.46,
+          "frame": 639,
+          "endFrame": 644
+        },
+        {
+          "token": "didn't",
+          "start": 21.5,
+          "end": 21.779,
+          "frame": 645,
+          "endFrame": 653
+        },
+        {
+          "token": "say.",
+          "start": 21.779,
+          "end": 22.085,
+          "frame": 653,
+          "endFrame": 663
+        }
+      ],
+      "to": 684,
+      "speechEnd": 663,
+      "speaker": "DAD"
+    },
+    {
+      "id": "S7",
+      "text": "In US survey data, more than one in four adults over sixty-five reported a fall in a year. Among older men who fell, only about one in four talked with a health-care provider about it.",
+      "from": 684,
+      "words": [
+        {
+          "token": "In",
+          "start": 22.905,
+          "end": 23.055,
+          "frame": 687,
+          "endFrame": 692
+        },
+        {
+          "token": "US",
+          "start": 23.068,
+          "end": 23.393,
+          "frame": 692,
+          "endFrame": 702
+        },
+        {
+          "token": "survey",
+          "start": 23.405,
+          "end": 23.755,
+          "frame": 702,
+          "endFrame": 713
+        },
+        {
+          "token": "data,",
+          "start": 23.768,
+          "end": 24.155,
+          "frame": 713,
+          "endFrame": 725
+        },
+        {
+          "token": "more",
+          "start": 24.318,
+          "end": 24.455,
+          "frame": 730,
+          "endFrame": 734
+        },
+        {
+          "token": "than",
+          "start": 24.468,
+          "end": 24.618,
+          "frame": 734,
+          "endFrame": 739
+        },
+        {
+          "token": "one",
+          "start": 24.63,
+          "end": 24.93,
+          "frame": 739,
+          "endFrame": 748
+        },
+        {
+          "token": "in",
+          "start": 24.943,
+          "end": 25.08,
+          "frame": 748,
+          "endFrame": 752
+        },
+        {
+          "token": "four",
+          "start": 25.093,
+          "end": 25.368,
+          "frame": 753,
+          "endFrame": 761
+        },
+        {
+          "token": "adults",
+          "start": 25.38,
+          "end": 25.768,
+          "frame": 761,
+          "endFrame": 773
+        },
+        {
+          "token": "over",
+          "start": 25.78,
+          "end": 25.98,
+          "frame": 773,
+          "endFrame": 779
+        },
+        {
+          "token": "sixty-five",
+          "start": 25.993,
+          "end": 26.63,
+          "frame": 780,
+          "endFrame": 799
+        },
+        {
+          "token": "reported",
+          "start": 26.643,
+          "end": 27.068,
+          "frame": 799,
+          "endFrame": 812
+        },
+        {
+          "token": "a",
+          "start": 27.08,
+          "end": 27.143,
+          "frame": 812,
+          "endFrame": 814
+        },
+        {
+          "token": "fall",
+          "start": 27.155,
+          "end": 27.505,
+          "frame": 815,
+          "endFrame": 825
+        },
+        {
+          "token": "in",
+          "start": 27.518,
+          "end": 27.605,
+          "frame": 826,
+          "endFrame": 828
+        },
+        {
+          "token": "a",
+          "start": 27.618,
+          "end": 27.668,
+          "frame": 829,
+          "endFrame": 830
+        },
+        {
+          "token": "year.",
+          "start": 27.68,
+          "end": 28.18,
+          "frame": 830,
+          "endFrame": 845
+        },
+        {
+          "token": "Among",
+          "start": 29.043,
+          "end": 29.343,
+          "frame": 871,
+          "endFrame": 880
+        },
+        {
+          "token": "older",
+          "start": 29.355,
+          "end": 29.605,
+          "frame": 881,
+          "endFrame": 888
+        },
+        {
+          "token": "men",
+          "start": 29.618,
+          "end": 29.843,
+          "frame": 889,
+          "endFrame": 895
+        },
+        {
+          "token": "who",
+          "start": 29.855,
+          "end": 30.055,
+          "frame": 896,
+          "endFrame": 902
+        },
+        {
+          "token": "fell,",
+          "start": 30.068,
+          "end": 30.43,
+          "frame": 902,
+          "endFrame": 913
+        },
+        {
+          "token": "only",
+          "start": 30.58,
+          "end": 30.818,
+          "frame": 917,
+          "endFrame": 925
+        },
+        {
+          "token": "about",
+          "start": 30.83,
+          "end": 31.118,
+          "frame": 925,
+          "endFrame": 934
+        },
+        {
+          "token": "one",
+          "start": 31.13,
+          "end": 31.393,
+          "frame": 934,
+          "endFrame": 942
+        },
+        {
+          "token": "in",
+          "start": 31.405,
+          "end": 31.555,
+          "frame": 942,
+          "endFrame": 947
+        },
+        {
+          "token": "four",
+          "start": 31.568,
+          "end": 31.83,
+          "frame": 947,
+          "endFrame": 955
+        },
+        {
+          "token": "talked",
+          "start": 31.843,
+          "end": 32.205,
+          "frame": 955,
+          "endFrame": 966
+        },
+        {
+          "token": "with",
+          "start": 32.218,
+          "end": 32.33,
+          "frame": 967,
+          "endFrame": 970
+        },
+        {
+          "token": "a",
+          "start": 32.343,
+          "end": 32.38,
+          "frame": 970,
+          "endFrame": 971
+        },
+        {
+          "token": "health-care",
+          "start": 32.393,
+          "end": 32.83,
+          "frame": 972,
+          "endFrame": 985
+        },
+        {
+          "token": "provider",
+          "start": 32.843,
+          "end": 33.305,
+          "frame": 985,
+          "endFrame": 999
+        },
+        {
+          "token": "about",
+          "start": 33.318,
+          "end": 33.643,
+          "frame": 1000,
+          "endFrame": 1009
+        },
+        {
+          "token": "it.",
+          "start": 33.655,
+          "end": 33.88,
+          "frame": 1010,
+          "endFrame": 1016
+        }
+      ],
+      "to": 1034,
+      "speechEnd": 1016,
+      "speaker": "NARRATOR"
+    },
+    {
+      "id": "S8",
+      "text": "Dad. A fall is information. It's how the next one gets prevented.",
+      "from": 1034,
+      "words": [
+        {
+          "token": "Dad.",
+          "start": 34.551,
+          "end": 35.048,
+          "frame": 1037,
+          "endFrame": 1051
+        },
+        {
+          "token": "A",
+          "start": 35.93,
+          "end": 36.057,
+          "frame": 1078,
+          "endFrame": 1082
+        },
+        {
+          "token": "fall",
+          "start": 36.07,
+          "end": 36.338,
+          "frame": 1082,
+          "endFrame": 1090
+        },
+        {
+          "token": "is",
+          "start": 36.351,
+          "end": 36.465,
+          "frame": 1091,
+          "endFrame": 1094
+        },
+        {
+          "token": "information.",
+          "start": 36.478,
+          "end": 37.294,
+          "frame": 1094,
+          "endFrame": 1119
+        },
+        {
+          "token": "It's",
+          "start": 38.175,
+          "end": 38.379,
+          "frame": 1145,
+          "endFrame": 1151
+        },
+        {
+          "token": "how",
+          "start": 38.391,
+          "end": 38.506,
+          "frame": 1152,
+          "endFrame": 1155
+        },
+        {
+          "token": "the",
+          "start": 38.519,
+          "end": 38.608,
+          "frame": 1156,
+          "endFrame": 1158
+        },
+        {
+          "token": "next",
+          "start": 38.621,
+          "end": 38.978,
+          "frame": 1159,
+          "endFrame": 1169
+        },
+        {
+          "token": "one",
+          "start": 38.991,
+          "end": 39.182,
+          "frame": 1170,
+          "endFrame": 1175
+        },
+        {
+          "token": "gets",
+          "start": 39.195,
+          "end": 39.424,
+          "frame": 1176,
+          "endFrame": 1183
+        },
+        {
+          "token": "prevented.",
+          "start": 39.437,
+          "end": 40.113,
+          "frame": 1183,
+          "endFrame": 1203
+        }
+      ],
+      "to": 1224,
+      "speechEnd": 1203,
+      "speaker": "DAUGHTER"
+    },
+    {
+      "id": "S9",
+      "text": "Fine. I'll tell her. It was the third one, actually.",
+      "from": 1224,
+      "words": [
+        {
+          "token": "Fine.",
+          "start": 40.886,
+          "end": 41.325,
+          "frame": 1227,
+          "endFrame": 1240
+        },
+        {
+          "token": "I'll",
+          "start": 42.259,
+          "end": 42.485,
+          "frame": 1268,
+          "endFrame": 1275
+        },
+        {
+          "token": "tell",
+          "start": 42.552,
+          "end": 42.804,
+          "frame": 1277,
+          "endFrame": 1284
+        },
+        {
+          "token": "her.",
+          "start": 42.831,
+          "end": 43.057,
+          "frame": 1285,
+          "endFrame": 1292
+        },
+        {
+          "token": "It",
+          "start": 44.081,
+          "end": 44.214,
+          "frame": 1322,
+          "endFrame": 1326
+        },
+        {
+          "token": "was",
+          "start": 44.227,
+          "end": 44.4,
+          "frame": 1327,
+          "endFrame": 1332
+        },
+        {
+          "token": "the",
+          "start": 44.4,
+          "end": 44.506,
+          "frame": 1332,
+          "endFrame": 1335
+        },
+        {
+          "token": "third",
+          "start": 44.56,
+          "end": 44.865,
+          "frame": 1337,
+          "endFrame": 1346
+        },
+        {
+          "token": "one,",
+          "start": 44.865,
+          "end": 45.278,
+          "frame": 1346,
+          "endFrame": 1358
+        },
+        {
+          "token": "actually.",
+          "start": 45.437,
+          "end": 45.956,
+          "frame": 1363,
+          "endFrame": 1379
+        }
+      ],
+      "to": 1400,
+      "speechEnd": 1379,
+      "speaker": "DAD"
+    },
+    {
+      "id": "S10",
+      "text": "So the check-in asks about falls, every time. Because people rarely volunteer them.",
+      "from": 1400,
+      "words": [
+        {
+          "token": "So",
+          "start": 46.776,
+          "end": 46.989,
+          "frame": 1403,
+          "endFrame": 1410
+        },
+        {
+          "token": "the",
+          "start": 47.001,
+          "end": 47.089,
+          "frame": 1410,
+          "endFrame": 1413
+        },
+        {
+          "token": "check-in",
+          "start": 47.101,
+          "end": 47.476,
+          "frame": 1413,
+          "endFrame": 1424
+        },
+        {
+          "token": "asks",
+          "start": 47.489,
+          "end": 47.826,
+          "frame": 1425,
+          "endFrame": 1435
+        },
+        {
+          "token": "about",
+          "start": 47.839,
+          "end": 48.114,
+          "frame": 1435,
+          "endFrame": 1443
+        },
+        {
+          "token": "falls,",
+          "start": 48.126,
+          "end": 48.576,
+          "frame": 1444,
+          "endFrame": 1457
+        },
+        {
+          "token": "every",
+          "start": 48.764,
+          "end": 49.038,
+          "frame": 1463,
+          "endFrame": 1471
+        },
+        {
+          "token": "time.",
+          "start": 49.051,
+          "end": 49.551,
+          "frame": 1472,
+          "endFrame": 1487
+        },
+        {
+          "token": "Because",
+          "start": 50.413,
+          "end": 50.714,
+          "frame": 1512,
+          "endFrame": 1521
+        },
+        {
+          "token": "people",
+          "start": 50.726,
+          "end": 51.089,
+          "frame": 1522,
+          "endFrame": 1533
+        },
+        {
+          "token": "rarely",
+          "start": 51.101,
+          "end": 51.401,
+          "frame": 1533,
+          "endFrame": 1542
+        },
+        {
+          "token": "volunteer",
+          "start": 51.413,
+          "end": 51.926,
+          "frame": 1542,
+          "endFrame": 1558
+        },
+        {
+          "token": "them.",
+          "start": 51.939,
+          "end": 52.189,
+          "frame": 1558,
+          "endFrame": 1566
+        }
+      ],
+      "to": 1626,
+      "speechEnd": 1566,
+      "speaker": "NARRATOR"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[S1] DAUGHTER: Dad, why is there a bruise on your arm in that photo?
+[S2] DAD: Bumped the door. It's nothing.
+[S3] DAUGHTER: Mum says you were on the bathroom floor on Tuesday.
+[S4] DAD: Slipped. Got up by myself. Don't make a fuss.
+[S5] DAUGHTER: Did you tell Doctor Rao? You saw her on Thursday.
+[S6] DAD: She didn't ask. I didn't say.
+[S7] NARRATOR: In US survey data, more than one in four adults over sixty-five reported a fall in a year. Among older men who fell, only about one in four talked with a health-care provider about it.
+[S8] DAUGHTER: Dad. A fall is information. It's how the next one gets prevented.
+[S9] DAD: Fine. I'll tell her. It was the third one, actually.
+[S10] NARRATOR: So the check-in asks about falls, every time. Because people rarely volunteer them.
